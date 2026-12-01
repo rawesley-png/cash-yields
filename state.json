@@ -274,32 +274,32 @@
  },
  "sponsor": {
   "TTTXX": {
-   "y": 3.91,
-   "asof": "2026-11-27",
+   "y": 3.92,
+   "asof": "2026-11-30",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-11-30"
   },
   "TSTXX": {
-   "y": 3.87,
-   "asof": "2026-11-27",
+   "y": 3.88,
+   "asof": "2026-11-30",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-11-30"
   },
   "TFDXX": {
-   "y": 3.84,
-   "asof": "2026-11-27",
+   "y": 3.85,
+   "asof": "2026-11-30",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-11-30"
   },
   "TMCXX": {
-   "y": 3.97,
-   "asof": "2026-11-27",
+   "y": 3.98,
+   "asof": "2026-11-30",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-11-30"
   },
   "MCSXX": {
    "y": 2.24,
-   "asof": "2026-11-27",
+   "asof": "2026-11-30",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-11-30"
   },
