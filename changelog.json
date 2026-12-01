@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-11-30",
+  "summary": "6 changes against the previous day's run",
+  "items": [
+   {
+    "kind": "pick",
+    "label": "SC partners",
+    "entity": "sc_partner",
+    "column": "d13",
+    "old": "BILL-13W",
+    "new": "BILL-8W",
+    "old_net": 2.5278,
+    "new_net": 2.4864,
+    "text": "SC partners · Dated, 13 weeks out: BILL-13W (2.53% net) → BILL-8W (2.49% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "SC trust",
+    "entity": "sc_trust",
+    "column": "d13",
+    "old": "BILL-13W",
+    "new": "BILL-8W",
+    "old_net": 2.5278,
+    "new_net": 2.4864,
+    "text": "SC trust · Dated, 13 weeks out: BILL-13W (2.53% net) → BILL-8W (2.49% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "FL trust",
+    "entity": "fl_trust",
+    "column": "next",
+    "old": "FFTXX",
+    "new": "FSIXX",
+    "old_net": 2.34,
+    "new_net": 2.3325,
+    "text": "FL trust · Next day, no date: FFTXX (2.34% net) → FSIXX (2.33% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "FL trust",
+    "entity": "fl_trust",
+    "column": "d13",
+    "old": "BILL-13W",
+    "new": "BILL-8W",
+    "old_net": 2.5278,
+    "new_net": 2.4864,
+    "text": "FL trust · Dated, 13 weeks out: BILL-13W (2.53% net) → BILL-8W (2.49% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "Foundation",
+    "entity": "foundation",
+    "column": "d13",
+    "old": "BILL-13W",
+    "new": "BILL-8W",
+    "old_net": 4.2106,
+    "new_net": 4.1416,
+    "text": "Foundation · Dated, 13 weeks out: BILL-13W (4.21% net) → BILL-8W (4.14% net)",
+    "alert": true
+   },
+   {
+    "kind": "muni",
+    "label": "Muni test",
+    "text": "Muni test (FL) flipped: Treasury-only wins (ratio 58.3%)",
+    "alert": true
+   }
+  ]
+ },
+ {
   "date": "2026-11-27",
   "summary": "4 changes against the previous day's run",
   "items": [
