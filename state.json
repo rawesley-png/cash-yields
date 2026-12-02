@@ -1,7 +1,7 @@
 {
  "merrill": {
-  "asof": "2026-11-30",
-  "deposit_asof": "2026-11-30",
+  "asof": "2026-12-01",
+  "deposit_asof": "2026-12-01",
   "funds": {
    "TFFXX": {
     "y": 3.88,
@@ -9,12 +9,12 @@
     "eligibility": "Brokerage, IAP"
    },
    "TFDXX": {
-    "y": 3.85,
+    "y": 3.86,
     "name": "BlackRock Liquidity Funds: FedFund – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "BUPXX": {
-    "y": 3.85,
+    "y": 3.86,
     "name": "BlackRock Liquidity Funds: FedFund – Premier Class",
     "eligibility": "IAP"
    },
@@ -34,37 +34,62 @@
     "eligibility": "Brokerage, IAP"
    },
    "GOTXX": {
-    "y": 3.85,
+    "y": 3.86,
     "name": "Federated Hermes Government Obligations Tax-Managed Fund – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
+   "GOIXX": {
+    "y": 3.83,
+    "name": "Federated Hermes Government Obligations Fund – Institutional Class",
+    "eligibility": "Brokerage"
+   },
+   "GOFXX": {
+    "y": 3.88,
+    "name": "Federated Hermes Government ObligationsFund – Premier Class",
+    "eligibility": "IAP"
+   },
+   "GOVXX": {
+    "y": 3.88,
+    "name": "Federated Hermes Government Obligations Fund – Advisor Class",
+    "eligibility": "IAP"
+   },
+   "TOIXX": {
+    "y": 3.85,
+    "name": "Federated Hermes Treasury Obligations Fund – Institutional Class",
+    "eligibility": "Brokerage"
+   },
+   "TOPXX": {
+    "y": 3.9,
+    "name": "Federated Hermes Treasury Obligations Fund – Premier Class",
+    "eligibility": "IAP"
+   },
    "UTIXX": {
-    "y": 3.89,
+    "y": 3.92,
     "name": "Federated Hermes U.S. Treasury Cash Reserves – Institutional Class",
     "eligibility": "Brokerage"
    },
    "UTPXX": {
-    "y": 3.94,
+    "y": 3.96,
     "name": "Federated Hermes U.S. Treasury Cash Reserves – Premier Class",
     "eligibility": "IAP"
    },
    "FIGXX": {
-    "y": 3.88,
+    "y": 3.89,
     "name": "Fidelity Investments Money Market Government Portfolio – Class I",
     "eligibility": "Brokerage"
    },
    "FRGXX": {
-    "y": 3.92,
+    "y": 3.93,
     "name": "Fidelity Investments Money Market Government Portfolio – Institutional Class",
     "eligibility": "IAP"
    },
    "FISXX": {
-    "y": 3.91,
+    "y": 3.92,
     "name": "Fidelity Investments Money Market Treasury Portfolio – Class I",
     "eligibility": "Brokerage"
    },
    "FRBXX": {
-    "y": 3.95,
+    "y": 3.96,
     "name": "Fidelity Investments Money Market Treasury Portfolio – Institutional Class",
     "eligibility": "IAP"
    },
@@ -79,17 +104,32 @@
     "eligibility": "IAP"
    },
    "TMCXX": {
-    "y": 3.98,
+    "y": 3.99,
     "name": "BlackRock Liquidity Funds: TempCash Fund – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
+   "POIXX": {
+    "y": 4.0,
+    "name": "Federated Hermes Institutional Prime Obligations Fund – Institutional Class",
+    "eligibility": "Brokerage, IAP"
+   },
    "MCSXX": {
-    "y": 2.24,
+    "y": 2.21,
     "name": "BlackRock Liquidity Funds: MuniCash – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
+   "FFTXX": {
+    "y": 2.25,
+    "name": "Federated Hermes Institutional Tax-Free Cash Trust – Institutional Class",
+    "eligibility": "Brokerage"
+   },
+   "FTFXX": {
+    "y": 2.3,
+    "name": "Federated Hermes Institutional Tax-Free Cash Trust – Premier Class",
+    "eligibility": "IAP"
+   },
    "BFRXX": {
-    "y": 3.45,
+    "y": 3.46,
     "name": "BlackRock Liquidity Funds: FedFund – Cash Reserve Class",
     "eligibility": "Sweep only"
    },
@@ -290,7 +330,7 @@
    "asof": "2026-11-30",
    "source": "State Street (30-day SEC yield)",
    "fetched": "2026-12-02",
-   "ytm": 4.13
+   "ytm": 4.22
   }
  },
  "cutoffs": {
