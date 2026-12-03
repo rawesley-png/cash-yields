@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/3/2026 8:21 AM ET",
+ "updated": "Thu 12/3/2026 10:07 AM ET",
  "run_date": "2026-12-03",
  "first_run": false,
  "compared_with": "2026-12-02",
@@ -1798,7 +1798,7 @@
    "term_weeks": null,
    "expense_ratio": 0.09,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
-   "ytm": 4.16,
+   "ytm": 4.14,
    "yields": {
     "sponsor": {
      "y": 3.93,
