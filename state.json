@@ -195,57 +195,35 @@
  "auctions": {
   "fetched": "2026-12-03",
   "by_term": {
-   "BILL-4W": [
-    {
-     "close_date": "2026-12-03",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-08",
-     "maturity": "2027-01-05",
-     "cusip": "912797WN3",
-     "announced": "2026-12-01"
-    }
-   ],
-   "BILL-8W": [
-    {
-     "close_date": "2026-12-03",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-08",
-     "maturity": "2027-02-02",
-     "cusip": "912797WS2",
-     "announced": "2026-12-01"
-    }
-   ],
    "BILL-13W": [
     {
-     "close_date": null,
+     "close_date": "2026-12-07",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-10",
-     "maturity": null,
+     "maturity": "2027-03-11",
      "cusip": "912797WK9",
      "announced": "2026-12-03"
     }
    ],
    "BILL-26W": [
     {
-     "close_date": null,
+     "close_date": "2026-12-07",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-10",
-     "maturity": null,
+     "maturity": "2027-06-10",
      "cusip": "912797VF1",
      "announced": "2026-12-03"
     }
    ],
    "BILL-6W": [
     {
-     "close_date": null,
+     "close_date": "2026-12-08",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-10",
-     "maturity": null,
+     "maturity": "2027-01-21",
      "cusip": "912797TM9",
      "announced": "2026-12-03"
     }
@@ -316,7 +294,7 @@
   },
   "BIL": {
    "y": 3.95,
-   "asof": "2026-12-01",
+   "asof": "2026-12-02",
    "source": "State Street (30-day SEC yield)",
    "fetched": "2026-12-03",
    "ytm": 4.22
