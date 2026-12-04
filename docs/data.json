@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/4/2026 3:57 PM ET",
+ "updated": "Fri 12/4/2026 5:02 PM ET",
  "run_date": "2026-12-04",
  "first_run": false,
  "compared_with": "2026-12-03",
@@ -1802,12 +1802,12 @@
    "yields": {
     "sponsor": {
      "y": 3.94,
-     "asof": "2026-12-02",
+     "asof": "2026-12-03",
      "source": "iShares (30-day SEC yield)"
     }
    },
    "gross": 3.94,
-   "gross_asof": "2026-12-02",
+   "gross_asof": "2026-12-03",
    "gross_source": "iShares (30-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -1830,8 +1830,8 @@
     "foundation": 3.8852
    },
    "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Mon 12/7"
+    "cutoff": "market closed — next session Mon 12/7 9:30 a.m. ET",
+    "cash": "T+1 = Tue 12/8 (traded Mon 12/7)"
    },
    "can_recommend": true,
    "columns": [
@@ -1887,8 +1887,8 @@
     "foundation": 3.8951
    },
    "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Mon 12/7"
+    "cutoff": "market closed — next session Mon 12/7 9:30 a.m. ET",
+    "cash": "T+1 = Tue 12/8 (traded Mon 12/7)"
    },
    "can_recommend": true,
    "columns": [
@@ -1937,8 +1937,8 @@
     "foundation": null
    },
    "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Mon 12/7"
+    "cutoff": "market closed — next session Mon 12/7 9:30 a.m. ET",
+    "cash": "T+1 = Tue 12/8 (traded Mon 12/7)"
    },
    "can_recommend": false,
    "columns": [
@@ -2007,7 +2007,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Tue 12/8; secondary: during trading hours",
-    "cash": "next auction settles Tue 12/15; secondary bought today settles T+1 = Mon 12/7"
+    "cash": "next auction settles Tue 12/15; secondary bought Mon 12/7 settles T+1 = Tue 12/8"
    },
    "can_recommend": true,
    "columns": []
@@ -2083,7 +2083,7 @@
    },
    "timing": {
     "cutoff": "next auction closes Tue 12/8 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Thu 12/10; secondary bought today settles T+1 = Mon 12/7"
+    "cash": "auction settles Thu 12/10; secondary bought Mon 12/7 settles T+1 = Tue 12/8"
    },
    "can_recommend": true,
    "columns": []
@@ -2150,7 +2150,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Tue 12/8; secondary: during trading hours",
-    "cash": "next auction settles Tue 12/15; secondary bought today settles T+1 = Mon 12/7"
+    "cash": "next auction settles Tue 12/15; secondary bought Mon 12/7 settles T+1 = Tue 12/8"
    },
    "can_recommend": true,
    "columns": []
@@ -2226,7 +2226,7 @@
    },
    "timing": {
     "cutoff": "next auction closes Mon 12/7 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Thu 12/10; secondary bought today settles T+1 = Mon 12/7"
+    "cash": "auction settles Thu 12/10; secondary bought Mon 12/7 settles T+1 = Tue 12/8"
    },
    "can_recommend": true,
    "columns": []
@@ -2293,7 +2293,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Tue 12/8; secondary: during trading hours",
-    "cash": "next auction settles Tue 12/15; secondary bought today settles T+1 = Mon 12/7"
+    "cash": "next auction settles Tue 12/15; secondary bought Mon 12/7 settles T+1 = Tue 12/8"
    },
    "can_recommend": true,
    "columns": []
@@ -2369,7 +2369,7 @@
    },
    "timing": {
     "cutoff": "next auction closes Mon 12/7 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Thu 12/10; secondary bought today settles T+1 = Mon 12/7"
+    "cash": "auction settles Thu 12/10; secondary bought Mon 12/7 settles T+1 = Tue 12/8"
    },
    "can_recommend": true,
    "columns": []
@@ -2426,7 +2426,7 @@
    },
    "timing": {
     "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought today settles T+1 = Mon 12/7"
+    "cash": "secondary bought Mon 12/7 settles T+1 = Tue 12/8"
    },
    "can_recommend": true,
    "columns": []
