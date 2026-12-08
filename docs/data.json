@@ -1,5 +1,5 @@
 {
- "updated": "Mon 12/7/2026 7:31 PM ET",
+ "updated": "Mon 12/7/2026 9:12 PM ET",
  "run_date": "2026-12-07",
  "first_run": false,
  "compared_with": "2026-12-04",
@@ -138,13 +138,13 @@
     },
     "sponsor": {
      "y": 3.93,
-     "asof": "2026-12-04",
+     "asof": "2026-12-07",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
    "gross": 3.93,
-   "gross_asof": "2026-12-04",
-   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "gross_asof": "2026-12-07",
+   "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
     "time": "14:30",
@@ -325,14 +325,14 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.89,
-     "asof": "2026-12-04",
+     "y": 3.88,
+     "asof": "2026-12-07",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
-   "gross": 3.89,
-   "gross_asof": "2026-12-04",
-   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "gross": 3.88,
+   "gross_asof": "2026-12-07",
+   "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
     "time": "17:00",
@@ -350,10 +350,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.2023,
-    "sc_trust": 2.2023,
-    "fl_trust": 2.3029,
-    "foundation": 3.8359
+    "sc_partner": 2.1966,
+    "sc_trust": 2.1966,
+    "fl_trust": 2.297,
+    "foundation": 3.8261
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -506,14 +506,14 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.86,
-     "asof": "2026-12-04",
+     "y": 3.85,
+     "asof": "2026-12-07",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
-   "gross": 3.86,
-   "gross_asof": "2026-12-04",
-   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "gross": 3.85,
+   "gross_asof": "2026-12-07",
+   "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
     "time": "17:00",
@@ -531,10 +531,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.1916,
-    "sc_trust": 2.1916,
-    "fl_trust": 2.2851,
-    "foundation": 3.8063
+    "sc_partner": 2.186,
+    "sc_trust": 2.186,
+    "fl_trust": 2.2792,
+    "foundation": 3.7965
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -746,13 +746,13 @@
     },
     "sponsor": {
      "y": 3.99,
-     "asof": "2026-12-04",
+     "asof": "2026-12-07",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
    "gross": 3.99,
-   "gross_asof": "2026-12-04",
-   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "gross_asof": "2026-12-07",
+   "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
     "time": "15:00",
@@ -868,13 +868,13 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 2.29,
-     "asof": "2026-12-06",
+     "y": 2.3,
+     "asof": "2026-12-07",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 2.29,
-   "gross_asof": "2026-12-06",
+   "gross": 2.3,
+   "gross_asof": "2026-12-07",
    "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
@@ -893,10 +893,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.1707,
-    "sc_trust": 2.1707,
-    "fl_trust": 2.29,
-    "foundation": 2.29
+    "sc_partner": 2.1802,
+    "sc_trust": 2.1802,
+    "fl_trust": 2.3,
+    "foundation": 2.3
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -933,13 +933,13 @@
     },
     "sponsor": {
      "y": 2.2,
-     "asof": "2026-12-04",
+     "asof": "2026-12-07",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
    "gross": 2.2,
-   "gross_asof": "2026-12-04",
-   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "gross_asof": "2026-12-07",
+   "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
     "time": "13:00",
@@ -1119,13 +1119,13 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 2.34,
-     "asof": "2026-12-06",
+     "y": 2.35,
+     "asof": "2026-12-07",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 2.34,
-   "gross_asof": "2026-12-06",
+   "gross": 2.35,
+   "gross_asof": "2026-12-07",
    "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
@@ -1144,10 +1144,10 @@
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
    "net": {
-    "sc_partner": 2.2181,
-    "sc_trust": 2.2181,
-    "fl_trust": 2.34,
-    "foundation": 2.34
+    "sc_partner": 2.2276,
+    "sc_trust": 2.2276,
+    "fl_trust": 2.35,
+    "foundation": 2.35
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -2525,12 +2525,12 @@
     "PD-100M",
     "FIGXX",
     "TSTXX",
-    "TOIXX",
-    "TFDXX",
     "FFTXX",
+    "TOIXX",
     "GOTXX",
     "PD-10M",
     "TFFXX",
+    "TFDXX",
     "GOIXX",
     "MCSXX",
     "PD-5M",
@@ -2573,8 +2573,8 @@
     "GOTXX",
     "PD-10M",
     "TOIXX",
-    "TFDXX",
     "TFFXX",
+    "TFDXX",
     "GOIXX",
     "PD-5M",
     "PD-2.5M",
@@ -2615,16 +2615,16 @@
  ],
  "checks": {
   "muni": {
-   "ratio": 0.5827,
+   "ratio": 0.5852,
    "be_sc": 0.6245,
    "be_fl": 0.592,
-   "fftxx": 2.29,
+   "fftxx": 2.3,
    "tttxx": 3.93,
    "sc": "green",
    "fl": "green"
   },
   "repo": {
-   "bp": -4,
+   "bp": -5,
    "status": "green"
   },
   "bill_premium": {

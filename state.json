@@ -275,31 +275,31 @@
  "sponsor": {
   "TTTXX": {
    "y": 3.93,
-   "asof": "2026-12-04",
+   "asof": "2026-12-07",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-07"
   },
   "TSTXX": {
-   "y": 3.89,
-   "asof": "2026-12-04",
+   "y": 3.88,
+   "asof": "2026-12-07",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-07"
   },
   "TFDXX": {
-   "y": 3.86,
-   "asof": "2026-12-04",
+   "y": 3.85,
+   "asof": "2026-12-07",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-07"
   },
   "TMCXX": {
    "y": 3.99,
-   "asof": "2026-12-04",
+   "asof": "2026-12-07",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-07"
   },
   "MCSXX": {
    "y": 2.2,
-   "asof": "2026-12-04",
+   "asof": "2026-12-07",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-07"
   },
@@ -310,8 +310,8 @@
    "fetched": "2026-12-07"
   },
   "FFTXX": {
-   "y": 2.29,
-   "asof": "2026-12-06",
+   "y": 2.3,
+   "asof": "2026-12-07",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-07"
   },
@@ -322,8 +322,8 @@
    "fetched": "2026-12-07"
   },
   "FTFXX": {
-   "y": 2.34,
-   "asof": "2026-12-06",
+   "y": 2.35,
+   "asof": "2026-12-07",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-07"
   },
