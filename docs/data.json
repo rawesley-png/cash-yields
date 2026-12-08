@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/8/2026 5:23 PM ET",
+ "updated": "Tue 12/8/2026 6:37 PM ET",
  "run_date": "2026-12-08",
  "first_run": false,
  "compared_with": "2026-12-07",
@@ -202,14 +202,14 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.93,
-     "asof": "2026-12-07",
+     "y": 3.94,
+     "asof": "2026-12-08",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 3.93,
-   "gross_asof": "2026-12-07",
-   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "gross": 3.94,
+   "gross_asof": "2026-12-08",
+   "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
     "time": "15:00",
@@ -227,10 +227,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.3266,
-    "sc_trust": 2.3266,
-    "fl_trust": 2.3266,
-    "foundation": 3.8754
+    "sc_partner": 2.3325,
+    "sc_trust": 2.3325,
+    "fl_trust": 2.3325,
+    "foundation": 3.8852
    },
    "timing": {
     "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -1055,13 +1055,13 @@
     },
     "sponsor": {
      "y": 3.98,
-     "asof": "2026-12-07",
+     "asof": "2026-12-08",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
    "gross": 3.98,
-   "gross_asof": "2026-12-07",
-   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "gross_asof": "2026-12-08",
+   "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
     "time": "15:00",

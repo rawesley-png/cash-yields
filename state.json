@@ -295,8 +295,8 @@
    "fetched": "2026-12-08"
   },
   "UTIXX": {
-   "y": 3.93,
-   "asof": "2026-12-07",
+   "y": 3.94,
+   "asof": "2026-12-08",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-08"
   },
@@ -308,7 +308,7 @@
   },
   "UTPXX": {
    "y": 3.98,
-   "asof": "2026-12-07",
+   "asof": "2026-12-08",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-08"
   },
