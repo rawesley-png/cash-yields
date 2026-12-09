@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-08",
+  "summary": "1 change against the previous day's run",
+  "items": [
+   {
+    "kind": "muni",
+    "label": "Muni test",
+    "text": "Muni test (FL) flipped: FFTXX wins for sitting cash (ratio 59.5%)",
+    "alert": true
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "summary": "4 changes against the previous day's run",
   "items": [

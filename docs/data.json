@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/8/2026 6:37 PM ET",
+ "updated": "Tue 12/8/2026 7:49 PM ET",
  "run_date": "2026-12-08",
  "first_run": false,
  "compared_with": "2026-12-07",
@@ -868,14 +868,14 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 2.3,
-     "asof": "2026-12-07",
+     "y": 2.34,
+     "asof": "2026-12-08",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 2.3,
-   "gross_asof": "2026-12-07",
-   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "gross": 2.34,
+   "gross_asof": "2026-12-08",
+   "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
     "time": "13:00",
@@ -893,10 +893,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.1802,
-    "sc_trust": 2.1802,
-    "fl_trust": 2.3,
-    "foundation": 2.3
+    "sc_partner": 2.2181,
+    "sc_trust": 2.2181,
+    "fl_trust": 2.34,
+    "foundation": 2.34
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -1119,14 +1119,14 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 2.35,
-     "asof": "2026-12-07",
+     "y": 2.39,
+     "asof": "2026-12-08",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 2.35,
-   "gross_asof": "2026-12-07",
-   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "gross": 2.39,
+   "gross_asof": "2026-12-08",
+   "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
     "time": "13:00",
@@ -1144,10 +1144,10 @@
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
    "net": {
-    "sc_partner": 2.2276,
-    "sc_trust": 2.2276,
-    "fl_trust": 2.35,
-    "foundation": 2.35
+    "sc_partner": 2.2655,
+    "sc_trust": 2.2655,
+    "fl_trust": 2.39,
+    "foundation": 2.39
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -2423,10 +2423,10 @@
     "GOTXX",
     "TFFXX",
     "FISXX",
+    "FFTXX",
     "TSTXX",
     "FIGXX",
     "TFDXX",
-    "FFTXX",
     "TMCXX",
     "POIXX",
     "GOIXX",
@@ -2468,10 +2468,10 @@
     "GOTXX",
     "TFFXX",
     "FISXX",
+    "FFTXX",
     "TSTXX",
     "FIGXX",
     "TFDXX",
-    "FFTXX",
     "TMCXX",
     "POIXX",
     "GOIXX",
@@ -2508,6 +2508,7 @@
     "POIXX",
     "TMCXX",
     "FSIXX",
+    "FFTXX",
     "BIL",
     "SGOV",
     "UTIXX",
@@ -2516,7 +2517,6 @@
     "PD-100M",
     "TSTXX",
     "FIGXX",
-    "FFTXX",
     "GOTXX",
     "PD-10M",
     "TFDXX",
@@ -2606,13 +2606,13 @@
  ],
  "checks": {
   "muni": {
-   "ratio": 0.5852,
+   "ratio": 0.5954,
    "be_sc": 0.6245,
    "be_fl": 0.592,
-   "fftxx": 2.3,
+   "fftxx": 2.34,
    "tttxx": 3.93,
    "sc": "green",
-   "fl": "green"
+   "fl": "amber"
   },
   "repo": {
    "bp": -5,
@@ -2781,8 +2781,27 @@
   "upcoming": [],
   "fetched": "2026-12-04"
  },
- "since_last_run": [],
+ "since_last_run": [
+  {
+   "kind": "muni",
+   "label": "Muni test",
+   "text": "Muni test (FL) flipped: FFTXX wins for sitting cash (ratio 59.5%)",
+   "alert": true
+  }
+ ],
  "changelog": [
+  {
+   "date": "2026-12-08",
+   "summary": "1 change against the previous day's run",
+   "items": [
+    {
+     "kind": "muni",
+     "label": "Muni test",
+     "text": "Muni test (FL) flipped: FFTXX wins for sitting cash (ratio 59.5%)",
+     "alert": true
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "summary": "4 changes against the previous day's run",

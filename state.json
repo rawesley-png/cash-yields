@@ -301,8 +301,8 @@
    "fetched": "2026-12-08"
   },
   "FFTXX": {
-   "y": 2.3,
-   "asof": "2026-12-07",
+   "y": 2.34,
+   "asof": "2026-12-08",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-08"
   },
@@ -313,8 +313,8 @@
    "fetched": "2026-12-08"
   },
   "FTFXX": {
-   "y": 2.35,
-   "asof": "2026-12-07",
+   "y": 2.39,
+   "asof": "2026-12-08",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-08"
   },
@@ -504,7 +504,7 @@
   "early_seen": [],
   "muni": {
    "sc": "green",
-   "fl": "green"
+   "fl": "amber"
   }
  },
  "baseline": {
