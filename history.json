@@ -1171,5 +1171,74 @@
     "d52": "BILL-52W"
    }
   }
+ },
+ {
+  "date": "2026-12-09",
+  "gross": {
+   "FSIXX": 3.98,
+   "TTTXX": 3.94,
+   "UTIXX": 3.94,
+   "GOTXX": 3.87,
+   "TSTXX": 3.88,
+   "FISXX": 3.92,
+   "TFFXX": 3.82,
+   "TFDXX": 3.85,
+   "FIGXX": 3.88,
+   "TOIXX": 3.83,
+   "GOIXX": 3.8,
+   "TMCXX": 3.98,
+   "POIXX": 3.99,
+   "FFTXX": 2.43,
+   "MCSXX": 2.24,
+   "FRSXX": 4.02,
+   "UTPXX": 3.98,
+   "FTFXX": 2.48,
+   "BTFXX": 3.54,
+   "BFRXX": 3.45,
+   "PD-100M": 3.92,
+   "PD-10M": 3.87,
+   "PD-5M": 3.61,
+   "PD-2.5M": 3.51,
+   "PD-<2.5M": 3.15,
+   "ISA": 2.12,
+   "MLBDP-1": 0.01,
+   "MLBDP-4": 0.15,
+   "MLBDP-5": 3.35,
+   "SGOV": 3.96,
+   "BIL": 3.96,
+   "BILL-4W": 4.17,
+   "BILL-6W": 4.23,
+   "BILL-8W": 4.24,
+   "BILL-13W": 4.37,
+   "BILL-17W": 4.46,
+   "BILL-26W": 4.56,
+   "BILL-52W": 4.7
+  },
+  "picks": {
+   "sc_partner": {
+    "same": "FSIXX",
+    "next": "FSIXX",
+    "d13": "BILL-8W",
+    "d52": "BILL-52W"
+   },
+   "sc_trust": {
+    "same": "FSIXX",
+    "next": "FSIXX",
+    "d13": "BILL-8W",
+    "d52": "BILL-52W"
+   },
+   "fl_trust": {
+    "same": "FSIXX",
+    "next": "FFTXX",
+    "d13": "BILL-8W",
+    "d52": "BILL-52W"
+   },
+   "foundation": {
+    "same": "FSIXX",
+    "next": "FSIXX",
+    "d13": "BILL-8W",
+    "d52": "BILL-52W"
+   }
+  }
  }
 ]

@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-09",
+  "summary": "1 change against the previous day's run",
+  "items": [
+   {
+    "kind": "pick",
+    "label": "FL trust",
+    "entity": "fl_trust",
+    "column": "next",
+    "old": "FSIXX",
+    "new": "FFTXX",
+    "old_net": 2.3502,
+    "new_net": 2.43,
+    "text": "FL trust · Next day, no date: FSIXX (2.35% net) → FFTXX (2.43% net)",
+    "alert": true
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "summary": "1 change against the previous day's run",
   "items": [
