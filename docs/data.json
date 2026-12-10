@@ -1,9 +1,9 @@
 {
- "updated": "Wed 12/9/2026 10:14 PM ET",
- "run_date": "2026-12-09",
+ "updated": "Thu 12/10/2026 12:05 AM ET",
+ "run_date": "2026-12-10",
  "first_run": false,
- "compared_with": "2026-12-08",
- "dated_start": "2026-12-10",
+ "compared_with": "2026-12-09",
+ "dated_start": "2026-12-11",
  "entities": [
   {
    "key": "sc_partner",
@@ -104,7 +104,7 @@
    },
    "timing": {
     "cutoff": "4:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 4:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 4:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -156,7 +156,7 @@
     "source": "BlackRock fact sheet Oct 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-09"
+    "verified": "2026-12-10"
    },
    "caveat": null,
    "status": "ranked",
@@ -169,7 +169,7 @@
    },
    "timing": {
     "cutoff": "2:30 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 2:30 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 2:30 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -218,10 +218,10 @@
     "buy": "15:00",
     "sell": "15:00",
     "early_time": null,
-    "source": "Federated page 12/9/2026",
+    "source": "Federated page 12/10/2026",
     "refreshed_today": true,
     "t1_time": "16:00",
-    "verified": "2026-12-09"
+    "verified": "2026-12-10"
    },
    "caveat": null,
    "status": "ranked",
@@ -234,7 +234,7 @@
    },
    "timing": {
     "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 3:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 3:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -292,7 +292,7 @@
    },
    "timing": {
     "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Thu 12/10"
+    "cash": "same day only if Merrill confirms the cutoff; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -344,7 +344,7 @@
     "source": "BlackRock fact sheet Oct 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-09"
+    "verified": "2026-12-10"
    },
    "caveat": null,
    "status": "ranked",
@@ -357,7 +357,7 @@
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 5:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -415,7 +415,7 @@
    },
    "timing": {
     "cutoff": "4:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 4:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 4:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -473,7 +473,7 @@
    },
    "timing": {
     "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Thu 12/10"
+    "cash": "same day only if Merrill confirms the cutoff; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -525,7 +525,7 @@
     "source": "BlackRock fact sheet Oct 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-09"
+    "verified": "2026-12-10"
    },
    "caveat": null,
    "status": "ranked",
@@ -538,7 +538,7 @@
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 5:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -596,7 +596,7 @@
    },
    "timing": {
     "cutoff": "4:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 4:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 4:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -654,7 +654,7 @@
    },
    "timing": {
     "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Thu 12/10"
+    "cash": "same day only if Merrill confirms the cutoff; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -712,7 +712,7 @@
    },
    "timing": {
     "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Thu 12/10"
+    "cash": "same day only if Merrill confirms the cutoff; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -764,7 +764,7 @@
     "source": "BlackRock fact sheet Oct 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-09"
+    "verified": "2026-12-10"
    },
    "caveat": "Prime fund: floating NAV, liquidity fees possible — above the recommended risk tier.",
    "status": "ranked",
@@ -777,7 +777,7 @@
    },
    "timing": {
     "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 3:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 3:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -835,7 +835,7 @@
    },
    "timing": {
     "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Thu 12/10"
+    "cash": "same day only if Merrill confirms the cutoff; otherwise Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -884,10 +884,10 @@
     "buy": "13:00",
     "sell": "13:00",
     "early_time": null,
-    "source": "Federated page 12/9/2026",
+    "source": "Federated page 12/10/2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-09"
+    "verified": "2026-12-10"
    },
    "caveat": "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber.",
    "status": "ranked",
@@ -900,7 +900,7 @@
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "same day only if ordered by 1:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "same day only if ordered by 1:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -951,7 +951,7 @@
     "source": "BlackRock fact sheet Oct 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-09"
+    "verified": "2026-12-10"
    },
    "caveat": "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber.",
    "status": "ranked",
@@ -964,7 +964,7 @@
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "same day only if ordered by 1:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "same day only if ordered by 1:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -1021,7 +1021,7 @@
    },
    "timing": {
     "cutoff": "4:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 4:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 4:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -1070,10 +1070,10 @@
     "buy": "15:00",
     "sell": "15:00",
     "early_time": null,
-    "source": "Federated page 12/9/2026",
+    "source": "Federated page 12/10/2026",
     "refreshed_today": true,
     "t1_time": "16:00",
-    "verified": "2026-12-09"
+    "verified": "2026-12-10"
    },
    "caveat": null,
    "status": "excluded",
@@ -1086,7 +1086,7 @@
    },
    "timing": {
     "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 3:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "today if ordered by 3:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -1135,10 +1135,10 @@
     "buy": "13:00",
     "sell": "13:00",
     "early_time": null,
-    "source": "Federated page 12/9/2026",
+    "source": "Federated page 12/10/2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-09"
+    "verified": "2026-12-10"
    },
    "caveat": "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber.",
    "status": "excluded",
@@ -1151,7 +1151,7 @@
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "same day only if ordered by 1:00 p.m. ET; otherwise Thu 12/10"
+    "cash": "same day only if ordered by 1:00 p.m. ET; otherwise Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -1323,7 +1323,7 @@
    },
    "timing": {
     "cutoff": "by instruction",
-    "cash": "posts Thu 12/10"
+    "cash": "posts Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -1379,7 +1379,7 @@
    },
    "timing": {
     "cutoff": "by instruction",
-    "cash": "posts Thu 12/10"
+    "cash": "posts Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -1435,7 +1435,7 @@
    },
    "timing": {
     "cutoff": "by instruction",
-    "cash": "posts Thu 12/10"
+    "cash": "posts Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -1491,7 +1491,7 @@
    },
    "timing": {
     "cutoff": "by instruction",
-    "cash": "posts Thu 12/10"
+    "cash": "posts Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -1547,7 +1547,7 @@
    },
    "timing": {
     "cutoff": "by instruction",
-    "cash": "posts Thu 12/10"
+    "cash": "posts Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -1603,7 +1603,7 @@
    },
    "timing": {
     "cutoff": "by instruction",
-    "cash": "posts Thu 12/10"
+    "cash": "posts Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -1830,8 +1830,8 @@
     "foundation": 3.905
    },
    "timing": {
-    "cutoff": "market closed — next session Thu 12/10 9:30 a.m. ET",
-    "cash": "T+1 = Fri 12/11 (traded Thu 12/10)"
+    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
+    "cash": "T+1 = Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -1887,8 +1887,8 @@
     "foundation": 3.905
    },
    "timing": {
-    "cutoff": "market closed — next session Thu 12/10 9:30 a.m. ET",
-    "cash": "T+1 = Fri 12/11 (traded Thu 12/10)"
+    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
+    "cash": "T+1 = Fri 12/11"
    },
    "can_recommend": true,
    "columns": [
@@ -1937,8 +1937,8 @@
     "foundation": null
    },
    "timing": {
-    "cutoff": "market closed — next session Thu 12/10 9:30 a.m. ET",
-    "cash": "T+1 = Fri 12/11 (traded Thu 12/10)"
+    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
+    "cash": "T+1 = Fri 12/11"
    },
    "can_recommend": false,
    "columns": [
@@ -2007,7 +2007,7 @@
    },
    "timing": {
     "cutoff": "next auction closes Thu 12/10 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Tue 12/15; secondary bought Thu 12/10 settles T+1 = Fri 12/11"
+    "cash": "auction settles Tue 12/15; secondary bought today settles T+1 = Fri 12/11"
    },
    "can_recommend": true,
    "columns": []
@@ -2074,7 +2074,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Thu 12/10; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/17; secondary bought Thu 12/10 settles T+1 = Fri 12/11"
+    "cash": "next auction settles Thu 12/17; secondary bought today settles T+1 = Fri 12/11"
    },
    "can_recommend": true,
    "columns": []
@@ -2141,7 +2141,7 @@
    },
    "timing": {
     "cutoff": "next auction closes Thu 12/10 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Tue 12/15; secondary bought Thu 12/10 settles T+1 = Fri 12/11"
+    "cash": "auction settles Tue 12/15; secondary bought today settles T+1 = Fri 12/11"
    },
    "can_recommend": true,
    "columns": []
@@ -2208,7 +2208,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Thu 12/10; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/17; secondary bought Thu 12/10 settles T+1 = Fri 12/11"
+    "cash": "next auction settles Thu 12/17; secondary bought today settles T+1 = Fri 12/11"
    },
    "can_recommend": true,
    "columns": []
@@ -2265,7 +2265,7 @@
    },
    "timing": {
     "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought Thu 12/10 settles T+1 = Fri 12/11"
+    "cash": "secondary bought today settles T+1 = Fri 12/11"
    },
    "can_recommend": true,
    "columns": []
@@ -2332,7 +2332,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Thu 12/10; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/17; secondary bought Thu 12/10 settles T+1 = Fri 12/11"
+    "cash": "next auction settles Thu 12/17; secondary bought today settles T+1 = Fri 12/11"
    },
    "can_recommend": true,
    "columns": []
@@ -2389,7 +2389,7 @@
    },
    "timing": {
     "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought Thu 12/10 settles T+1 = Fri 12/11"
+    "cash": "secondary bought today settles T+1 = Fri 12/11"
    },
    "can_recommend": true,
    "columns": []
@@ -2635,37 +2635,37 @@
   {
    "name": "TreasuryDirect auction calendar",
    "ok": true,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "note": "fetched today"
   },
   {
    "name": "BlackRock daily yields",
    "ok": true,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "note": "5 of 5 updated today"
   },
   {
    "name": "Federated Hermes daily yields",
    "ok": true,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "note": "4 of 4 updated today"
   },
   {
    "name": "ETF sponsor pages",
    "ok": true,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "note": "2 of 2 updated today"
   },
   {
    "name": "BlackRock fact sheets (cutoffs)",
    "ok": true,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "note": "fetched today"
   },
   {
    "name": "Federated Hermes pages (cutoffs)",
    "ok": true,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "note": "fetched today"
   }
  ],
@@ -2768,24 +2768,131 @@
     "name": "New Year’s Day 2027/2028"
    }
   ],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "date": "2026-12-24",
+    "kind": "early",
+    "name": "Christmas Day",
+    "time": "14:00"
+   }
+  ],
   "fetched": "2026-12-04"
  },
  "since_last_run": [
   {
    "kind": "pick",
+   "label": "SC partners",
+   "entity": "sc_partner",
+   "column": "d13",
+   "old": "BILL-8W",
+   "new": "BILL-13W",
+   "old_net": 2.5101,
+   "new_net": 2.587,
+   "text": "SC partners · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "SC trust",
+   "entity": "sc_trust",
+   "column": "d13",
+   "old": "BILL-8W",
+   "new": "BILL-13W",
+   "old_net": 2.5101,
+   "new_net": 2.587,
+   "text": "SC trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
    "label": "FL trust",
    "entity": "fl_trust",
-   "column": "next",
-   "old": "FSIXX",
-   "new": "FFTXX",
-   "old_net": 2.3502,
-   "new_net": 2.43,
-   "text": "FL trust · Next day, no date: FSIXX (2.35% net) → FFTXX (2.43% net)",
+   "column": "d13",
+   "old": "BILL-8W",
+   "new": "BILL-13W",
+   "old_net": 2.5101,
+   "new_net": 2.587,
+   "text": "FL trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
    "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "Foundation",
+   "entity": "foundation",
+   "column": "d13",
+   "old": "BILL-8W",
+   "new": "BILL-13W",
+   "old_net": 4.1811,
+   "new_net": 4.3093,
+   "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.18% net) → BILL-13W (4.31% net)",
+   "alert": true
+  },
+  {
+   "kind": "early_close",
+   "label": "Calendar",
+   "text": "SIFMA early close (2:00 p.m. ET) on Thu 12/24 is now inside the next 10 business days (Christmas Day)"
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-10",
+   "summary": "5 changes against the previous day's run",
+   "items": [
+    {
+     "kind": "pick",
+     "label": "SC partners",
+     "entity": "sc_partner",
+     "column": "d13",
+     "old": "BILL-8W",
+     "new": "BILL-13W",
+     "old_net": 2.5101,
+     "new_net": 2.587,
+     "text": "SC partners · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "SC trust",
+     "entity": "sc_trust",
+     "column": "d13",
+     "old": "BILL-8W",
+     "new": "BILL-13W",
+     "old_net": 2.5101,
+     "new_net": 2.587,
+     "text": "SC trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "FL trust",
+     "entity": "fl_trust",
+     "column": "d13",
+     "old": "BILL-8W",
+     "new": "BILL-13W",
+     "old_net": 2.5101,
+     "new_net": 2.587,
+     "text": "FL trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "Foundation",
+     "entity": "foundation",
+     "column": "d13",
+     "old": "BILL-8W",
+     "new": "BILL-13W",
+     "old_net": 4.1811,
+     "new_net": 4.3093,
+     "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.18% net) → BILL-13W (4.31% net)",
+     "alert": true
+    },
+    {
+     "kind": "early_close",
+     "label": "Calendar",
+     "text": "SIFMA early close (2:00 p.m. ET) on Thu 12/24 is now inside the next 10 business days (Christmas Day)"
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "summary": "1 change against the previous day's run",

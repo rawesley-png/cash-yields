@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-10",
+  "summary": "5 changes against the previous day's run",
+  "items": [
+   {
+    "kind": "pick",
+    "label": "SC partners",
+    "entity": "sc_partner",
+    "column": "d13",
+    "old": "BILL-8W",
+    "new": "BILL-13W",
+    "old_net": 2.5101,
+    "new_net": 2.587,
+    "text": "SC partners · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "SC trust",
+    "entity": "sc_trust",
+    "column": "d13",
+    "old": "BILL-8W",
+    "new": "BILL-13W",
+    "old_net": 2.5101,
+    "new_net": 2.587,
+    "text": "SC trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "FL trust",
+    "entity": "fl_trust",
+    "column": "d13",
+    "old": "BILL-8W",
+    "new": "BILL-13W",
+    "old_net": 2.5101,
+    "new_net": 2.587,
+    "text": "FL trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "Foundation",
+    "entity": "foundation",
+    "column": "d13",
+    "old": "BILL-8W",
+    "new": "BILL-13W",
+    "old_net": 4.1811,
+    "new_net": 4.3093,
+    "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.18% net) → BILL-13W (4.31% net)",
+    "alert": true
+   },
+   {
+    "kind": "early_close",
+    "label": "Calendar",
+    "text": "SIFMA early close (2:00 p.m. ET) on Thu 12/24 is now inside the next 10 business days (Christmas Day)"
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "summary": "1 change against the previous day's run",
   "items": [
