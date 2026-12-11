@@ -17,7 +17,10 @@
    "settlement_note": "Same day for wire redemptions received before the strike; confirm with Merrill",
    "source": "merrill",
    "cutoff_verified": "Fidelity prospectus 5/30/2026",
-   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy"
+   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "11:45",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "TTTXX",
@@ -43,7 +46,10 @@
     "url": "https://www.blackrock.com/cash/literature/fact-sheet/brlf-treasury-trust-institutional-factsheet.pdf"
    },
    "early_close_time": "14:00",
-   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy"
+   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "13:45",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "UTIXX",
@@ -69,7 +75,10 @@
     "kind": "federated_page",
     "url": "https://www.federatedhermes.com/us/products/mutual-funds/us-treasury-cash-reserves/is.do"
    },
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "13:45",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "GOTXX",
@@ -87,7 +96,10 @@
    "nav_strike": "—",
    "settlement_note": "ask Merrill",
    "source": "merrill",
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "13:45",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "TSTXX",
@@ -112,7 +124,10 @@
     "kind": "blackrock_factsheet",
     "url": "https://www.blackrock.com/cash/literature/fact-sheet/brlf-t-fund-institutional-factsheet.pdf"
    },
-   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy"
+   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_settlement": "next",
+   "merrill_cutoff": "16:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "FISXX",
@@ -131,7 +146,10 @@
    "settlement_note": "Same day for wire redemptions before the strike",
    "source": "merrill",
    "cutoff_verified": "Fidelity prospectus 5/30/2026",
-   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy"
+   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "13:45",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "TFFXX",
@@ -149,7 +167,10 @@
    "nav_strike": "—",
    "settlement_note": "",
    "source": "merrill",
-   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy"
+   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_settlement": "next",
+   "merrill_cutoff": "14:30",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "TFDXX",
@@ -174,7 +195,10 @@
     "kind": "blackrock_factsheet",
     "url": "https://www.blackrock.com/cash/literature/fact-sheet/brlf-fedfund-institutional-factsheet.pdf"
    },
-   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy"
+   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "17:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "FIGXX",
@@ -193,7 +217,10 @@
    "settlement_note": "",
    "source": "merrill",
    "cutoff_verified": "Fidelity prospectus 5/30/2026",
-   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy"
+   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "13:45",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "TOIXX",
@@ -211,7 +238,10 @@
    "nav_strike": "—",
    "settlement_note": "",
    "source": "merrill",
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "13:45",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "GOIXX",
@@ -229,7 +259,10 @@
    "nav_strike": "—",
    "settlement_note": "",
    "source": "merrill",
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "13:45",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "TMCXX",
@@ -254,7 +287,10 @@
     "kind": "blackrock_factsheet",
     "url": "https://www.blackrock.com/cash/literature/fact-sheet/brlf-tempcash-institutional-factsheet.pdf"
    },
-   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy"
+   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_settlement": "next",
+   "merrill_cutoff": "15:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "POIXX",
@@ -272,7 +308,10 @@
    "nav_strike": "—",
    "settlement_note": "Floating NAV; fees possible",
    "source": "merrill",
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_settlement": "next",
+   "merrill_cutoff": "15:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "FFTXX",
@@ -298,7 +337,10 @@
     "kind": "federated_page",
     "url": "https://www.federatedhermes.com/us/products/mutual-funds/instl-tax-free-cash-trust/is.do"
    },
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_settlement": "next",
+   "merrill_cutoff": "13:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "MCSXX",
@@ -323,7 +365,10 @@
     "kind": "blackrock_factsheet",
     "url": "https://www.blackrock.com/cash/literature/fact-sheet/brlf-municash-institutional-factsheet.pdf"
    },
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_settlement": "next",
+   "merrill_cutoff": "13:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "FRSXX",
@@ -342,7 +387,10 @@
    "settlement_note": "Advisory-program accounts only",
    "source": "merrill",
    "cutoff_verified": "Fidelity prospectus 5/30/2026",
-   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy"
+   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "11:45",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "UTPXX",
@@ -394,7 +442,10 @@
     "kind": "federated_page",
     "url": "https://www.federatedhermes.com/us/products/mutual-funds/instl-tax-free-cash-trust/prm.do"
    },
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_settlement": "next",
+   "merrill_cutoff": "13:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "BTFXX",
@@ -446,8 +497,11 @@
    "cutoff_sell": "by instruction",
    "cutoff_time": null,
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
-   "source": "merrill"
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
+   "source": "merrill",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "17:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "PD-10M",
@@ -463,8 +517,11 @@
    "cutoff_sell": "by instruction",
    "cutoff_time": null,
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
-   "source": "merrill"
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
+   "source": "merrill",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "17:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "PD-5M",
@@ -480,8 +537,11 @@
    "cutoff_sell": "by instruction",
    "cutoff_time": null,
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
-   "source": "merrill"
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
+   "source": "merrill",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "17:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "PD-2.5M",
@@ -497,8 +557,11 @@
    "cutoff_sell": "by instruction",
    "cutoff_time": null,
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
-   "source": "merrill"
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
+   "source": "merrill",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "17:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "PD-<2.5M",
@@ -514,8 +577,11 @@
    "cutoff_sell": "by instruction",
    "cutoff_time": null,
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
-   "source": "merrill"
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
+   "source": "merrill",
+   "merrill_settlement": "same",
+   "merrill_cutoff": "17:00",
+   "merrill_cutoff_verified": "2026-12-11"
   },
   {
    "symbol": "ISA",

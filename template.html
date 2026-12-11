@@ -110,6 +110,7 @@
   .log .day p.sum { margin: 0 0 8px; color: var(--ink-2); font-size: 14px; }
   .log .item { display: grid; grid-template-columns: 92px 1fr; gap: 10px; padding: 6px 0; border-top: 1px solid var(--tile-edge); font-size: 14px; }
   .log .item .b { color: var(--ink-3); font-size: 12px; padding-top: 3px; }
+  .tag.warn { color: var(--amber); border-color: var(--amber); }
   .tag { display: inline-block; font-size: 11.5px; color: var(--ink-3); border: 1px solid var(--tile-edge); border-radius: 5px; padding: 0 5px; white-space: nowrap; }
   .rec .note { margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed var(--tile-edge); font-size: 13px; color: var(--ink-2); }
   .rec .note + .note { border-top: 0; padding-top: 0; margin-top: 4px; }
@@ -167,7 +168,9 @@
     const c = r.cutoff || {}; let t = c.merrill_time || c.time, flag = "";
     if (!t) return null;
     if (EARLY[tradeIso]) { if (c.early_time) { t = t < c.early_time ? t : c.early_time; flag = " (early close)"; } else flag = " (early close — confirm)"; }
-    return { t, flag, merrill: !!c.merrill_time };
+    if (c.merrill_time && EARLY[tradeIso]) flag = " (early close — confirm with Merrill)";
+    const stale = !!(c.merrill_time && c.merrill_verified && (D(nowET().iso) - D(c.merrill_verified)) / 864e5 > 90);
+    return { t, flag, merrill: !!c.merrill_time, stale, next: c.merrill_settlement === "next" };
   }
   function timing(r) {
     const n = nowET(), today = D(n.iso), open = isBD(today);
@@ -186,17 +189,20 @@
       if (a) return { cutoff: `next auction ${a.announced ? "to be announced " + md(D(a.announced)) : "not yet announced"}; secondary: during trading hours`, cash: `next auction settles ${md(D(a.issue))}; ${sec}` };
       return { cutoff: "no auction announced; secondary: during trading hours", cash: sec };
     }
-    if (r.category === "deposit") return r.same_day ? { cutoff: "automatic sweep", cash: "same day (sweep)" } : { cutoff: "by instruction", cash: `posts ${t1}` };
-    if (/sweep/.test(r.cutoff_buy || "")) return { cutoff: "automatic sweep", cash: "same day (sweep)" };
+    if (r.category === "deposit" && !(r.cutoff || {}).merrill_time) return r.same_day ? { cutoff: "automatic sweep", cash: "same day (sweep)" } : { cutoff: "by instruction", cash: `posts ${t1}` };
+    if (r.category === "fund" && /sweep/.test(r.cutoff_buy || "")) return { cutoff: "automatic sweep", cash: "same day (sweep)" };
     const fc = fundCutoff(r, isoOf(trade));
     if (!fc) return { cutoff: "not verified — ask Merrill", cash: `same day only if Merrill confirms the cutoff; otherwise ${t1}` };
     const t = fc.t;
-    const out = { cutoff: `${clock(t)} ${day}${fc.flag}`, tag: fc.merrill ? "Merrill cutoff" : "fund deadline — Merrill's not verified",
-      cash: r.same_day ? `${day} if ordered by ${clock(t)}; otherwise ${t1}` : `same day only if ordered by ${clock(t)}; otherwise ${t1}` };
+    const t2 = md(nextBD(nextBD(trade))), late = fc.next ? t2 : t1;      // when the cash arrives if today's cutoff is missed
+    const out = { cutoff: `${clock(t)} ${day}${fc.flag}`,
+      tag: fc.merrill ? (fc.stale ? `Merrill cutoff — re-verify, last checked ${mdy(r.cutoff.merrill_verified)}` : "Merrill cutoff") : "fund deadline — Merrill's not verified",
+      tagClass: fc.stale ? "warn" : "",
+      cash: r.same_day ? `${day} if ordered by ${clock(t)}; otherwise ${t1}` : fc.next ? `${t1} if ordered by ${clock(t)}; otherwise ${t2}` : `same day only if ordered by ${clock(t)}; otherwise ${t1}` };
     if (open) {
       const left = mins(t) - n.mins;
       if (left > 0) { out.live = `cutoff in ${dur(left)}`; out.liveClass = left <= 60 ? "soon" : "ok"; }
-      else { out.live = "cutoff passed"; out.liveClass = "past"; out.cash = `${t1} (today's cutoff has passed)`; }
+      else { out.live = "cutoff passed"; out.liveClass = "past"; out.cash = `${late} (today's cutoff has passed)`; }
     } else { out.live = "market closed today"; out.liveClass = "past"; }
     return out;
   }
@@ -206,7 +212,7 @@
   const money = net => net == null ? "—" : usd(net * 10000);
   const tier = r => `<span class="tier t${r.risk_tier}" title="Risk tier ${r.risk_tier}: ${esc(TIER[r.risk_tier])}">${r.risk_tier}</span>`;
   const grossLine = r => r.gross == null ? "no data" : r.category === "etf" ? `${pct(r.gross)} 30-day SEC${r.ytm != null ? ` · YTM ${pct(r.ytm)}` : ""}` : r.category === "bill" ? `${pct(r.gross)} indicative` : `${pct(r.gross)} gross`;
-  const kv = t => `<dl class="kv"><dt>Cutoff</dt><dd>${esc(t.cutoff)}${t.live ? ` · <span class="live ${t.liveClass}">${esc(t.live)}</span>` : ""}${t.tag ? ` <span class="tag">${esc(t.tag)}</span>` : ""}</dd><dt>Cash</dt><dd>${esc(t.cash)}</dd></dl>`;
+  const kv = t => `<dl class="kv"><dt>Cutoff</dt><dd>${esc(t.cutoff)}${t.live ? ` · <span class="live ${t.liveClass}">${esc(t.live)}</span>` : ""}${t.tag ? ` <span class="tag ${t.tagClass || ""}">${esc(t.tag)}</span>` : ""}</dd><dt>Cash</dt><dd>${esc(t.cash)}</dd></dl>`;
 
   function details(r) {
     const ys = Object.keys(r.yields || {}).map(k => `${esc(r.yields[k].source)}: <b>${pct(r.yields[k].y)}</b> as of ${mdy(r.yields[k].asof)}${r.gross_source === r.yields[k].source ? " (used for ranking)" : ""}`);
@@ -217,9 +223,10 @@
       ${r.ytm != null ? `<p>Average yield to maturity (forward-looking): <b>${pct(r.ytm)}</b></p>` : ""}
       ${r.category === "bill" && r.bill_maturity ? `<p>Quoted bill matures ${mdy(r.bill_maturity)}${r.bill_cusip ? " · CUSIP " + esc(r.bill_cusip) : ""}. The yield is Treasury's indicative closing rate for that bill, not a price you can buy at.</p>` : ""}
       <p>Fund buy cutoff: ${esc(c.buy ? clock(c.buy) : r.cutoff_buy)} · sell cutoff: ${esc(c.sell ? clock(c.sell) : r.cutoff_sell)}${c.t1_time ? ` · orders until ${clock(c.t1_time)} price today, settle next business day` : ""} · NAV strike: ${esc(r.nav_strike || "—")}</p>
-      ${r.category === "fund" ? `<p>Merrill's own cutoff: ${c.merrill_time ? `<b>${clock(c.merrill_time)}</b>${c.merrill_verified ? " (verified " + esc(c.merrill_verified) + ")" : ""}` : "not verified — a broker's deadline can be earlier than the fund's; confirm before counting on same-day cash"}</p>` : ""}
+      ${c.merrill_time ? `<p>Merrill: <b>${c.merrill_settlement === "next" ? "settles next business day" : c.merrill_settlement === "same" ? "settles same business day" : "settlement day not verified"}, order by ${clock(c.merrill_time)}</b>${c.merrill_verified ? ` (MyMerrill Cash Management Solutions page, checked ${mdy(c.merrill_verified)})` : ""}. One time is shown for buying and selling; early-close days are not covered.</p>`
+        : r.category === "fund" ? `<p>Merrill's own cutoff: not verified — a broker's deadline can be earlier than the fund's; confirm before counting on same-day cash</p>` : ""}
       ${c.source ? `<p>Fund cutoff source: ${esc(c.source)}</p>` : ""}
-      ${r.settlement_note ? `<p>${esc(r.settlement_note)}</p>` : ""}
+      ${r.settlement_note ? `<p>${c.merrill_time && r.category === "fund" ? "Fund's own terms: " : ""}${esc(r.settlement_note)}</p>` : ""}
       <p>Taxable share — federal ${f(r.fed_taxable_share)}, South Carolina ${f(r.sc_taxable_share)}${r.sc_share_source ? ` (${esc(r.sc_share_source)})` : ""}</p>
       ${r.status_note ? `<p>${esc(r.status_note)}</p>` : ""}
     </div>`;
@@ -347,7 +354,7 @@
         <li>SC-taxable shares for the BlackRock and Fidelity funds come from the sponsors' 2025 tax letters — last year's figures, used as a planning proxy for this year. The Federated funds, the ETFs and the deposits still use unverified estimates. Tap a row to see which.</li>
         <li>Each fund is ranked on the newer of the Merrill-sheet yield and the sponsor's daily yield; tap a row to see both. ETFs rank on the 30-day SEC yield.</li>
         <li><b>Bill yields are indicative.</b> They are Treasury's closing bid-side rates for the most recently auctioned bill of each term — not a price Merrill is offering and not what the next auction will clear at. Before buying, get the CUSIP, price, amount and settlement date from the desk.</li>
-        <li><b>Cutoffs are the funds' own deadlines</b> unless a row says "Merrill cutoff". Merrill's deadline can be earlier; add it as <code>merrill_cutoff</code> in <code>config/instruments.json</code> once confirmed.</li>
+        <li><b>Cutoffs and settlement days marked "Merrill cutoff" are Merrill's own</b>, taken from the MyMerrill Cash Management Solutions page, and they override the fund's terms: Merrill settles some funds a day later, and closes others hours earlier, than the fund itself. The tag turns amber when a time was last checked more than 90 days ago. Rows without the tag show the fund's own deadline, which Merrill's can be earlier than.</li>
         <li>Yields are compared at the two decimals they are published to. On a tie a fund ranks ahead of a bill, a deposit, then an ETF, so an ETF has to out-yield a fund to be picked; then the safer tier, then the later cutoff.</li>
         <li>Recommended = first in that order at or below risk tier ${t.max_risk_tier_recommended}; advisory-program (IAP) share classes are ${t.iap_accounts ? "included" : "excluded"}. In Same day, a fund whose cutoff has passed gives way to the best one still open. An instrument with no fetched yield is never ranked or estimated.</li>
         <li><b>By your date</b> ranks on net dollars per $1M earned from the next business day to your date. A bill qualifies only if it matures on or before the date; after it matures the cash is assumed to sit in the Same-day pick at today's net yield. Funds, deposits and ETFs are assumed to keep today's yield, which they won't exactly. The "rolling instead" line is the reinvestment rate at which a shorter bill would match the recommended one.</li>

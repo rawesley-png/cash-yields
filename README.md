@@ -14,8 +14,8 @@ Same shape as the tripwires repo: `cash_yields.py` (engine) + `template.html` â†
     python3 cash_yields.py
     open docs/index.html
 
-GitHub Actions (`.github/workflows/cash-yields.yml`) runs it on weekdays at 7:30 a.m. Eastern and
-commits the output; GitHub Pages serves `docs/`.
+GitHub Actions (`.github/workflows/cash-yields.yml`) runs it each weekday morning (three scheduled
+starts, about 6:17, 7:17 and 9:17 a.m. Eastern in winter) and commits the output; GitHub Pages serves `docs/`.
 
 ## How it ranks
 
@@ -27,9 +27,12 @@ commits the output; GitHub Pages serves `docs/`.
   sit in the Same-day pick. The card also shows the reinvestment rate at which rolling a shorter bill would
   match the recommended one.
 - **Bill yields are indicative** (Treasury's closing bid-side rates), not purchase quotes.
-- **Cutoffs are the funds' own deadlines.** Add `"merrill_cutoff": "14:00"` (and optionally
-  `"merrill_cutoff_verified": "11/20/2026"`) to an instrument in `config/instruments.json` once Merrill's own
-  deadline is confirmed; the page then uses and labels that instead.
+- **Merrill's cutoffs and settlement days override the funds' own.** They come from the MyMerrill "Cash Management
+  Solutions" page (behind the login, so they are entered by hand): per instrument, `merrill_cutoff` ("11:45"),
+  `merrill_settlement` ("same" or "next") and `merrill_cutoff_verified` (ISO date). `merrill_settlement` decides whether a
+  fund or deposit can appear in Same day. The page tags these "Merrill cutoff" and turns the tag amber once the verified
+  date is more than 90 days old. Instruments without them show the fund's own deadline, marked not verified. To re-check:
+  save that page from the portal and update the three fields; do not commit the saved page (this repo is public).
 - SC-taxable shares for the BlackRock and Fidelity funds come from the sponsors' 2025 tax letters (a prior-year
   proxy). Federated funds, ETFs and deposits use unverified estimates; each row says which.
 - The change log compares each day with the previous day's run, so a second run on the same day rebuilds the

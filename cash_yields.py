@@ -465,6 +465,9 @@ def get_sponsor_yields(instruments, sources, state, today, feeds):
 
 
 # ---------------------------------------------------------------- cutoffs
+MERRILL_RECHECK_DAYS = 90      # a Merrill cutoff older than this is flagged for re-verification
+
+
 def get_cutoffs(instruments, state, today, feeds):
     store = state.setdefault("cutoffs", {})
     pages, out = {}, {}
@@ -472,7 +475,9 @@ def get_cutoffs(instruments, state, today, feeds):
     for i in instruments:
         feed = i.get("cutoff_feed")
         sym = i["symbol"]
-        base = {"time": i.get("cutoff_time"), "merrill_time": i.get("merrill_cutoff"), "merrill_verified": i.get("merrill_cutoff_verified"), "buy": None, "sell": None, "early_time": i.get("early_close_time"),
+        mv = i.get("merrill_cutoff_verified")
+        base = {"time": i.get("cutoff_time"), "merrill_time": i.get("merrill_cutoff"), "merrill_verified": mv, "merrill_settlement": i.get("merrill_settlement"),
+                "merrill_stale": bool(mv) and (today - parse_iso(mv)).days > MERRILL_RECHECK_DAYS, "buy": None, "sell": None, "early_time": i.get("early_close_time"),
                 "source": i.get("cutoff_verified") or ("config (not verified)" if i.get("cutoff_time") else None), "refreshed_today": None}
         if not feed:
             out[sym] = base
@@ -542,7 +547,8 @@ def order_key(r, e):
     """Ranking order.  Yields are compared at the two decimals they are published to; on a tie a fund beats a bill beats a
     deposit beats an ETF (an ETF has to out-yield a fund to justify its spread and price movement), then the safer tier,
     then the later cutoff."""
-    t = (r.get("cutoff") or {}).get("time") or "00:00"
+    cut = r.get("cutoff") or {}
+    t = cut.get("merrill_time") or cut.get("time") or "00:00"
     return (-round(r["net"][e], 2), CAT_PREF[r["category"]], r["risk_tier"], -int(t[:2]) * 60 - int(t[3:]), r["symbol"])
 
 
@@ -608,11 +614,12 @@ def timing(r, now, cal):
         if mtrade != today:
             return {"cutoff": f"market closed — next session {md(mtrade)} 9:30 a.m. ET", "cash": f"T+1 = {settle} (traded {md(mtrade)})"}
         return {"cutoff": "market hours 9:30 a.m.–4:00 p.m. ET" + (" (early close — confirm)" if early else ""), "cash": f"T+1 = {settle}"}
-    if cat == "deposit":
+    merr = bool(cut.get("merrill_time"))
+    if cat == "deposit" and not merr:
         if r["same_day"]:
             return {"cutoff": "automatic sweep", "cash": "same day (sweep)"}
         return {"cutoff": "by instruction", "cash": f"posts {md(cal.next_bd(trade))}"}
-    if "sweep" in r["cutoff_buy"]:
+    if cat == "fund" and "sweep" in r["cutoff_buy"]:
         return {"cutoff": "automatic sweep", "cash": "same day (sweep)"}
     t = cut.get("merrill_time") or cut.get("time")
     if not t:
@@ -620,14 +627,18 @@ def timing(r, now, cal):
     flag = ""
     if early:
         if cut.get("early_time"):
-            t, flag = min(t, cut["early_time"]), " (early close)"
-        else:
-            flag = " (early close — confirm)"
-    basis = "Merrill cutoff" if cut.get("merrill_time") else "fund deadline; Merrill's own cutoff not verified"
+            t = min(t, cut["early_time"])
+        flag = " (early close — confirm with Merrill)" if merr else (" (early close)" if cut.get("early_time") else " (early close — confirm)")
+    if merr:
+        basis = "Merrill cutoff" + (f", re-verify: last checked {mdy(parse_iso(cut['merrill_verified']))}" if cut.get("merrill_stale") else "")
+    else:
+        basis = "fund deadline; Merrill's own cutoff not verified"
     c = f"{clock(t)} {day}{flag} ({basis})"
     after = md(cal.next_bd(trade))
     if r["same_day"]:
         return {"cutoff": c, "cash": f"{day} if ordered by {clock(t)}; otherwise {after}"}
+    if cut.get("merrill_settlement") == "next":
+        return {"cutoff": c, "cash": f"{after} if ordered by {clock(t)}; otherwise {md(cal.next_bd(cal.next_bd(trade)))}"}
     return {"cutoff": c, "cash": f"same day only if ordered by {clock(t)}; otherwise {after}"}
 
 
@@ -714,6 +725,10 @@ def run():
         r["stale"] = bool(best) and cal.bd_between(parse_iso(best[1]["asof"]), today) > 10
         r["name"] = r["name"] or f"{sym} ({i['type']})"
         r["cutoff"] = cutoffs.get(sym, {})
+        # Merrill's own settlement day, where verified, overrides the fund's: it decides whether cash can arrive the same day
+        r["fund_same_day"] = i.get("same_day")
+        if i.get("merrill_settlement"):
+            r["same_day"] = i["merrill_settlement"] == "same"
         r["caveat"] = caveat(i)
         if i["availability"] == "TMA sweep only":
             r["status"], r["status_note"] = "excluded", "TMA sweep only — bank-trustee / retirement accounts; never ranked"
