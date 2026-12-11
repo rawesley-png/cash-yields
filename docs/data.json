@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/11/2026 2:10 AM ET",
+ "updated": "Fri 12/11/2026 11:20 AM ET",
  "run_date": "2026-12-11",
  "first_run": false,
  "compared_with": "2026-12-10",
@@ -75,24 +75,27 @@
    "yields": {
     "merrill": {
      "y": 3.99,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
    "gross": 3.99,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "16:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "11:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": "Fidelity prospectus 5/30/2026",
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -103,8 +106,8 @@
     "foundation": 3.9345
    },
    "timing": {
-    "cutoff": "4:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 4:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "11:45 a.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 11:45 a.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": true,
    "columns": [
@@ -132,8 +135,8 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 3.94,
-     "asof": "2026-12-09",
+     "y": 3.95,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
@@ -144,20 +147,23 @@
    },
    "gross": 3.95,
    "gross_asof": "2026-12-10",
-   "gross_source": "BlackRock (7-day SEC yield)",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "14:30",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": "14:30",
     "sell": "14:30",
     "early_time": "14:00",
-    "source": "BlackRock fact sheet Oct 2026",
+    "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
     "verified": "2026-12-11"
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -168,8 +174,8 @@
     "foundation": 3.8951
    },
    "timing": {
-    "cutoff": "2:30 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 2:30 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": true,
    "columns": [
@@ -198,7 +204,7 @@
    "yields": {
     "merrill": {
      "y": 3.94,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
@@ -209,12 +215,14 @@
    },
    "gross": 3.94,
    "gross_asof": "2026-12-10",
-   "gross_source": "Federated Hermes (7-day net yield)",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "15:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": "15:00",
     "sell": "15:00",
     "early_time": null,
@@ -223,6 +231,7 @@
     "t1_time": "16:00",
     "verified": "2026-12-11"
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -233,8 +242,8 @@
     "foundation": 3.8852
    },
    "timing": {
-    "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 3:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": true,
    "columns": [
@@ -262,37 +271,40 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 3.87,
-     "asof": "2026-12-09",
+     "y": 3.88,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.87,
-   "gross_asof": "2026-12-09",
+   "gross": 3.88,
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.2709,
-    "sc_trust": 2.2709,
-    "fl_trust": 2.291,
-    "foundation": 3.8162
+    "sc_partner": 2.2767,
+    "sc_trust": 2.2767,
+    "fl_trust": 2.297,
+    "foundation": 3.8261
    },
    "timing": {
-    "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Mon 12/14"
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": true,
    "columns": [
@@ -309,7 +321,7 @@
    "risk_tier": 2,
    "fed_taxable_share": 1.0,
    "sc_taxable_share": 0.4963,
-   "same_day": true,
+   "same_day": false,
    "cutoff_buy": "5:00 p.m. ET",
    "cutoff_sell": "5:00 p.m. ET",
    "nav_strike": "6:00 p.m.",
@@ -320,8 +332,8 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 3.87,
-     "asof": "2026-12-09",
+     "y": 3.89,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
@@ -332,20 +344,23 @@
    },
    "gross": 3.89,
    "gross_asof": "2026-12-10",
-   "gross_source": "BlackRock (7-day SEC yield)",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "17:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "16:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
     "buy": "17:00",
     "sell": "17:00",
     "early_time": null,
-    "source": "BlackRock fact sheet Oct 2026",
+    "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
     "verified": "2026-12-11"
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -356,12 +371,11 @@
     "foundation": 3.8359
    },
    "timing": {
-    "cutoff": "5:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 5:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
+    "cash": "Mon 12/14 if ordered by 4:00 p.m. ET; otherwise Tue 12/15"
    },
    "can_recommend": true,
    "columns": [
-    "same",
     "next"
    ]
   },
@@ -385,37 +399,40 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 3.92,
-     "asof": "2026-12-09",
+     "y": 3.93,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.92,
-   "gross_asof": "2026-12-09",
+   "gross": 3.93,
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "16:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": "Fidelity prospectus 5/30/2026",
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.24,
-    "sc_trust": 2.24,
-    "fl_trust": 2.3206,
-    "foundation": 3.8655
+    "sc_partner": 2.2457,
+    "sc_trust": 2.2457,
+    "fl_trust": 2.3266,
+    "foundation": 3.8754
    },
    "timing": {
-    "cutoff": "4:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 4:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": true,
    "columns": [
@@ -432,7 +449,7 @@
    "risk_tier": 2,
    "fed_taxable_share": 1.0,
    "sc_taxable_share": 0.0814,
-   "same_day": true,
+   "same_day": false,
    "cutoff_buy": "not verified",
    "cutoff_sell": "not verified",
    "nav_strike": "—",
@@ -443,41 +460,43 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 3.82,
-     "asof": "2026-12-09",
+     "y": 3.84,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.82,
-   "gross_asof": "2026-12-09",
+   "gross": 3.84,
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "14:30",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.2452,
-    "sc_trust": 2.2452,
-    "fl_trust": 2.2614,
-    "foundation": 3.7669
+    "sc_partner": 2.257,
+    "sc_trust": 2.257,
+    "fl_trust": 2.2733,
+    "foundation": 3.7866
    },
    "timing": {
-    "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Mon 12/14"
+    "cutoff": "2:30 p.m. ET today (Merrill cutoff)",
+    "cash": "Mon 12/14 if ordered by 2:30 p.m. ET; otherwise Tue 12/15"
    },
    "can_recommend": true,
    "columns": [
-    "same",
     "next"
    ]
   },
@@ -502,7 +521,7 @@
    "yields": {
     "merrill": {
      "y": 3.84,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
@@ -513,20 +532,23 @@
    },
    "gross": 3.84,
    "gross_asof": "2026-12-10",
-   "gross_source": "BlackRock (7-day SEC yield)",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "17:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "17:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": "17:00",
     "sell": "17:00",
     "early_time": null,
-    "source": "BlackRock fact sheet Oct 2026",
+    "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
     "verified": "2026-12-11"
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -537,7 +559,7 @@
     "foundation": 3.7866
    },
    "timing": {
-    "cutoff": "5:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
+    "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 5:00 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": true,
@@ -566,37 +588,40 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 3.88,
-     "asof": "2026-12-09",
+     "y": 3.89,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.88,
-   "gross_asof": "2026-12-09",
+   "gross": 3.89,
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "16:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": "Fidelity prospectus 5/30/2026",
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.1961,
-    "sc_trust": 2.1961,
-    "fl_trust": 2.297,
-    "foundation": 3.8261
+    "sc_partner": 2.2018,
+    "sc_trust": 2.2018,
+    "fl_trust": 2.3029,
+    "foundation": 3.8359
    },
    "timing": {
-    "cutoff": "4:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 4:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": true,
    "columns": [
@@ -624,37 +649,40 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 3.83,
-     "asof": "2026-12-09",
+     "y": 3.84,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.83,
-   "gross_asof": "2026-12-09",
+   "gross": 3.84,
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.1077,
-    "sc_trust": 2.1077,
-    "fl_trust": 2.2674,
-    "foundation": 3.7768
+    "sc_partner": 2.1132,
+    "sc_trust": 2.1132,
+    "fl_trust": 2.2733,
+    "foundation": 3.7866
    },
    "timing": {
-    "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Mon 12/14"
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": true,
    "columns": [
@@ -682,37 +710,40 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 3.8,
-     "asof": "2026-12-09",
+     "y": 3.81,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.8,
-   "gross_asof": "2026-12-09",
+   "gross": 3.81,
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.1308,
-    "sc_trust": 2.1308,
-    "fl_trust": 2.2496,
-    "foundation": 3.7472
+    "sc_partner": 2.1364,
+    "sc_trust": 2.1364,
+    "fl_trust": 2.2555,
+    "foundation": 3.757
    },
    "timing": {
-    "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Mon 12/14"
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": true,
    "columns": [
@@ -729,7 +760,7 @@
    "risk_tier": 4,
    "fed_taxable_share": 1.0,
    "sc_taxable_share": 0.9889,
-   "same_day": true,
+   "same_day": false,
    "cutoff_buy": "3:00 p.m. ET",
    "cutoff_sell": "3:00 p.m. ET",
    "nav_strike": "3:00 p.m.",
@@ -740,8 +771,8 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 3.98,
-     "asof": "2026-12-09",
+     "y": 3.99,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
@@ -752,20 +783,23 @@
    },
    "gross": 3.99,
    "gross_asof": "2026-12-10",
-   "gross_source": "BlackRock (7-day SEC yield)",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "15:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "15:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
     "buy": "15:00",
     "sell": "15:00",
     "early_time": null,
-    "source": "BlackRock fact sheet Oct 2026",
+    "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
     "verified": "2026-12-11"
    },
+   "fund_same_day": true,
    "caveat": "Prime fund: floating NAV, liquidity fees possible — above the recommended risk tier.",
    "status": "ranked",
    "status_note": null,
@@ -776,12 +810,11 @@
     "foundation": 3.9345
    },
    "timing": {
-    "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 3:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "3:00 p.m. ET today (Merrill cutoff)",
+    "cash": "Mon 12/14 if ordered by 3:00 p.m. ET; otherwise Tue 12/15"
    },
    "can_recommend": false,
    "columns": [
-    "same",
     "next"
    ]
   },
@@ -794,7 +827,7 @@
    "risk_tier": 4,
    "fed_taxable_share": 1.0,
    "sc_taxable_share": 1.0,
-   "same_day": true,
+   "same_day": false,
    "cutoff_buy": "not verified",
    "cutoff_sell": "not verified",
    "nav_strike": "—",
@@ -805,41 +838,43 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 3.99,
-     "asof": "2026-12-09",
+     "y": 4.0,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.99,
-   "gross_asof": "2026-12-09",
+   "gross": 4.0,
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "15:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": "Prime fund: floating NAV, liquidity fees possible — above the recommended risk tier.",
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.1542,
-    "sc_trust": 2.1542,
-    "fl_trust": 2.3621,
-    "foundation": 3.9345
+    "sc_partner": 2.1596,
+    "sc_trust": 2.1596,
+    "fl_trust": 2.368,
+    "foundation": 3.9444
    },
    "timing": {
-    "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Mon 12/14"
+    "cutoff": "3:00 p.m. ET today (Merrill cutoff)",
+    "cash": "Mon 12/14 if ordered by 3:00 p.m. ET; otherwise Tue 12/15"
    },
    "can_recommend": false,
    "columns": [
-    "same",
     "next"
    ]
   },
@@ -863,8 +898,8 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 2.34,
-     "asof": "2026-12-09",
+     "y": 2.54,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
@@ -875,12 +910,14 @@
    },
    "gross": 2.54,
    "gross_asof": "2026-12-10",
-   "gross_source": "Federated Hermes (7-day net yield)",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "13:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
     "buy": "13:00",
     "sell": "13:00",
     "early_time": null,
@@ -889,6 +926,7 @@
     "t1_time": null,
     "verified": "2026-12-11"
    },
+   "fund_same_day": false,
    "caveat": "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber.",
    "status": "ranked",
    "status_note": null,
@@ -899,8 +937,8 @@
     "foundation": 2.54
    },
    "timing": {
-    "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "same day only if ordered by 1:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "1:00 p.m. ET today (Merrill cutoff)",
+    "cash": "Mon 12/14 if ordered by 1:00 p.m. ET; otherwise Tue 12/15"
    },
    "can_recommend": true,
    "columns": [
@@ -927,8 +965,8 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 2.31,
-     "asof": "2026-12-09",
+     "y": 2.44,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
@@ -939,20 +977,23 @@
    },
    "gross": 2.44,
    "gross_asof": "2026-12-10",
-   "gross_source": "BlackRock (7-day SEC yield)",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "13:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
     "buy": "14:30",
     "sell": "13:00",
     "early_time": null,
-    "source": "BlackRock fact sheet Oct 2026",
+    "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
     "verified": "2026-12-11"
    },
+   "fund_same_day": false,
    "caveat": "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber.",
    "status": "ranked",
    "status_note": null,
@@ -963,8 +1004,8 @@
     "foundation": 2.44
    },
    "timing": {
-    "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "same day only if ordered by 1:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "1:00 p.m. ET today (Merrill cutoff)",
+    "cash": "Mon 12/14 if ordered by 1:00 p.m. ET; otherwise Tue 12/15"
    },
    "can_recommend": true,
    "columns": [
@@ -992,24 +1033,27 @@
    "yields": {
     "merrill": {
      "y": 4.03,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
    "gross": 4.03,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "16:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "11:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": "Fidelity prospectus 5/30/2026",
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
@@ -1020,8 +1064,8 @@
     "foundation": 3.974
    },
    "timing": {
-    "cutoff": "4:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 4:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "11:45 a.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 11:45 a.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": false,
    "columns": [
@@ -1049,8 +1093,8 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 3.98,
-     "asof": "2026-12-09",
+     "y": 3.99,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
@@ -1061,12 +1105,14 @@
    },
    "gross": 3.99,
    "gross_asof": "2026-12-10",
-   "gross_source": "Federated Hermes (7-day net yield)",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "15:00",
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": "15:00",
     "sell": "15:00",
     "early_time": null,
@@ -1075,6 +1121,7 @@
     "t1_time": "16:00",
     "verified": "2026-12-11"
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
@@ -1114,8 +1161,8 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 2.39,
-     "asof": "2026-12-09",
+     "y": 2.59,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
@@ -1126,12 +1173,14 @@
    },
    "gross": 2.59,
    "gross_asof": "2026-12-10",
-   "gross_source": "Federated Hermes (7-day net yield)",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "13:00",
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "13:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
     "buy": "13:00",
     "sell": "13:00",
     "early_time": null,
@@ -1140,6 +1189,7 @@
     "t1_time": null,
     "verified": "2026-12-11"
    },
+   "fund_same_day": false,
    "caveat": "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber.",
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
@@ -1150,8 +1200,8 @@
     "foundation": 2.59
    },
    "timing": {
-    "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "same day only if ordered by 1:00 p.m. ET; otherwise Mon 12/14"
+    "cutoff": "1:00 p.m. ET today (Merrill cutoff)",
+    "cash": "Mon 12/14 if ordered by 1:00 p.m. ET; otherwise Tue 12/15"
    },
    "can_recommend": false,
    "columns": [
@@ -1178,33 +1228,36 @@
    "merrill_eligibility": "Sweep only",
    "yields": {
     "merrill": {
-     "y": 3.54,
-     "asof": "2026-12-09",
+     "y": 3.55,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.54,
-   "gross_asof": "2026-12-09",
+   "gross": 3.55,
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "excluded",
    "status_note": "TMA sweep only — bank-trustee / retirement accounts; never ranked",
    "net": {
-    "sc_partner": 2.0868,
-    "sc_trust": 2.0868,
-    "fl_trust": 2.0957,
-    "foundation": 3.4908
+    "sc_partner": 2.0927,
+    "sc_trust": 2.0927,
+    "fl_trust": 2.1016,
+    "foundation": 3.5007
    },
    "timing": {
     "cutoff": "automatic sweep",
@@ -1236,33 +1289,36 @@
    "merrill_eligibility": "Sweep only",
    "yields": {
     "merrill": {
-     "y": 3.44,
-     "asof": "2026-12-09",
+     "y": 3.45,
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.44,
-   "gross_asof": "2026-12-09",
+   "gross": 3.45,
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "excluded",
    "status_note": "TMA sweep only — bank-trustee / retirement accounts; never ranked",
    "net": {
-    "sc_partner": 1.9532,
-    "sc_trust": 1.9532,
-    "fl_trust": 2.0365,
-    "foundation": 3.3922
+    "sc_partner": 1.9589,
+    "sc_trust": 1.9589,
+    "fl_trust": 2.0424,
+    "foundation": 3.402
    },
    "timing": {
     "cutoff": "automatic sweep",
@@ -1283,35 +1339,38 @@
    "risk_tier": 3,
    "fed_taxable_share": 1.0,
    "sc_taxable_share": 1.0,
-   "same_day": false,
+   "same_day": true,
    "cutoff_buy": "by instruction",
    "cutoff_sell": "by instruction",
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
    "yields": {
     "merrill": {
      "y": 3.92,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (APY)"
     }
    },
    "gross": 3.92,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (APY)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "17:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
    "status": "ranked",
    "status_note": null,
@@ -1322,11 +1381,12 @@
     "foundation": 3.8655
    },
    "timing": {
-    "cutoff": "by instruction",
-    "cash": "posts Mon 12/14"
+    "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": false,
    "columns": [
+    "same",
     "next"
    ]
   },
@@ -1339,35 +1399,38 @@
    "risk_tier": 3,
    "fed_taxable_share": 1.0,
    "sc_taxable_share": 1.0,
-   "same_day": false,
+   "same_day": true,
    "cutoff_buy": "by instruction",
    "cutoff_sell": "by instruction",
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
    "yields": {
     "merrill": {
      "y": 3.87,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (APY)"
     }
    },
    "gross": 3.87,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (APY)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "17:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
    "status": "ranked",
    "status_note": null,
@@ -1378,11 +1441,12 @@
     "foundation": 3.8162
    },
    "timing": {
-    "cutoff": "by instruction",
-    "cash": "posts Mon 12/14"
+    "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": false,
    "columns": [
+    "same",
     "next"
    ]
   },
@@ -1395,35 +1459,38 @@
    "risk_tier": 3,
    "fed_taxable_share": 1.0,
    "sc_taxable_share": 1.0,
-   "same_day": false,
+   "same_day": true,
    "cutoff_buy": "by instruction",
    "cutoff_sell": "by instruction",
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
    "yields": {
     "merrill": {
      "y": 3.61,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (APY)"
     }
    },
    "gross": 3.61,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (APY)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "17:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
    "status": "ranked",
    "status_note": null,
@@ -1434,11 +1501,12 @@
     "foundation": 3.5598
    },
    "timing": {
-    "cutoff": "by instruction",
-    "cash": "posts Mon 12/14"
+    "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": false,
    "columns": [
+    "same",
     "next"
    ]
   },
@@ -1451,35 +1519,38 @@
    "risk_tier": 3,
    "fed_taxable_share": 1.0,
    "sc_taxable_share": 1.0,
-   "same_day": false,
+   "same_day": true,
    "cutoff_buy": "by instruction",
    "cutoff_sell": "by instruction",
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
    "yields": {
     "merrill": {
      "y": 3.51,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (APY)"
     }
    },
    "gross": 3.51,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (APY)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "17:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
    "status": "ranked",
    "status_note": null,
@@ -1490,11 +1561,12 @@
     "foundation": 3.4612
    },
    "timing": {
-    "cutoff": "by instruction",
-    "cash": "posts Mon 12/14"
+    "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": false,
    "columns": [
+    "same",
     "next"
    ]
   },
@@ -1507,35 +1579,38 @@
    "risk_tier": 3,
    "fed_taxable_share": 1.0,
    "sc_taxable_share": 1.0,
-   "same_day": false,
+   "same_day": true,
    "cutoff_buy": "by instruction",
    "cutoff_sell": "by instruction",
    "nav_strike": "—",
-   "settlement_note": "By instruction; posts next business day; tiers are per account, not aggregated; FDIC to $250,000.",
+   "settlement_note": "Not a sweep: an order is needed for every deposit and withdrawal. $100,000 to open, $1,000 for later deposits. Tiers are per account, not aggregated; FDIC to $250,000.",
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
    "yields": {
     "merrill": {
      "y": 3.15,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (APY)"
     }
    },
    "gross": 3.15,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (APY)",
    "stale": false,
    "cutoff": {
     "time": null,
-    "merrill_time": null,
-    "merrill_verified": null,
+    "merrill_time": "17:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
    "status": "ranked",
    "status_note": null,
@@ -1546,11 +1621,12 @@
     "foundation": 3.1062
    },
    "timing": {
-    "cutoff": "by instruction",
-    "cash": "posts Mon 12/14"
+    "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Mon 12/14"
    },
    "can_recommend": false,
    "columns": [
+    "same",
     "next"
    ]
   },
@@ -1574,24 +1650,27 @@
    "yields": {
     "merrill": {
      "y": 2.09,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (APY)"
     }
    },
    "gross": 2.09,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (APY)",
    "stale": false,
    "cutoff": {
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -1630,24 +1709,27 @@
    "yields": {
     "merrill": {
      "y": 0.01,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (APY)"
     }
    },
    "gross": 0.01,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (APY)",
    "stale": false,
    "cutoff": {
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -1687,24 +1769,27 @@
    "yields": {
     "merrill": {
      "y": 0.15,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (APY)"
     }
    },
    "gross": 0.15,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (APY)",
    "stale": false,
    "cutoff": {
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -1744,24 +1829,27 @@
    "yields": {
     "merrill": {
      "y": 3.35,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Merrill Yields at a Glance (APY)"
     }
    },
    "gross": 3.35,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Merrill Yields at a Glance (APY)",
    "stale": false,
    "cutoff": {
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": true,
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
@@ -1798,7 +1886,7 @@
    "term_weeks": null,
    "expense_ratio": 0.09,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
-   "ytm": 4.2,
+   "ytm": 4.21,
    "yields": {
     "sponsor": {
      "y": 3.97,
@@ -1814,12 +1902,15 @@
     "time": "16:00",
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": "config (not verified)",
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -1855,7 +1946,7 @@
    "term_weeks": null,
    "expense_ratio": 0.1352,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
-   "ytm": 4.21,
+   "ytm": 4.2,
    "yields": {
     "sponsor": {
      "y": 3.97,
@@ -1871,12 +1962,15 @@
     "time": "16:00",
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": "config (not verified)",
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": null,
    "status": "ranked",
    "status_note": null,
@@ -1921,12 +2015,15 @@
     "time": "16:00",
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": "config (not verified)",
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": null,
    "status": "no_data",
    "status_note": "no data — no yield fetched; not ranked",
@@ -1964,7 +2061,17 @@
    "sc_share_source": null,
    "bill_maturity": "2027-01-12",
    "bill_cusip": "912797WP8",
-   "auctions": [],
+   "auctions": [
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2026-12-22",
+     "maturity": null,
+     "cusip": "912797WQ6",
+     "announced": "2026-12-15"
+    }
+   ],
    "yields": {
     "treasury": {
      "y": 4.18,
@@ -1980,12 +2087,15 @@
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
@@ -1996,8 +2106,8 @@
     "foundation": 4.1219
    },
    "timing": {
-    "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought today settles T+1 = Mon 12/14"
+    "cutoff": "next auction to be announced Tue 12/15; secondary: during trading hours",
+    "cash": "next auction settles Tue 12/22; secondary bought today settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2030,6 +2140,15 @@
      "maturity": "2027-01-28",
      "cusip": "912797VU8",
      "announced": "2026-12-10"
+    },
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2026-12-24",
+     "maturity": null,
+     "cusip": "912797VV6",
+     "announced": "2026-12-17"
     }
    ],
    "yields": {
@@ -2047,12 +2166,15 @@
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
@@ -2088,7 +2210,17 @@
    "sc_share_source": null,
    "bill_maturity": "2027-02-09",
    "bill_cusip": "912797WY9",
-   "auctions": [],
+   "auctions": [
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2026-12-22",
+     "maturity": null,
+     "cusip": "912797WZ6",
+     "announced": "2026-12-15"
+    }
+   ],
    "yields": {
     "treasury": {
      "y": 4.28,
@@ -2104,12 +2236,15 @@
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
@@ -2120,8 +2255,8 @@
     "foundation": 4.2205
    },
    "timing": {
-    "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought today settles T+1 = Mon 12/14"
+    "cutoff": "next auction to be announced Tue 12/15; secondary: during trading hours",
+    "cash": "next auction settles Tue 12/22; secondary bought today settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2154,6 +2289,15 @@
      "maturity": "2027-03-18",
      "cusip": "912797UD7",
      "announced": "2026-12-10"
+    },
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2026-12-24",
+     "maturity": null,
+     "cusip": "912797WL7",
+     "announced": "2026-12-17"
     }
    ],
    "yields": {
@@ -2171,12 +2315,15 @@
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
@@ -2212,7 +2359,17 @@
    "sc_share_source": null,
    "bill_maturity": "2027-04-13",
    "bill_cusip": "912797XR3",
-   "auctions": [],
+   "auctions": [
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2026-12-22",
+     "maturity": null,
+     "cusip": "912797XS1",
+     "announced": "2026-12-15"
+    }
+   ],
    "yields": {
     "treasury": {
      "y": 4.45,
@@ -2228,12 +2385,15 @@
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
@@ -2244,8 +2404,8 @@
     "foundation": 4.3881
    },
    "timing": {
-    "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought today settles T+1 = Mon 12/14"
+    "cutoff": "next auction to be announced Tue 12/15; secondary: during trading hours",
+    "cash": "next auction settles Tue 12/22; secondary bought today settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2278,6 +2438,15 @@
      "maturity": "2027-06-17",
      "cusip": "912797XM4",
      "announced": "2026-12-10"
+    },
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2026-12-24",
+     "maturity": null,
+     "cusip": "912797XN2",
+     "announced": "2026-12-17"
     }
    ],
    "yields": {
@@ -2295,12 +2464,15 @@
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
@@ -2336,7 +2508,17 @@
    "sc_share_source": null,
    "bill_maturity": "2027-11-26",
    "bill_cusip": "912797XC6",
-   "auctions": [],
+   "auctions": [
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2026-12-24",
+     "maturity": null,
+     "cusip": "912797XL6",
+     "announced": "2026-12-17"
+    }
+   ],
    "yields": {
     "treasury": {
      "y": 4.69,
@@ -2352,12 +2534,15 @@
     "time": null,
     "merrill_time": null,
     "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
     "buy": null,
     "sell": null,
     "early_time": null,
     "source": null,
     "refreshed_today": null
    },
+   "fund_same_day": false,
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
@@ -2368,8 +2553,8 @@
     "foundation": 4.6248
    },
    "timing": {
-    "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought today settles T+1 = Mon 12/14"
+    "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
+    "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2389,8 +2574,8 @@
     "FSIXX",
     "BIL",
     "SGOV",
-    "UTIXX",
     "TTTXX",
+    "UTIXX",
     "MCSXX",
     "GOTXX",
     "TFFXX",
@@ -2398,8 +2583,8 @@
     "TSTXX",
     "FIGXX",
     "TFDXX",
-    "TMCXX",
     "POIXX",
+    "TMCXX",
     "GOIXX",
     "PD-100M",
     "TOIXX",
@@ -2434,8 +2619,8 @@
     "FSIXX",
     "BIL",
     "SGOV",
-    "UTIXX",
     "TTTXX",
+    "UTIXX",
     "MCSXX",
     "GOTXX",
     "TFFXX",
@@ -2443,8 +2628,8 @@
     "TSTXX",
     "FIGXX",
     "TFDXX",
-    "TMCXX",
     "POIXX",
+    "TMCXX",
     "GOIXX",
     "PD-100M",
     "TOIXX",
@@ -2477,9 +2662,9 @@
     "BILL-6W",
     "BILL-4W",
     "MCSXX",
+    "POIXX",
     "FSIXX",
     "TMCXX",
-    "POIXX",
     "BIL",
     "SGOV",
     "TTTXX",
@@ -2490,9 +2675,9 @@
     "FIGXX",
     "GOTXX",
     "PD-10M",
+    "TFFXX",
     "TOIXX",
     "TFDXX",
-    "TFFXX",
     "GOIXX",
     "PD-5M",
     "PD-2.5M",
@@ -2520,9 +2705,9 @@
     "BILL-8W",
     "BILL-6W",
     "BILL-4W",
+    "POIXX",
     "FSIXX",
     "TMCXX",
-    "POIXX",
     "BIL",
     "SGOV",
     "TTTXX",
@@ -2533,9 +2718,9 @@
     "FIGXX",
     "GOTXX",
     "PD-10M",
-    "TFDXX",
-    "TOIXX",
     "TFFXX",
+    "TOIXX",
+    "TFDXX",
     "GOIXX",
     "PD-5M",
     "PD-2.5M",
@@ -2603,7 +2788,7 @@
   {
    "name": "Merrill Yields at a Glance",
    "ok": true,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "note": "fetched today"
   },
   {
@@ -2649,7 +2834,7 @@
    "note": "fetched today"
   }
  ],
- "merrill_asof": "2026-12-09",
+ "merrill_asof": "2026-12-10",
  "treasury_asof": "2026-12-10",
  "calendar": {
   "holidays": [
