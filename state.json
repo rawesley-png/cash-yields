@@ -1,7 +1,7 @@
 {
  "merrill": {
-  "asof": "2026-12-08",
-  "deposit_asof": "2026-12-08",
+  "asof": "2026-12-09",
+  "deposit_asof": "2026-12-09",
   "funds": {
    "TFFXX": {
     "y": 3.82,
@@ -9,22 +9,22 @@
     "eligibility": "Brokerage, IAP"
    },
    "TFDXX": {
-    "y": 3.85,
+    "y": 3.84,
     "name": "BlackRock Liquidity Funds: FedFund – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "BUPXX": {
-    "y": 3.85,
+    "y": 3.84,
     "name": "BlackRock Liquidity Funds: FedFund – Premier Class",
     "eligibility": "IAP"
    },
    "TSTXX": {
-    "y": 3.88,
+    "y": 3.87,
     "name": "BlackRock Liquidity Funds: T-Fund – institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "BEMXX": {
-    "y": 3.88,
+    "y": 3.87,
     "name": "BlackRock Liquidity Funds: T-Fund – Premier Class",
     "eligibility": "IAP"
    },
@@ -94,12 +94,12 @@
     "eligibility": "IAP"
    },
    "FSIXX": {
-    "y": 3.98,
+    "y": 3.99,
     "name": "Fidelity Investments Money Market Treasury Only Portfolio – Class I",
     "eligibility": "Brokerage"
    },
    "FRSXX": {
-    "y": 4.02,
+    "y": 4.03,
     "name": "Fidelity Investments Money Market Treasury Only Portfolio – Institutional Class I",
     "eligibility": "IAP"
    },
@@ -114,7 +114,7 @@
     "eligibility": "Brokerage, IAP"
    },
    "MCSXX": {
-    "y": 2.24,
+    "y": 2.31,
     "name": "BlackRock Liquidity Funds: MuniCash – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
@@ -129,7 +129,7 @@
     "eligibility": "IAP"
    },
    "BFRXX": {
-    "y": 3.45,
+    "y": 3.44,
     "name": "BlackRock Liquidity Funds: FedFund – Cash Reserve Class",
     "eligibility": "Sweep only"
    },
@@ -145,12 +145,12 @@
    "PD-5M": 3.61,
    "PD-10M": 3.87,
    "PD-<2.5M": 3.15,
-   "ISA": 2.12,
+   "ISA": 2.09,
    "MLBDP-1": 0.01,
    "MLBDP-4": 0.15,
    "MLBDP-5": 3.35
   },
-  "fetched": "2026-12-10"
+  "fetched": "2026-12-11"
  },
  "treasury": {
   "asof": "2026-12-10",
@@ -193,7 +193,7 @@
   }
  },
  "auctions": {
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-11",
   "by_term": {
    "BILL-13W": [
     {
@@ -235,68 +235,68 @@
    "y": 3.95,
    "asof": "2026-12-10",
    "source": "BlackRock (7-day SEC yield)",
-   "fetched": "2026-12-10"
+   "fetched": "2026-12-11"
   },
   "TSTXX": {
    "y": 3.89,
    "asof": "2026-12-10",
    "source": "BlackRock (7-day SEC yield)",
-   "fetched": "2026-12-10"
+   "fetched": "2026-12-11"
   },
   "TFDXX": {
    "y": 3.84,
    "asof": "2026-12-10",
    "source": "BlackRock (7-day SEC yield)",
-   "fetched": "2026-12-10"
+   "fetched": "2026-12-11"
   },
   "TMCXX": {
    "y": 3.99,
    "asof": "2026-12-10",
    "source": "BlackRock (7-day SEC yield)",
-   "fetched": "2026-12-10"
+   "fetched": "2026-12-11"
   },
   "MCSXX": {
    "y": 2.44,
    "asof": "2026-12-10",
    "source": "BlackRock (7-day SEC yield)",
-   "fetched": "2026-12-10"
+   "fetched": "2026-12-11"
   },
   "UTIXX": {
    "y": 3.94,
    "asof": "2026-12-10",
    "source": "Federated Hermes (7-day net yield)",
-   "fetched": "2026-12-10"
+   "fetched": "2026-12-11"
   },
   "FFTXX": {
    "y": 2.54,
    "asof": "2026-12-10",
    "source": "Federated Hermes (7-day net yield)",
-   "fetched": "2026-12-10"
+   "fetched": "2026-12-11"
   },
   "UTPXX": {
    "y": 3.99,
    "asof": "2026-12-10",
    "source": "Federated Hermes (7-day net yield)",
-   "fetched": "2026-12-10"
+   "fetched": "2026-12-11"
   },
   "FTFXX": {
    "y": 2.59,
    "asof": "2026-12-10",
    "source": "Federated Hermes (7-day net yield)",
-   "fetched": "2026-12-10"
+   "fetched": "2026-12-11"
   },
   "SGOV": {
    "y": 3.97,
    "asof": "2026-12-09",
    "source": "iShares (30-day SEC yield)",
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-11",
    "ytm": 4.2
   },
   "BIL": {
    "y": 3.97,
    "asof": "2026-12-09",
    "source": "State Street (30-day SEC yield)",
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-11",
    "ytm": 4.21
   }
  },
@@ -307,15 +307,15 @@
    "sell": "14:30",
    "t1_time": null,
    "source": "BlackRock fact sheet Oct 2026",
-   "verified": "2026-12-10"
+   "verified": "2026-12-11"
   },
   "UTIXX": {
    "time": "15:00",
    "buy": "15:00",
    "sell": "15:00",
    "t1_time": "16:00",
-   "source": "Federated page 12/10/2026",
-   "verified": "2026-12-10"
+   "source": "Federated page 12/11/2026",
+   "verified": "2026-12-11"
   },
   "TSTXX": {
    "time": "17:00",
@@ -323,7 +323,7 @@
    "sell": "17:00",
    "t1_time": null,
    "source": "BlackRock fact sheet Oct 2026",
-   "verified": "2026-12-10"
+   "verified": "2026-12-11"
   },
   "TFDXX": {
    "time": "17:00",
@@ -331,7 +331,7 @@
    "sell": "17:00",
    "t1_time": null,
    "source": "BlackRock fact sheet Oct 2026",
-   "verified": "2026-12-10"
+   "verified": "2026-12-11"
   },
   "TMCXX": {
    "time": "15:00",
@@ -339,15 +339,15 @@
    "sell": "15:00",
    "t1_time": null,
    "source": "BlackRock fact sheet Oct 2026",
-   "verified": "2026-12-10"
+   "verified": "2026-12-11"
   },
   "FFTXX": {
    "time": "13:00",
    "buy": "13:00",
    "sell": "13:00",
    "t1_time": null,
-   "source": "Federated page 12/10/2026",
-   "verified": "2026-12-10"
+   "source": "Federated page 12/11/2026",
+   "verified": "2026-12-11"
   },
   "MCSXX": {
    "time": "13:00",
@@ -355,26 +355,128 @@
    "sell": "13:00",
    "t1_time": null,
    "source": "BlackRock fact sheet Oct 2026",
-   "verified": "2026-12-10"
+   "verified": "2026-12-11"
   },
   "UTPXX": {
    "time": "15:00",
    "buy": "15:00",
    "sell": "15:00",
    "t1_time": "16:00",
-   "source": "Federated page 12/10/2026",
-   "verified": "2026-12-10"
+   "source": "Federated page 12/11/2026",
+   "verified": "2026-12-11"
   },
   "FTFXX": {
    "time": "13:00",
    "buy": "13:00",
    "sell": "13:00",
    "t1_time": null,
-   "source": "Federated page 12/10/2026",
-   "verified": "2026-12-10"
+   "source": "Federated page 12/11/2026",
+   "verified": "2026-12-11"
   }
  },
  "last": {
+  "date": "2026-12-11",
+  "picks": {
+   "sc_partner": {
+    "same": {
+     "symbol": "FSIXX",
+     "net": 2.3612
+    },
+    "next": {
+     "symbol": "FFTXX",
+     "net": 2.4077
+    },
+    "d13": {
+     "symbol": "BILL-13W",
+     "net": 2.5811
+    },
+    "d52": {
+     "symbol": "BILL-52W",
+     "net": 2.7765
+    }
+   },
+   "sc_trust": {
+    "same": {
+     "symbol": "FSIXX",
+     "net": 2.3612
+    },
+    "next": {
+     "symbol": "FFTXX",
+     "net": 2.4077
+    },
+    "d13": {
+     "symbol": "BILL-13W",
+     "net": 2.5811
+    },
+    "d52": {
+     "symbol": "BILL-52W",
+     "net": 2.7765
+    }
+   },
+   "fl_trust": {
+    "same": {
+     "symbol": "FSIXX",
+     "net": 2.3621
+    },
+    "next": {
+     "symbol": "FFTXX",
+     "net": 2.54
+    },
+    "d13": {
+     "symbol": "BILL-13W",
+     "net": 2.5811
+    },
+    "d52": {
+     "symbol": "BILL-52W",
+     "net": 2.7765
+    }
+   },
+   "foundation": {
+    "same": {
+     "symbol": "FSIXX",
+     "net": 3.9345
+    },
+    "next": {
+     "symbol": "FSIXX",
+     "net": 3.9345
+    },
+    "d13": {
+     "symbol": "BILL-13W",
+     "net": 4.2994
+    },
+    "d52": {
+     "symbol": "BILL-52W",
+     "net": 4.6248
+    }
+   }
+  },
+  "cutoffs": {
+   "FSIXX": "16:00",
+   "TTTXX": "14:30",
+   "UTIXX": "15:00",
+   "TSTXX": "17:00",
+   "FISXX": "16:00",
+   "TFDXX": "17:00",
+   "FIGXX": "16:00",
+   "TMCXX": "15:00",
+   "FFTXX": "13:00",
+   "MCSXX": "13:00",
+   "FRSXX": "16:00",
+   "UTPXX": "15:00",
+   "FTFXX": "13:00",
+   "SGOV": "16:00",
+   "BIL": "16:00",
+   "USFR": "16:00"
+  },
+  "early_seen": [
+   "2026-12-24"
+  ],
+  "muni": {
+   "sc": "amber",
+   "fl": "amber"
+  }
+ },
+ "baseline": {
   "date": "2026-12-10",
   "picks": {
    "sc_partner": {
@@ -473,106 +575,6 @@
   ],
   "muni": {
    "sc": "amber",
-   "fl": "amber"
-  }
- },
- "baseline": {
-  "date": "2026-12-09",
-  "picks": {
-   "sc_partner": {
-    "same": {
-     "symbol": "FSIXX",
-     "net": 2.3553
-    },
-    "next": {
-     "symbol": "FSIXX",
-     "net": 2.3553
-    },
-    "d13": {
-     "symbol": "BILL-8W",
-     "net": 2.5101
-    },
-    "d52": {
-     "symbol": "BILL-52W",
-     "net": 2.7824
-    }
-   },
-   "sc_trust": {
-    "same": {
-     "symbol": "FSIXX",
-     "net": 2.3553
-    },
-    "next": {
-     "symbol": "FSIXX",
-     "net": 2.3553
-    },
-    "d13": {
-     "symbol": "BILL-8W",
-     "net": 2.5101
-    },
-    "d52": {
-     "symbol": "BILL-52W",
-     "net": 2.7824
-    }
-   },
-   "fl_trust": {
-    "same": {
-     "symbol": "FSIXX",
-     "net": 2.3562
-    },
-    "next": {
-     "symbol": "FFTXX",
-     "net": 2.43
-    },
-    "d13": {
-     "symbol": "BILL-8W",
-     "net": 2.5101
-    },
-    "d52": {
-     "symbol": "BILL-52W",
-     "net": 2.7824
-    }
-   },
-   "foundation": {
-    "same": {
-     "symbol": "FSIXX",
-     "net": 3.9247
-    },
-    "next": {
-     "symbol": "FSIXX",
-     "net": 3.9247
-    },
-    "d13": {
-     "symbol": "BILL-8W",
-     "net": 4.1811
-    },
-    "d52": {
-     "symbol": "BILL-52W",
-     "net": 4.6347
-    }
-   }
-  },
-  "cutoffs": {
-   "FSIXX": "16:00",
-   "TTTXX": "14:30",
-   "UTIXX": "15:00",
-   "TSTXX": "17:00",
-   "FISXX": "16:00",
-   "TFDXX": "17:00",
-   "FIGXX": "16:00",
-   "TMCXX": "15:00",
-   "FFTXX": "13:00",
-   "MCSXX": "13:00",
-   "FRSXX": "16:00",
-   "UTPXX": "15:00",
-   "FTFXX": "13:00",
-   "SGOV": "16:00",
-   "BIL": "16:00",
-   "USFR": "16:00"
-  },
-  "early_seen": [],
-  "muni": {
-   "sc": "green",
    "fl": "amber"
   }
  }
