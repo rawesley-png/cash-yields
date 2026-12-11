@@ -365,7 +365,7 @@
   },
   "BIL": {
    "y": 3.97,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "source": "State Street (30-day SEC yield)",
    "fetched": "2026-12-11",
    "ytm": 4.2

@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/11/2026 11:20 AM ET",
+ "updated": "Fri 12/11/2026 12:26 PM ET",
  "run_date": "2026-12-11",
  "first_run": false,
  "compared_with": "2026-12-10",
@@ -1950,12 +1950,12 @@
    "yields": {
     "sponsor": {
      "y": 3.97,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "State Street (30-day SEC yield)"
     }
    },
    "gross": 3.97,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "State Street (30-day SEC yield)",
    "stale": false,
    "cutoff": {
