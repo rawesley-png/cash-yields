@@ -1,5 +1,5 @@
 {
- "updated": "Fri 12/11/2026 12:57 AM ET",
+ "updated": "Fri 12/11/2026 2:10 AM ET",
  "run_date": "2026-12-11",
  "first_run": false,
  "compared_with": "2026-12-10",
@@ -2598,7 +2598,7 @@
    "name": "SIFMA calendar",
    "ok": true,
    "asof": "2026-12-11",
-   "note": "fetched today"
+   "note": "cached (refetched weekly)"
   },
   {
    "name": "Merrill Yields at a Glance",
