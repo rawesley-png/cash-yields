@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/10/2026 12:05 AM ET",
+ "updated": "Thu 12/10/2026 11:24 PM ET",
  "run_date": "2026-12-10",
  "first_run": false,
  "compared_with": "2026-12-09",
@@ -137,13 +137,13 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.94,
-     "asof": "2026-12-09",
+     "y": 3.95,
+     "asof": "2026-12-10",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
-   "gross": 3.94,
-   "gross_asof": "2026-12-09",
+   "gross": 3.95,
+   "gross_asof": "2026-12-10",
    "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -162,10 +162,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.3226,
-    "sc_trust": 2.3226,
-    "fl_trust": 2.3325,
-    "foundation": 3.8852
+    "sc_partner": 2.3285,
+    "sc_trust": 2.3285,
+    "fl_trust": 2.3384,
+    "foundation": 3.8951
    },
    "timing": {
     "cutoff": "2:30 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -203,12 +203,12 @@
     },
     "sponsor": {
      "y": 3.94,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
    "gross": 3.94,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
@@ -325,13 +325,13 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.87,
-     "asof": "2026-12-09",
+     "y": 3.89,
+     "asof": "2026-12-10",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
-   "gross": 3.87,
-   "gross_asof": "2026-12-09",
+   "gross": 3.89,
+   "gross_asof": "2026-12-10",
    "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -350,10 +350,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.191,
-    "sc_trust": 2.191,
-    "fl_trust": 2.291,
-    "foundation": 3.8162
+    "sc_partner": 2.2023,
+    "sc_trust": 2.2023,
+    "fl_trust": 2.3029,
+    "foundation": 3.8359
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -507,12 +507,12 @@
     },
     "sponsor": {
      "y": 3.84,
-     "asof": "2026-12-09",
+     "asof": "2026-12-10",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
    "gross": 3.84,
-   "gross_asof": "2026-12-09",
+   "gross_asof": "2026-12-10",
    "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -745,13 +745,13 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.98,
-     "asof": "2026-12-09",
+     "y": 3.99,
+     "asof": "2026-12-10",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
-   "gross": 3.98,
-   "gross_asof": "2026-12-09",
+   "gross": 3.99,
+   "gross_asof": "2026-12-10",
    "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -770,10 +770,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.1511,
-    "sc_trust": 2.1511,
-    "fl_trust": 2.3562,
-    "foundation": 3.9247
+    "sc_partner": 2.1565,
+    "sc_trust": 2.1565,
+    "fl_trust": 2.3621,
+    "foundation": 3.9345
    },
    "timing": {
     "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -868,13 +868,13 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 2.43,
-     "asof": "2026-12-09",
+     "y": 2.54,
+     "asof": "2026-12-10",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 2.43,
-   "gross_asof": "2026-12-09",
+   "gross": 2.54,
+   "gross_asof": "2026-12-10",
    "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
@@ -893,10 +893,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.3034,
-    "sc_trust": 2.3034,
-    "fl_trust": 2.43,
-    "foundation": 2.43
+    "sc_partner": 2.4077,
+    "sc_trust": 2.4077,
+    "fl_trust": 2.54,
+    "foundation": 2.54
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -932,13 +932,13 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 2.31,
-     "asof": "2026-12-09",
+     "y": 2.44,
+     "asof": "2026-12-10",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
-   "gross": 2.31,
-   "gross_asof": "2026-12-09",
+   "gross": 2.44,
+   "gross_asof": "2026-12-10",
    "gross_source": "BlackRock (7-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -957,10 +957,10 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.1896,
-    "sc_trust": 2.1896,
-    "fl_trust": 2.31,
-    "foundation": 2.31
+    "sc_partner": 2.3129,
+    "sc_trust": 2.3129,
+    "fl_trust": 2.44,
+    "foundation": 2.44
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -1054,13 +1054,13 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.98,
-     "asof": "2026-12-09",
+     "y": 3.99,
+     "asof": "2026-12-10",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 3.98,
-   "gross_asof": "2026-12-09",
+   "gross": 3.99,
+   "gross_asof": "2026-12-10",
    "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
@@ -1079,10 +1079,10 @@
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
    "net": {
-    "sc_partner": 2.3562,
-    "sc_trust": 2.3562,
-    "fl_trust": 2.3562,
-    "foundation": 3.9247
+    "sc_partner": 2.3621,
+    "sc_trust": 2.3621,
+    "fl_trust": 2.3621,
+    "foundation": 3.9345
    },
    "timing": {
     "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -1119,13 +1119,13 @@
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 2.48,
-     "asof": "2026-12-09",
+     "y": 2.59,
+     "asof": "2026-12-10",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 2.48,
-   "gross_asof": "2026-12-09",
+   "gross": 2.59,
+   "gross_asof": "2026-12-10",
    "gross_source": "Federated Hermes (7-day net yield)",
    "stale": false,
    "cutoff": {
@@ -1144,10 +1144,10 @@
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
    "net": {
-    "sc_partner": 2.3508,
-    "sc_trust": 2.3508,
-    "fl_trust": 2.48,
-    "foundation": 2.48
+    "sc_partner": 2.4551,
+    "sc_trust": 2.4551,
+    "fl_trust": 2.59,
+    "foundation": 2.59
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
@@ -1798,16 +1798,16 @@
    "term_weeks": null,
    "expense_ratio": 0.09,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
-   "ytm": 4.19,
+   "ytm": 4.2,
    "yields": {
     "sponsor": {
-     "y": 3.96,
-     "asof": "2026-12-08",
+     "y": 3.97,
+     "asof": "2026-12-09",
      "source": "iShares (30-day SEC yield)"
     }
    },
-   "gross": 3.96,
-   "gross_asof": "2026-12-08",
+   "gross": 3.97,
+   "gross_asof": "2026-12-09",
    "gross_source": "iShares (30-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -1824,14 +1824,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.3402,
-    "sc_trust": 2.3402,
-    "fl_trust": 2.3443,
-    "foundation": 3.905
+    "sc_partner": 2.3461,
+    "sc_trust": 2.3461,
+    "fl_trust": 2.3502,
+    "foundation": 3.9148
    },
    "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Fri 12/11"
+    "cutoff": "market closed — next session Fri 12/11 9:30 a.m. ET",
+    "cash": "T+1 = Mon 12/14 (traded Fri 12/11)"
    },
    "can_recommend": true,
    "columns": [
@@ -1858,13 +1858,13 @@
    "ytm": 4.21,
    "yields": {
     "sponsor": {
-     "y": 3.96,
-     "asof": "2026-12-08",
+     "y": 3.97,
+     "asof": "2026-12-09",
      "source": "State Street (30-day SEC yield)"
     }
    },
-   "gross": 3.96,
-   "gross_asof": "2026-12-08",
+   "gross": 3.97,
+   "gross_asof": "2026-12-09",
    "gross_source": "State Street (30-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -1881,14 +1881,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.3402,
-    "sc_trust": 2.3402,
-    "fl_trust": 2.3443,
-    "foundation": 3.905
+    "sc_partner": 2.3461,
+    "sc_trust": 2.3461,
+    "fl_trust": 2.3502,
+    "foundation": 3.9148
    },
    "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Fri 12/11"
+    "cutoff": "market closed — next session Fri 12/11 9:30 a.m. ET",
+    "cash": "T+1 = Mon 12/14 (traded Fri 12/11)"
    },
    "can_recommend": true,
    "columns": [
@@ -1937,8 +1937,8 @@
     "foundation": null
    },
    "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Fri 12/11"
+    "cutoff": "market closed — next session Fri 12/11 9:30 a.m. ET",
+    "cash": "T+1 = Mon 12/14 (traded Fri 12/11)"
    },
    "can_recommend": false,
    "columns": [
@@ -1962,28 +1962,18 @@
    "term_weeks": 4,
    "expense_ratio": null,
    "sc_share_source": null,
-   "bill_maturity": "2027-01-05",
-   "bill_cusip": "912797WN3",
-   "auctions": [
-    {
-     "close_date": "2026-12-10",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-15",
-     "maturity": "2027-01-12",
-     "cusip": "912797WP8",
-     "announced": "2026-12-08"
-    }
-   ],
+   "bill_maturity": "2027-01-12",
+   "bill_cusip": "912797WP8",
+   "auctions": [],
    "yields": {
     "treasury": {
-     "y": 4.17,
-     "asof": "2026-12-09",
+     "y": 4.18,
+     "asof": "2026-12-10",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.17,
-   "gross_asof": "2026-12-09",
+   "gross": 4.18,
+   "gross_asof": "2026-12-10",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2000,14 +1990,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.4686,
-    "sc_trust": 2.4686,
-    "fl_trust": 2.4686,
-    "foundation": 4.112
+    "sc_partner": 2.4746,
+    "sc_trust": 2.4746,
+    "fl_trust": 2.4746,
+    "foundation": 4.1219
    },
    "timing": {
-    "cutoff": "next auction closes Thu 12/10 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Tue 12/15; secondary bought today settles T+1 = Fri 12/11"
+    "cutoff": "no auction announced; secondary: during trading hours",
+    "cash": "secondary bought Fri 12/11 settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2033,24 +2023,24 @@
    "bill_cusip": "912797TM9",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-15",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-17",
-     "maturity": null,
+     "maturity": "2027-01-28",
      "cusip": "912797VU8",
      "announced": "2026-12-10"
     }
    ],
    "yields": {
     "treasury": {
-     "y": 4.23,
-     "asof": "2026-12-09",
+     "y": 4.2,
+     "asof": "2026-12-10",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.23,
-   "gross_asof": "2026-12-09",
+   "gross": 4.2,
+   "gross_asof": "2026-12-10",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2067,14 +2057,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.5042,
-    "sc_trust": 2.5042,
-    "fl_trust": 2.5042,
-    "foundation": 4.1712
+    "sc_partner": 2.4864,
+    "sc_trust": 2.4864,
+    "fl_trust": 2.4864,
+    "foundation": 4.1416
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/10; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/17; secondary bought today settles T+1 = Fri 12/11"
+    "cutoff": "next auction closes Tue 12/15 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 12/17; secondary bought Fri 12/11 settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2096,28 +2086,18 @@
    "term_weeks": 8,
    "expense_ratio": null,
    "sc_share_source": null,
-   "bill_maturity": "2027-02-02",
-   "bill_cusip": "912797WS2",
-   "auctions": [
-    {
-     "close_date": "2026-12-10",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-15",
-     "maturity": "2027-02-09",
-     "cusip": "912797WY9",
-     "announced": "2026-12-08"
-    }
-   ],
+   "bill_maturity": "2027-02-09",
+   "bill_cusip": "912797WY9",
+   "auctions": [],
    "yields": {
     "treasury": {
-     "y": 4.24,
-     "asof": "2026-12-09",
+     "y": 4.28,
+     "asof": "2026-12-10",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.24,
-   "gross_asof": "2026-12-09",
+   "gross": 4.28,
+   "gross_asof": "2026-12-10",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2134,14 +2114,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.5101,
-    "sc_trust": 2.5101,
-    "fl_trust": 2.5101,
-    "foundation": 4.1811
+    "sc_partner": 2.5338,
+    "sc_trust": 2.5338,
+    "fl_trust": 2.5338,
+    "foundation": 4.2205
    },
    "timing": {
-    "cutoff": "next auction closes Thu 12/10 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Tue 12/15; secondary bought today settles T+1 = Fri 12/11"
+    "cutoff": "no auction announced; secondary: during trading hours",
+    "cash": "secondary bought Fri 12/11 settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2167,24 +2147,24 @@
    "bill_cusip": "912797WK9",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-14",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-17",
-     "maturity": null,
+     "maturity": "2027-03-18",
      "cusip": "912797UD7",
      "announced": "2026-12-10"
     }
    ],
    "yields": {
     "treasury": {
-     "y": 4.37,
-     "asof": "2026-12-09",
+     "y": 4.36,
+     "asof": "2026-12-10",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.37,
-   "gross_asof": "2026-12-09",
+   "gross": 4.36,
+   "gross_asof": "2026-12-10",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2201,14 +2181,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.587,
-    "sc_trust": 2.587,
-    "fl_trust": 2.587,
-    "foundation": 4.3093
+    "sc_partner": 2.5811,
+    "sc_trust": 2.5811,
+    "fl_trust": 2.5811,
+    "foundation": 4.2994
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/10; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/17; secondary bought today settles T+1 = Fri 12/11"
+    "cutoff": "next auction closes Mon 12/14 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 12/17; secondary bought Fri 12/11 settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2235,13 +2215,13 @@
    "auctions": [],
    "yields": {
     "treasury": {
-     "y": 4.46,
-     "asof": "2026-12-09",
+     "y": 4.45,
+     "asof": "2026-12-10",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.46,
-   "gross_asof": "2026-12-09",
+   "gross": 4.45,
+   "gross_asof": "2026-12-10",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2258,14 +2238,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.6403,
-    "sc_trust": 2.6403,
-    "fl_trust": 2.6403,
-    "foundation": 4.398
+    "sc_partner": 2.6344,
+    "sc_trust": 2.6344,
+    "fl_trust": 2.6344,
+    "foundation": 4.3881
    },
    "timing": {
     "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought today settles T+1 = Fri 12/11"
+    "cash": "secondary bought Fri 12/11 settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2291,24 +2271,24 @@
    "bill_cusip": "912797VF1",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-14",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-17",
-     "maturity": null,
+     "maturity": "2027-06-17",
      "cusip": "912797XM4",
      "announced": "2026-12-10"
     }
    ],
    "yields": {
     "treasury": {
-     "y": 4.56,
-     "asof": "2026-12-09",
+     "y": 4.55,
+     "asof": "2026-12-10",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.56,
-   "gross_asof": "2026-12-09",
+   "gross": 4.55,
+   "gross_asof": "2026-12-10",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2325,14 +2305,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.6995,
-    "sc_trust": 2.6995,
-    "fl_trust": 2.6995,
-    "foundation": 4.4966
+    "sc_partner": 2.6936,
+    "sc_trust": 2.6936,
+    "fl_trust": 2.6936,
+    "foundation": 4.4868
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/10; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/17; secondary bought today settles T+1 = Fri 12/11"
+    "cutoff": "next auction closes Mon 12/14 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 12/17; secondary bought Fri 12/11 settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2359,13 +2339,13 @@
    "auctions": [],
    "yields": {
     "treasury": {
-     "y": 4.7,
-     "asof": "2026-12-09",
+     "y": 4.69,
+     "asof": "2026-12-10",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.7,
-   "gross_asof": "2026-12-09",
+   "gross": 4.69,
+   "gross_asof": "2026-12-10",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2382,14 +2362,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.7824,
-    "sc_trust": 2.7824,
-    "fl_trust": 2.7824,
-    "foundation": 4.6347
+    "sc_partner": 2.7765,
+    "sc_trust": 2.7765,
+    "fl_trust": 2.7765,
+    "foundation": 4.6248
    },
    "timing": {
     "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought today settles T+1 = Fri 12/11"
+    "cash": "secondary bought Fri 12/11 settles T+1 = Mon 12/14"
    },
    "can_recommend": true,
    "columns": []
@@ -2405,18 +2385,18 @@
     "BILL-8W",
     "BILL-6W",
     "BILL-4W",
+    "FFTXX",
     "FSIXX",
     "BIL",
     "SGOV",
     "UTIXX",
     "TTTXX",
-    "FFTXX",
+    "MCSXX",
     "GOTXX",
     "TFFXX",
     "FISXX",
-    "FIGXX",
     "TSTXX",
-    "MCSXX",
+    "FIGXX",
     "TFDXX",
     "TMCXX",
     "POIXX",
@@ -2450,18 +2430,18 @@
     "BILL-8W",
     "BILL-6W",
     "BILL-4W",
+    "FFTXX",
     "FSIXX",
     "BIL",
     "SGOV",
     "UTIXX",
     "TTTXX",
-    "FFTXX",
+    "MCSXX",
     "GOTXX",
     "TFFXX",
     "FISXX",
-    "FIGXX",
     "TSTXX",
-    "MCSXX",
+    "FIGXX",
     "TFDXX",
     "TMCXX",
     "POIXX",
@@ -2492,22 +2472,22 @@
     "BILL-26W",
     "BILL-17W",
     "BILL-13W",
+    "FFTXX",
     "BILL-8W",
     "BILL-6W",
     "BILL-4W",
-    "FFTXX",
+    "MCSXX",
     "FSIXX",
     "TMCXX",
     "POIXX",
     "BIL",
     "SGOV",
-    "UTIXX",
     "TTTXX",
+    "UTIXX",
     "FISXX",
     "PD-100M",
-    "MCSXX",
-    "FIGXX",
     "TSTXX",
+    "FIGXX",
     "GOTXX",
     "PD-10M",
     "TOIXX",
@@ -2540,17 +2520,17 @@
     "BILL-8W",
     "BILL-6W",
     "BILL-4W",
+    "TMCXX",
     "POIXX",
     "FSIXX",
-    "TMCXX",
     "BIL",
     "SGOV",
-    "UTIXX",
     "TTTXX",
+    "UTIXX",
     "FISXX",
     "PD-100M",
-    "FIGXX",
     "TSTXX",
+    "FIGXX",
     "GOTXX",
     "PD-10M",
     "TFDXX",
@@ -2596,23 +2576,28 @@
  ],
  "checks": {
   "muni": {
-   "ratio": 0.6168,
+   "ratio": 0.643,
    "be_sc": 0.6245,
    "be_fl": 0.592,
-   "fftxx": 2.43,
-   "tttxx": 3.94,
-   "sc": "green",
+   "fftxx": 2.54,
+   "tttxx": 3.95,
+   "sc": "amber",
    "fl": "amber"
   },
   "repo": {
-   "bp": -7,
+   "bp": -6,
    "status": "green"
   },
   "bill_premium": {
-   "bp": 43
+   "bp": 41
   }
  },
- "banners": [],
+ "banners": [
+  {
+   "level": "amber",
+   "text": "Merrill sheet is stale — today's download failed; ranking on the last good values, as of 12/8/2026."
+  }
+ ],
  "feeds": [
   {
    "name": "SIFMA calendar",
@@ -2622,14 +2607,14 @@
   },
   {
    "name": "Merrill Yields at a Glance",
-   "ok": true,
+   "ok": false,
    "asof": "2026-12-08",
-   "note": "fetched today"
+   "note": "fetch failed — last good copy from 2026-12-10"
   },
   {
    "name": "Treasury bill rates",
    "ok": true,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "note": "fetched today"
   },
   {
@@ -2670,7 +2655,7 @@
   }
  ],
  "merrill_asof": "2026-12-08",
- "treasury_asof": "2026-12-09",
+ "treasury_asof": "2026-12-10",
  "calendar": {
   "holidays": [
    {
@@ -2783,12 +2768,36 @@
    "kind": "pick",
    "label": "SC partners",
    "entity": "sc_partner",
+   "column": "next",
+   "old": "FSIXX",
+   "new": "FFTXX",
+   "old_net": 2.3553,
+   "new_net": 2.4077,
+   "text": "SC partners · Next day, no date: FSIXX (2.36% net) → FFTXX (2.41% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "SC partners",
+   "entity": "sc_partner",
    "column": "d13",
    "old": "BILL-8W",
    "new": "BILL-13W",
    "old_net": 2.5101,
-   "new_net": 2.587,
-   "text": "SC partners · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+   "new_net": 2.5811,
+   "text": "SC partners · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.58% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "SC trust",
+   "entity": "sc_trust",
+   "column": "next",
+   "old": "FSIXX",
+   "new": "FFTXX",
+   "old_net": 2.3553,
+   "new_net": 2.4077,
+   "text": "SC trust · Next day, no date: FSIXX (2.36% net) → FFTXX (2.41% net)",
    "alert": true
   },
   {
@@ -2799,8 +2808,8 @@
    "old": "BILL-8W",
    "new": "BILL-13W",
    "old_net": 2.5101,
-   "new_net": 2.587,
-   "text": "SC trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+   "new_net": 2.5811,
+   "text": "SC trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.58% net)",
    "alert": true
   },
   {
@@ -2811,8 +2820,8 @@
    "old": "BILL-8W",
    "new": "BILL-13W",
    "old_net": 2.5101,
-   "new_net": 2.587,
-   "text": "FL trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+   "new_net": 2.5811,
+   "text": "FL trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.58% net)",
    "alert": true
   },
   {
@@ -2823,8 +2832,14 @@
    "old": "BILL-8W",
    "new": "BILL-13W",
    "old_net": 4.1811,
-   "new_net": 4.3093,
-   "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.18% net) → BILL-13W (4.31% net)",
+   "new_net": 4.2994,
+   "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.18% net) → BILL-13W (4.30% net)",
+   "alert": true
+  },
+  {
+   "kind": "muni",
+   "label": "Muni test",
+   "text": "Muni test (SC) flipped: FFTXX wins for sitting cash (ratio 64.3%)",
    "alert": true
   },
   {
@@ -2836,8 +2851,20 @@
  "changelog": [
   {
    "date": "2026-12-10",
-   "summary": "5 changes against the previous day's run",
+   "summary": "8 changes against the previous day's run",
    "items": [
+    {
+     "kind": "pick",
+     "label": "SC partners",
+     "entity": "sc_partner",
+     "column": "next",
+     "old": "FSIXX",
+     "new": "FFTXX",
+     "old_net": 2.3553,
+     "new_net": 2.4077,
+     "text": "SC partners · Next day, no date: FSIXX (2.36% net) → FFTXX (2.41% net)",
+     "alert": true
+    },
     {
      "kind": "pick",
      "label": "SC partners",
@@ -2846,8 +2873,20 @@
      "old": "BILL-8W",
      "new": "BILL-13W",
      "old_net": 2.5101,
-     "new_net": 2.587,
-     "text": "SC partners · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+     "new_net": 2.5811,
+     "text": "SC partners · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.58% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "SC trust",
+     "entity": "sc_trust",
+     "column": "next",
+     "old": "FSIXX",
+     "new": "FFTXX",
+     "old_net": 2.3553,
+     "new_net": 2.4077,
+     "text": "SC trust · Next day, no date: FSIXX (2.36% net) → FFTXX (2.41% net)",
      "alert": true
     },
     {
@@ -2858,8 +2897,8 @@
      "old": "BILL-8W",
      "new": "BILL-13W",
      "old_net": 2.5101,
-     "new_net": 2.587,
-     "text": "SC trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+     "new_net": 2.5811,
+     "text": "SC trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.58% net)",
      "alert": true
     },
     {
@@ -2870,8 +2909,8 @@
      "old": "BILL-8W",
      "new": "BILL-13W",
      "old_net": 2.5101,
-     "new_net": 2.587,
-     "text": "FL trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+     "new_net": 2.5811,
+     "text": "FL trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.58% net)",
      "alert": true
     },
     {
@@ -2882,8 +2921,14 @@
      "old": "BILL-8W",
      "new": "BILL-13W",
      "old_net": 4.1811,
-     "new_net": 4.3093,
-     "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.18% net) → BILL-13W (4.31% net)",
+     "new_net": 4.2994,
+     "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.18% net) → BILL-13W (4.30% net)",
+     "alert": true
+    },
+    {
+     "kind": "muni",
+     "label": "Muni test",
+     "text": "Muni test (SC) flipped: FFTXX wins for sitting cash (ratio 64.3%)",
      "alert": true
     },
     {

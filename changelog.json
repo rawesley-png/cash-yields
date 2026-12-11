@@ -1,8 +1,20 @@
 [
  {
   "date": "2026-12-10",
-  "summary": "5 changes against the previous day's run",
+  "summary": "8 changes against the previous day's run",
   "items": [
+   {
+    "kind": "pick",
+    "label": "SC partners",
+    "entity": "sc_partner",
+    "column": "next",
+    "old": "FSIXX",
+    "new": "FFTXX",
+    "old_net": 2.3553,
+    "new_net": 2.4077,
+    "text": "SC partners · Next day, no date: FSIXX (2.36% net) → FFTXX (2.41% net)",
+    "alert": true
+   },
    {
     "kind": "pick",
     "label": "SC partners",
@@ -11,8 +23,20 @@
     "old": "BILL-8W",
     "new": "BILL-13W",
     "old_net": 2.5101,
-    "new_net": 2.587,
-    "text": "SC partners · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+    "new_net": 2.5811,
+    "text": "SC partners · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.58% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "SC trust",
+    "entity": "sc_trust",
+    "column": "next",
+    "old": "FSIXX",
+    "new": "FFTXX",
+    "old_net": 2.3553,
+    "new_net": 2.4077,
+    "text": "SC trust · Next day, no date: FSIXX (2.36% net) → FFTXX (2.41% net)",
     "alert": true
    },
    {
@@ -23,8 +47,8 @@
     "old": "BILL-8W",
     "new": "BILL-13W",
     "old_net": 2.5101,
-    "new_net": 2.587,
-    "text": "SC trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+    "new_net": 2.5811,
+    "text": "SC trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.58% net)",
     "alert": true
    },
    {
@@ -35,8 +59,8 @@
     "old": "BILL-8W",
     "new": "BILL-13W",
     "old_net": 2.5101,
-    "new_net": 2.587,
-    "text": "FL trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.59% net)",
+    "new_net": 2.5811,
+    "text": "FL trust · Dated, 13 weeks out: BILL-8W (2.51% net) → BILL-13W (2.58% net)",
     "alert": true
    },
    {
@@ -47,8 +71,14 @@
     "old": "BILL-8W",
     "new": "BILL-13W",
     "old_net": 4.1811,
-    "new_net": 4.3093,
-    "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.18% net) → BILL-13W (4.31% net)",
+    "new_net": 4.2994,
+    "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.18% net) → BILL-13W (4.30% net)",
+    "alert": true
+   },
+   {
+    "kind": "muni",
+    "label": "Muni test",
+    "text": "Muni test (SC) flipped: FFTXX wins for sitting cash (ratio 64.3%)",
     "alert": true
    },
    {
