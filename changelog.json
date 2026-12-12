@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-12-11",
+  "summary": "6 changes against the previous day's run",
+  "items": [
+   {
+    "kind": "pick",
+    "label": "SC partners",
+    "entity": "sc_partner",
+    "column": "d13",
+    "old": "BILL-13W",
+    "new": "FFTXX",
+    "old_net": 2.5811,
+    "new_net": 2.7584,
+    "text": "SC partners · Dated, 13 weeks out: BILL-13W (2.58% net) → FFTXX (2.76% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "SC partners",
+    "entity": "sc_partner",
+    "column": "d52",
+    "old": "BILL-52W",
+    "new": "FFTXX",
+    "old_net": 2.7765,
+    "new_net": 2.7584,
+    "text": "SC partners · Dated, 52 weeks out: BILL-52W (2.78% net) → FFTXX (2.76% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "SC trust",
+    "entity": "sc_trust",
+    "column": "d13",
+    "old": "BILL-13W",
+    "new": "FFTXX",
+    "old_net": 2.5811,
+    "new_net": 2.7584,
+    "text": "SC trust · Dated, 13 weeks out: BILL-13W (2.58% net) → FFTXX (2.76% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "SC trust",
+    "entity": "sc_trust",
+    "column": "d52",
+    "old": "BILL-52W",
+    "new": "FFTXX",
+    "old_net": 2.7765,
+    "new_net": 2.7584,
+    "text": "SC trust · Dated, 52 weeks out: BILL-52W (2.78% net) → FFTXX (2.76% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "FL trust",
+    "entity": "fl_trust",
+    "column": "d13",
+    "old": "BILL-13W",
+    "new": "FFTXX",
+    "old_net": 2.5811,
+    "new_net": 2.91,
+    "text": "FL trust · Dated, 13 weeks out: BILL-13W (2.58% net) → FFTXX (2.91% net)",
+    "alert": true
+   },
+   {
+    "kind": "pick",
+    "label": "FL trust",
+    "entity": "fl_trust",
+    "column": "d52",
+    "old": "BILL-52W",
+    "new": "FFTXX",
+    "old_net": 2.7765,
+    "new_net": 2.91,
+    "text": "FL trust · Dated, 52 weeks out: BILL-52W (2.78% net) → FFTXX (2.91% net)",
+    "alert": true
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "summary": "8 changes against the previous day's run",
   "items": [

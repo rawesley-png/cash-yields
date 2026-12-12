@@ -153,7 +153,7 @@
   "fetched": "2026-12-11"
  },
  "treasury": {
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "yields": {
    "BILL-4W": {
     "y": 4.18,
@@ -161,7 +161,7 @@
     "cusip": "912797WP8"
    },
    "BILL-6W": {
-    "y": 4.2,
+    "y": 4.19,
     "maturity": "2027-01-21",
     "cusip": "912797TM9"
    },
@@ -181,12 +181,12 @@
     "cusip": "912797XR3"
    },
    "BILL-26W": {
-    "y": 4.55,
+    "y": 4.56,
     "maturity": "2027-06-10",
     "cusip": "912797VF1"
    },
    "BILL-52W": {
-    "y": 4.69,
+    "y": 4.68,
     "maturity": "2027-11-26",
     "cusip": "912797XC6"
    }
@@ -303,62 +303,62 @@
  },
  "sponsor": {
   "TTTXX": {
-   "y": 3.95,
-   "asof": "2026-12-10",
+   "y": 3.96,
+   "asof": "2026-12-11",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-11"
   },
   "TSTXX": {
-   "y": 3.89,
-   "asof": "2026-12-10",
+   "y": 3.94,
+   "asof": "2026-12-11",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-11"
   },
   "TFDXX": {
-   "y": 3.84,
-   "asof": "2026-12-10",
+   "y": 3.91,
+   "asof": "2026-12-11",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-11"
   },
   "TMCXX": {
-   "y": 3.99,
-   "asof": "2026-12-10",
+   "y": 4.05,
+   "asof": "2026-12-11",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-11"
   },
   "MCSXX": {
-   "y": 2.44,
-   "asof": "2026-12-10",
+   "y": 2.83,
+   "asof": "2026-12-11",
    "source": "BlackRock (7-day SEC yield)",
    "fetched": "2026-12-11"
   },
   "UTIXX": {
-   "y": 3.94,
-   "asof": "2026-12-10",
+   "y": 3.95,
+   "asof": "2026-12-13",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-11"
   },
   "FFTXX": {
-   "y": 2.54,
-   "asof": "2026-12-10",
+   "y": 2.91,
+   "asof": "2026-12-13",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-11"
   },
   "UTPXX": {
-   "y": 3.99,
-   "asof": "2026-12-10",
+   "y": 4.0,
+   "asof": "2026-12-13",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-11"
   },
   "FTFXX": {
-   "y": 2.59,
-   "asof": "2026-12-10",
+   "y": 2.96,
+   "asof": "2026-12-13",
    "source": "Federated Hermes (7-day net yield)",
    "fetched": "2026-12-11"
   },
   "SGOV": {
    "y": 3.97,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "source": "iShares (30-day SEC yield)",
    "fetched": "2026-12-11",
    "ytm": 4.21
@@ -455,15 +455,15 @@
     },
     "next": {
      "symbol": "FFTXX",
-     "net": 2.4077
+     "net": 2.7584
     },
     "d13": {
-     "symbol": "BILL-13W",
-     "net": 2.5811
+     "symbol": "FFTXX",
+     "net": 2.7584
     },
     "d52": {
-     "symbol": "BILL-52W",
-     "net": 2.7765
+     "symbol": "FFTXX",
+     "net": 2.7584
     }
    },
    "sc_trust": {
@@ -473,15 +473,15 @@
     },
     "next": {
      "symbol": "FFTXX",
-     "net": 2.4077
+     "net": 2.7584
     },
     "d13": {
-     "symbol": "BILL-13W",
-     "net": 2.5811
+     "symbol": "FFTXX",
+     "net": 2.7584
     },
     "d52": {
-     "symbol": "BILL-52W",
-     "net": 2.7765
+     "symbol": "FFTXX",
+     "net": 2.7584
     }
    },
    "fl_trust": {
@@ -491,15 +491,15 @@
     },
     "next": {
      "symbol": "FFTXX",
-     "net": 2.54
+     "net": 2.91
     },
     "d13": {
-     "symbol": "BILL-13W",
-     "net": 2.5811
+     "symbol": "FFTXX",
+     "net": 2.91
     },
     "d52": {
-     "symbol": "BILL-52W",
-     "net": 2.7765
+     "symbol": "FFTXX",
+     "net": 2.91
     }
    },
    "foundation": {
@@ -517,7 +517,7 @@
     },
     "d52": {
      "symbol": "BILL-52W",
-     "net": 4.6248
+     "net": 4.6149
     }
    }
   },
