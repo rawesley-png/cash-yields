@@ -1,5 +1,5 @@
 {
- "updated": "Tue 12/15/2026 7:13 AM ET",
+ "updated": "Tue 12/15/2026 5:24 PM ET",
  "run_date": "2026-12-15",
  "first_run": false,
  "compared_with": "2026-12-14",
@@ -71,6 +71,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -86,7 +88,7 @@
    "cutoff": {
     "time": "16:00",
     "merrill_time": "11:45",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -132,6 +134,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -152,7 +156,7 @@
    "cutoff": {
     "time": "14:30",
     "merrill_time": "13:45",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": "14:30",
@@ -200,6 +204,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -220,7 +226,7 @@
    "cutoff": {
     "time": "15:00",
     "merrill_time": "13:45",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": "15:00",
@@ -268,6 +274,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -283,7 +291,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "13:45",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -329,6 +337,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -349,7 +359,7 @@
    "cutoff": {
     "time": "17:00",
     "merrill_time": "16:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "next",
     "merrill_stale": false,
     "buy": "17:00",
@@ -396,6 +406,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -411,7 +423,7 @@
    "cutoff": {
     "time": "16:00",
     "merrill_time": "13:45",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -457,6 +469,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -472,7 +486,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "14:30",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "next",
     "merrill_stale": false,
     "buy": null,
@@ -517,6 +531,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -537,7 +553,7 @@
    "cutoff": {
     "time": "17:00",
     "merrill_time": "17:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": "17:00",
@@ -585,6 +601,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -600,7 +618,7 @@
    "cutoff": {
     "time": "16:00",
     "merrill_time": "13:45",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -646,6 +664,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -661,7 +681,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "13:45",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -707,6 +727,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -722,7 +744,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "13:45",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -768,6 +790,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -788,7 +812,7 @@
    "cutoff": {
     "time": "15:00",
     "merrill_time": "15:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "next",
     "merrill_stale": false,
     "buy": "15:00",
@@ -835,6 +859,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -850,7 +876,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "15:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "next",
     "merrill_stale": false,
     "buy": null,
@@ -895,6 +921,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -915,7 +943,7 @@
    "cutoff": {
     "time": "13:00",
     "merrill_time": "13:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "next",
     "merrill_stale": false,
     "buy": "13:00",
@@ -962,6 +990,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -982,7 +1012,7 @@
    "cutoff": {
     "time": "13:00",
     "merrill_time": "13:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "next",
     "merrill_stale": false,
     "buy": "14:30",
@@ -1029,6 +1059,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1044,7 +1076,7 @@
    "cutoff": {
     "time": "16:00",
     "merrill_time": "11:45",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -1090,6 +1122,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1158,6 +1192,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1178,7 +1214,7 @@
    "cutoff": {
     "time": "13:00",
     "merrill_time": "13:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "next",
     "merrill_stale": false,
     "buy": "13:00",
@@ -1209,6 +1245,448 @@
    ]
   },
   {
+   "symbol": "FRBXX",
+   "name": "Fidelity Investments Money Market Treasury Portfolio – Institutional Class",
+   "category": "fund",
+   "type": "Treasury + Treasury repo",
+   "availability": "IAP only",
+   "risk_tier": 2,
+   "fed_taxable_share": 1.0,
+   "sc_taxable_share": 0.394699,
+   "same_day": true,
+   "cutoff_buy": "Until NAV strike (4:00/5:00 p.m.)",
+   "cutoff_sell": "same",
+   "nav_strike": "4:00 & 5:00 p.m.",
+   "settlement_note": "Advisory-program accounts only. Same portfolio as FISXX; risk tier, tax shares and the fund's own terms are taken from it.",
+   "term_weeks": null,
+   "expense_ratio": null,
+   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true,
+   "merrill_eligibility": "IAP",
+   "yields": {
+    "merrill": {
+     "y": 4.04,
+     "asof": "2026-12-14",
+     "source": "Merrill Yields at a Glance (7-day yield)"
+    }
+   },
+   "gross": 4.04,
+   "gross_asof": "2026-12-14",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "stale": false,
+   "cutoff": {
+    "time": "16:00",
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
+    "buy": null,
+    "sell": null,
+    "early_time": null,
+    "source": "Fidelity prospectus 5/30/2026",
+    "refreshed_today": null
+   },
+   "fund_same_day": true,
+   "caveat": null,
+   "status": "excluded",
+   "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "net": {
+    "sc_partner": 2.3086,
+    "sc_trust": 2.3086,
+    "fl_trust": 2.3917,
+    "foundation": 3.9838
+   },
+   "timing": {
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/16"
+   },
+   "can_recommend": false,
+   "columns": [
+    "same",
+    "next"
+   ]
+  },
+  {
+   "symbol": "FRGXX",
+   "name": "Fidelity Investments Money Market Government Portfolio – Institutional Class",
+   "category": "fund",
+   "type": "Government (agencies + repo)",
+   "availability": "IAP only",
+   "risk_tier": 3,
+   "fed_taxable_share": 1.0,
+   "sc_taxable_share": 0.498926,
+   "same_day": true,
+   "cutoff_buy": "Until NAV strike (4:00/5:00 p.m.)",
+   "cutoff_sell": "same",
+   "nav_strike": "4:00 & 5:00 p.m.",
+   "settlement_note": "Advisory-program accounts only. Same portfolio as FIGXX; risk tier, tax shares and the fund's own terms are taken from it.",
+   "term_weeks": null,
+   "expense_ratio": null,
+   "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true,
+   "merrill_eligibility": "IAP",
+   "yields": {
+    "merrill": {
+     "y": 4.01,
+     "asof": "2026-12-14",
+     "source": "Merrill Yields at a Glance (7-day yield)"
+    }
+   },
+   "gross": 4.01,
+   "gross_asof": "2026-12-14",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "stale": false,
+   "cutoff": {
+    "time": "16:00",
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
+    "buy": null,
+    "sell": null,
+    "early_time": null,
+    "source": "Fidelity prospectus 5/30/2026",
+    "refreshed_today": null
+   },
+   "fund_same_day": true,
+   "caveat": null,
+   "status": "excluded",
+   "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "net": {
+    "sc_partner": 2.2697,
+    "sc_trust": 2.2697,
+    "fl_trust": 2.3739,
+    "foundation": 3.9543
+   },
+   "timing": {
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/16"
+   },
+   "can_recommend": false,
+   "columns": [
+    "same",
+    "next"
+   ]
+  },
+  {
+   "symbol": "TOPXX",
+   "name": "Federated Hermes Treasury Obligations Fund – Premier Class",
+   "category": "fund",
+   "type": "Treasury + Treasury repo",
+   "availability": "IAP only",
+   "risk_tier": 2,
+   "fed_taxable_share": 1.0,
+   "sc_taxable_share": 0.8,
+   "same_day": true,
+   "cutoff_buy": "not verified",
+   "cutoff_sell": "not verified",
+   "nav_strike": "—",
+   "settlement_note": "Advisory-program accounts only. Same portfolio as TOIXX; risk tier, tax shares and the fund's own terms are taken from it.",
+   "term_weeks": null,
+   "expense_ratio": null,
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
+   "merrill_eligibility": "IAP",
+   "yields": {
+    "merrill": {
+     "y": 3.98,
+     "asof": "2026-12-14",
+     "source": "Merrill Yields at a Glance (7-day yield)"
+    }
+   },
+   "gross": 3.98,
+   "gross_asof": "2026-12-14",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "stale": false,
+   "cutoff": {
+    "time": null,
+    "merrill_time": null,
+    "merrill_verified": null,
+    "merrill_settlement": null,
+    "merrill_stale": false,
+    "buy": null,
+    "sell": null,
+    "early_time": null,
+    "source": null,
+    "refreshed_today": null
+   },
+   "fund_same_day": true,
+   "caveat": null,
+   "status": "excluded",
+   "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "net": {
+    "sc_partner": 2.1903,
+    "sc_trust": 2.1903,
+    "fl_trust": 2.3562,
+    "foundation": 3.9247
+   },
+   "timing": {
+    "cutoff": "not verified — ask Merrill",
+    "cash": "same day only if Merrill confirms the cutoff; otherwise Wed 12/16"
+   },
+   "can_recommend": false,
+   "columns": [
+    "same",
+    "next"
+   ]
+  },
+  {
+   "symbol": "GOFXX",
+   "name": "Federated Hermes Government ObligationsFund – Premier Class",
+   "category": "fund",
+   "type": "Government (agencies + repo)",
+   "availability": "IAP only",
+   "risk_tier": 3,
+   "fed_taxable_share": 1.0,
+   "sc_taxable_share": 0.6,
+   "same_day": true,
+   "cutoff_buy": "not verified",
+   "cutoff_sell": "not verified",
+   "nav_strike": "—",
+   "settlement_note": "Advisory-program accounts only. Same portfolio as GOIXX; risk tier, tax shares and the fund's own terms are taken from it.",
+   "term_weeks": null,
+   "expense_ratio": null,
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true,
+   "merrill_eligibility": "IAP",
+   "yields": {
+    "merrill": {
+     "y": 3.96,
+     "asof": "2026-12-14",
+     "source": "Merrill Yields at a Glance (7-day yield)"
+    }
+   },
+   "gross": 3.96,
+   "gross_asof": "2026-12-14",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "stale": false,
+   "cutoff": {
+    "time": null,
+    "merrill_time": "13:45",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "same",
+    "merrill_stale": false,
+    "buy": null,
+    "sell": null,
+    "early_time": null,
+    "source": null,
+    "refreshed_today": null
+   },
+   "fund_same_day": true,
+   "caveat": null,
+   "status": "excluded",
+   "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "net": {
+    "sc_partner": 2.2205,
+    "sc_trust": 2.2205,
+    "fl_trust": 2.3443,
+    "foundation": 3.905
+   },
+   "timing": {
+    "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/16"
+   },
+   "can_recommend": false,
+   "columns": [
+    "same",
+    "next"
+   ]
+  },
+  {
+   "symbol": "GOVXX",
+   "name": "Federated Hermes Government Obligations Fund – Advisor Class",
+   "category": "fund",
+   "type": "Government (agencies + repo)",
+   "availability": "IAP only",
+   "risk_tier": 3,
+   "fed_taxable_share": 1.0,
+   "sc_taxable_share": 0.6,
+   "same_day": false,
+   "cutoff_buy": "not verified",
+   "cutoff_sell": "not verified",
+   "nav_strike": "—",
+   "settlement_note": "Advisory-program accounts only. Same portfolio as GOIXX; risk tier, tax shares and the fund's own terms are taken from it.",
+   "term_weeks": null,
+   "expense_ratio": null,
+   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true,
+   "merrill_eligibility": "IAP",
+   "yields": {
+    "merrill": {
+     "y": 3.96,
+     "asof": "2026-12-14",
+     "source": "Merrill Yields at a Glance (7-day yield)"
+    }
+   },
+   "gross": 3.96,
+   "gross_asof": "2026-12-14",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "stale": false,
+   "cutoff": {
+    "time": null,
+    "merrill_time": "16:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
+    "buy": null,
+    "sell": null,
+    "early_time": null,
+    "source": null,
+    "refreshed_today": null
+   },
+   "fund_same_day": true,
+   "caveat": null,
+   "status": "excluded",
+   "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "net": {
+    "sc_partner": 2.2205,
+    "sc_trust": 2.2205,
+    "fl_trust": 2.3443,
+    "foundation": 3.905
+   },
+   "timing": {
+    "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
+    "cash": "Wed 12/16 if ordered by 4:00 p.m. ET; otherwise Thu 12/17"
+   },
+   "can_recommend": false,
+   "columns": [
+    "next"
+   ]
+  },
+  {
+   "symbol": "BEMXX",
+   "name": "BlackRock Liquidity Funds: T-Fund – Premier Class",
+   "category": "fund",
+   "type": "Treasury + Treasury repo",
+   "availability": "IAP only",
+   "risk_tier": 2,
+   "fed_taxable_share": 1.0,
+   "sc_taxable_share": 0.4963,
+   "same_day": false,
+   "cutoff_buy": "5:00 p.m. ET",
+   "cutoff_sell": "5:00 p.m. ET",
+   "nav_strike": "6:00 p.m.",
+   "settlement_note": "Advisory-program accounts only. Same portfolio as TSTXX; risk tier, tax shares and the fund's own terms are taken from it.",
+   "term_weeks": null,
+   "expense_ratio": null,
+   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true,
+   "merrill_eligibility": "IAP",
+   "yields": {
+    "merrill": {
+     "y": 3.97,
+     "asof": "2026-12-14",
+     "source": "Merrill Yields at a Glance (7-day yield)"
+    }
+   },
+   "gross": 3.97,
+   "gross_asof": "2026-12-14",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "stale": false,
+   "cutoff": {
+    "time": "17:00",
+    "merrill_time": "16:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
+    "buy": "17:00",
+    "sell": "17:00",
+    "early_time": null,
+    "source": "BlackRock fact sheet Nov 2026",
+    "refreshed_today": true,
+    "t1_time": null,
+    "verified": "2026-12-15"
+   },
+   "fund_same_day": true,
+   "caveat": null,
+   "status": "excluded",
+   "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "net": {
+    "sc_partner": 2.2476,
+    "sc_trust": 2.2476,
+    "fl_trust": 2.3502,
+    "foundation": 3.9148
+   },
+   "timing": {
+    "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
+    "cash": "Wed 12/16 if ordered by 4:00 p.m. ET; otherwise Thu 12/17"
+   },
+   "can_recommend": false,
+   "columns": [
+    "next"
+   ]
+  },
+  {
+   "symbol": "BUPXX",
+   "name": "BlackRock Liquidity Funds: FedFund – Premier Class",
+   "category": "fund",
+   "type": "Government (agencies + repo)",
+   "availability": "IAP only",
+   "risk_tier": 3,
+   "fed_taxable_share": 1.0,
+   "sc_taxable_share": 0.4648,
+   "same_day": false,
+   "cutoff_buy": "5:00 p.m. ET",
+   "cutoff_sell": "5:00 p.m. ET",
+   "nav_strike": "6:00 p.m.",
+   "settlement_note": "Advisory-program accounts only. Same portfolio as TFDXX; risk tier, tax shares and the fund's own terms are taken from it.",
+   "term_weeks": null,
+   "expense_ratio": null,
+   "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true,
+   "merrill_eligibility": "IAP",
+   "yields": {
+    "merrill": {
+     "y": 3.94,
+     "asof": "2026-12-14",
+     "source": "Merrill Yields at a Glance (7-day yield)"
+    }
+   },
+   "gross": 3.94,
+   "gross_asof": "2026-12-14",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
+   "stale": false,
+   "cutoff": {
+    "time": "17:00",
+    "merrill_time": "16:00",
+    "merrill_verified": "2026-12-11",
+    "merrill_settlement": "next",
+    "merrill_stale": false,
+    "buy": "17:00",
+    "sell": "17:00",
+    "early_time": null,
+    "source": "BlackRock fact sheet Nov 2026",
+    "refreshed_today": true,
+    "t1_time": null,
+    "verified": "2026-12-15"
+   },
+   "fund_same_day": true,
+   "caveat": null,
+   "status": "excluded",
+   "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "net": {
+    "sc_partner": 2.2371,
+    "sc_trust": 2.2371,
+    "fl_trust": 2.3325,
+    "foundation": 3.8852
+   },
+   "timing": {
+    "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
+    "cash": "Wed 12/16 if ordered by 4:00 p.m. ET; otherwise Thu 12/17"
+   },
+   "can_recommend": false,
+   "columns": [
+    "next"
+   ]
+  },
+  {
    "symbol": "BTFXX",
    "name": "BlackRock Liquidity Funds: Treasury Trust – Cash Reserve Class",
    "category": "fund",
@@ -1225,6 +1703,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "merrill_eligibility": "Sweep only",
    "yields": {
     "merrill": {
@@ -1286,6 +1766,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "merrill_eligibility": "Sweep only",
    "yields": {
     "merrill": {
@@ -1347,6 +1829,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false,
    "yields": {
     "merrill": {
      "y": 4.18,
@@ -1361,7 +1845,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "17:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -1407,6 +1891,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false,
    "yields": {
     "merrill": {
      "y": 4.13,
@@ -1421,7 +1907,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "17:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -1467,6 +1953,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false,
    "yields": {
     "merrill": {
      "y": 3.87,
@@ -1481,7 +1969,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "17:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -1527,6 +2015,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false,
    "yields": {
     "merrill": {
      "y": 3.77,
@@ -1541,7 +2031,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "17:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -1587,6 +2077,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false,
    "yields": {
     "merrill": {
      "y": 3.41,
@@ -1601,7 +2093,7 @@
    "cutoff": {
     "time": null,
     "merrill_time": "17:00",
-    "merrill_verified": "2026-12-11",
+    "merrill_verified": "2026-12-15",
     "merrill_settlement": "same",
     "merrill_stale": false,
     "buy": null,
@@ -1647,6 +2139,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "yields": {
     "merrill": {
      "y": 2.09,
@@ -1706,6 +2200,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "yields": {
     "merrill": {
      "y": 0.01,
@@ -1766,6 +2262,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "yields": {
     "merrill": {
      "y": 0.15,
@@ -1826,6 +2324,8 @@
    "term_weeks": null,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "yields": {
     "merrill": {
      "y": 3.56,
@@ -1886,16 +2386,18 @@
    "term_weeks": null,
    "expense_ratio": 0.09,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
-   "ytm": 4.21,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
+   "ytm": 4.23,
    "yields": {
     "sponsor": {
-     "y": 3.97,
-     "asof": "2026-12-11",
+     "y": 3.98,
+     "asof": "2026-12-14",
      "source": "iShares (30-day SEC yield)"
     }
    },
-   "gross": 3.97,
-   "gross_asof": "2026-12-11",
+   "gross": 3.98,
+   "gross_asof": "2026-12-14",
    "gross_source": "iShares (30-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -1915,14 +2417,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.3461,
-    "sc_trust": 2.3461,
-    "fl_trust": 2.3502,
-    "foundation": 3.9148
+    "sc_partner": 2.352,
+    "sc_trust": 2.352,
+    "fl_trust": 2.3562,
+    "foundation": 3.9247
    },
    "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Wed 12/16"
+    "cutoff": "market closed — next session Wed 12/16 9:30 a.m. ET",
+    "cash": "T+1 = Thu 12/17 (traded Wed 12/16)"
    },
    "can_recommend": true,
    "columns": [
@@ -1946,16 +2448,18 @@
    "term_weeks": null,
    "expense_ratio": 0.1352,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "ytm": 4.21,
    "yields": {
     "sponsor": {
-     "y": 3.97,
-     "asof": "2026-12-11",
+     "y": 3.98,
+     "asof": "2026-12-14",
      "source": "State Street (30-day SEC yield)"
     }
    },
-   "gross": 3.97,
-   "gross_asof": "2026-12-11",
+   "gross": 3.98,
+   "gross_asof": "2026-12-14",
    "gross_source": "State Street (30-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -1975,14 +2479,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.3461,
-    "sc_trust": 2.3461,
-    "fl_trust": 2.3502,
-    "foundation": 3.9148
+    "sc_partner": 2.352,
+    "sc_trust": 2.352,
+    "fl_trust": 2.3562,
+    "foundation": 3.9247
    },
    "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Wed 12/16"
+    "cutoff": "market closed — next session Wed 12/16 9:30 a.m. ET",
+    "cash": "T+1 = Thu 12/17 (traded Wed 12/16)"
    },
    "can_recommend": true,
    "columns": [
@@ -2006,6 +2510,8 @@
    "term_weeks": null,
    "expense_ratio": 0.15,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "yields": {},
    "gross": null,
    "gross_asof": null,
@@ -2034,8 +2540,8 @@
     "foundation": null
    },
    "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Wed 12/16"
+    "cutoff": "market closed — next session Wed 12/16 9:30 a.m. ET",
+    "cash": "T+1 = Thu 12/17 (traded Wed 12/16)"
    },
    "can_recommend": false,
    "columns": [
@@ -2059,15 +2565,17 @@
    "term_weeks": 4,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "bill_maturity": "2027-01-12",
    "bill_cusip": "912797WP8",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-17",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-22",
-     "maturity": null,
+     "maturity": "2027-01-19",
      "cusip": "912797WQ6",
      "announced": "2026-12-15"
     }
@@ -2075,12 +2583,12 @@
    "yields": {
     "treasury": {
      "y": 4.18,
-     "asof": "2026-12-14",
+     "asof": "2026-12-15",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
    "gross": 4.18,
-   "gross_asof": "2026-12-14",
+   "gross_asof": "2026-12-15",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2106,8 +2614,8 @@
     "foundation": 4.1219
    },
    "timing": {
-    "cutoff": "next auction to be announced Tue 12/15; secondary: during trading hours",
-    "cash": "next auction settles Tue 12/22; secondary bought today settles T+1 = Wed 12/16"
+    "cutoff": "next auction closes Thu 12/17 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Tue 12/22; secondary bought Wed 12/16 settles T+1 = Thu 12/17"
    },
    "can_recommend": true,
    "columns": []
@@ -2129,18 +2637,11 @@
    "term_weeks": 6,
    "expense_ratio": null,
    "sc_share_source": null,
-   "bill_maturity": "2027-01-21",
-   "bill_cusip": "912797TM9",
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
+   "bill_maturity": "2027-01-28",
+   "bill_cusip": "912797VU8",
    "auctions": [
-    {
-     "close_date": "2026-12-15",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-17",
-     "maturity": "2027-01-28",
-     "cusip": "912797VU8",
-     "announced": "2026-12-10"
-    },
     {
      "close_date": null,
      "nc_time": "11:00",
@@ -2153,13 +2654,13 @@
    ],
    "yields": {
     "treasury": {
-     "y": 4.18,
-     "asof": "2026-12-14",
+     "y": 4.22,
+     "asof": "2026-12-15",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.18,
-   "gross_asof": "2026-12-14",
+   "gross": 4.22,
+   "gross_asof": "2026-12-15",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2179,14 +2680,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.4746,
-    "sc_trust": 2.4746,
-    "fl_trust": 2.4746,
-    "foundation": 4.1219
+    "sc_partner": 2.4982,
+    "sc_trust": 2.4982,
+    "fl_trust": 2.4982,
+    "foundation": 4.1613
    },
    "timing": {
-    "cutoff": "next auction closes Tue 12/15 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Thu 12/17; secondary bought today settles T+1 = Wed 12/16"
+    "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
+    "cash": "next auction settles Thu 12/24; secondary bought Wed 12/16 settles T+1 = Thu 12/17"
    },
    "can_recommend": true,
    "columns": []
@@ -2208,15 +2709,17 @@
    "term_weeks": 8,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "bill_maturity": "2027-02-09",
    "bill_cusip": "912797WY9",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-17",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-22",
-     "maturity": null,
+     "maturity": "2027-02-16",
      "cusip": "912797WZ6",
      "announced": "2026-12-15"
     }
@@ -2224,12 +2727,12 @@
    "yields": {
     "treasury": {
      "y": 4.28,
-     "asof": "2026-12-14",
+     "asof": "2026-12-15",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
    "gross": 4.28,
-   "gross_asof": "2026-12-14",
+   "gross_asof": "2026-12-15",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2255,8 +2758,8 @@
     "foundation": 4.2205
    },
    "timing": {
-    "cutoff": "next auction to be announced Tue 12/15; secondary: during trading hours",
-    "cash": "next auction settles Tue 12/22; secondary bought today settles T+1 = Wed 12/16"
+    "cutoff": "next auction closes Thu 12/17 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Tue 12/22; secondary bought Wed 12/16 settles T+1 = Thu 12/17"
    },
    "can_recommend": true,
    "columns": []
@@ -2278,6 +2781,8 @@
    "term_weeks": 13,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "bill_maturity": "2027-03-18",
    "bill_cusip": "912797UD7",
    "auctions": [
@@ -2294,12 +2799,12 @@
    "yields": {
     "treasury": {
      "y": 4.39,
-     "asof": "2026-12-14",
+     "asof": "2026-12-15",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
    "gross": 4.39,
-   "gross_asof": "2026-12-14",
+   "gross_asof": "2026-12-15",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2326,7 +2831,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Wed 12/16"
+    "cash": "next auction settles Thu 12/24; secondary bought Wed 12/16 settles T+1 = Thu 12/17"
    },
    "can_recommend": true,
    "columns": []
@@ -2348,28 +2853,30 @@
    "term_weeks": 17,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "bill_maturity": "2027-04-13",
    "bill_cusip": "912797XR3",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-16",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-22",
-     "maturity": null,
+     "maturity": "2027-04-20",
      "cusip": "912797XS1",
      "announced": "2026-12-15"
     }
    ],
    "yields": {
     "treasury": {
-     "y": 4.47,
-     "asof": "2026-12-14",
+     "y": 4.46,
+     "asof": "2026-12-15",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.47,
-   "gross_asof": "2026-12-14",
+   "gross": 4.46,
+   "gross_asof": "2026-12-15",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2389,14 +2896,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.6462,
-    "sc_trust": 2.6462,
-    "fl_trust": 2.6462,
-    "foundation": 4.4079
+    "sc_partner": 2.6403,
+    "sc_trust": 2.6403,
+    "fl_trust": 2.6403,
+    "foundation": 4.398
    },
    "timing": {
-    "cutoff": "next auction to be announced Tue 12/15; secondary: during trading hours",
-    "cash": "next auction settles Tue 12/22; secondary bought today settles T+1 = Wed 12/16"
+    "cutoff": "next auction closes Wed 12/16 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Tue 12/22; secondary bought Wed 12/16 settles T+1 = Thu 12/17"
    },
    "can_recommend": true,
    "columns": []
@@ -2418,6 +2925,8 @@
    "term_weeks": 26,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "bill_maturity": "2027-06-17",
    "bill_cusip": "912797XM4",
    "auctions": [
@@ -2434,12 +2943,12 @@
    "yields": {
     "treasury": {
      "y": 4.59,
-     "asof": "2026-12-14",
+     "asof": "2026-12-15",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
    "gross": 4.59,
-   "gross_asof": "2026-12-14",
+   "gross_asof": "2026-12-15",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2466,7 +2975,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Wed 12/16"
+    "cash": "next auction settles Thu 12/24; secondary bought Wed 12/16 settles T+1 = Thu 12/17"
    },
    "can_recommend": true,
    "columns": []
@@ -2488,6 +2997,8 @@
    "term_weeks": 52,
    "expense_ratio": null,
    "sc_share_source": null,
+   "merrill_account_types": null,
+   "merrill_advisory_only": null,
    "bill_maturity": "2027-11-26",
    "bill_cusip": "912797XC6",
    "auctions": [
@@ -2503,13 +3014,13 @@
    ],
    "yields": {
     "treasury": {
-     "y": 4.68,
-     "asof": "2026-12-14",
+     "y": 4.66,
+     "asof": "2026-12-15",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.68,
-   "gross_asof": "2026-12-14",
+   "gross": 4.66,
+   "gross_asof": "2026-12-15",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -2529,14 +3040,14 @@
    "status": "ranked",
    "status_note": null,
    "net": {
-    "sc_partner": 2.7706,
-    "sc_trust": 2.7706,
-    "fl_trust": 2.7706,
-    "foundation": 4.6149
+    "sc_partner": 2.7587,
+    "sc_trust": 2.7587,
+    "fl_trust": 2.7587,
+    "foundation": 4.5952
    },
    "timing": {
     "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Wed 12/16"
+    "cash": "next auction settles Thu 12/24; secondary bought Wed 12/16 settles T+1 = Thu 12/17"
    },
    "can_recommend": true,
    "columns": []
@@ -2552,8 +3063,8 @@
     "BILL-17W",
     "BILL-13W",
     "BILL-8W",
-    "BILL-4W",
     "BILL-6W",
+    "BILL-4W",
     "FSIXX",
     "BIL",
     "SGOV",
@@ -2582,6 +3093,13 @@
     "FRSXX",
     "UTPXX",
     "FTFXX",
+    "FRBXX",
+    "FRGXX",
+    "TOPXX",
+    "GOFXX",
+    "GOVXX",
+    "BEMXX",
+    "BUPXX",
     "BTFXX",
     "BFRXX",
     "MLBDP-5",
@@ -2597,8 +3115,8 @@
     "BILL-17W",
     "BILL-13W",
     "BILL-8W",
-    "BILL-4W",
     "BILL-6W",
+    "BILL-4W",
     "FSIXX",
     "BIL",
     "SGOV",
@@ -2627,6 +3145,13 @@
     "FRSXX",
     "UTPXX",
     "FTFXX",
+    "FRBXX",
+    "FRGXX",
+    "TOPXX",
+    "GOFXX",
+    "GOVXX",
+    "BEMXX",
+    "BUPXX",
     "BTFXX",
     "BFRXX",
     "MLBDP-5",
@@ -2642,18 +3167,18 @@
     "BILL-17W",
     "BILL-13W",
     "BILL-8W",
-    "BILL-4W",
     "BILL-6W",
+    "BILL-4W",
     "PD-100M",
     "PD-10M",
     "POIXX",
     "TMCXX",
     "FSIXX",
     "FISXX",
-    "TSTXX",
-    "FIGXX",
     "BIL",
     "SGOV",
+    "TSTXX",
+    "FIGXX",
     "TTTXX",
     "UTIXX",
     "TFFXX",
@@ -2672,6 +3197,13 @@
     "FRSXX",
     "UTPXX",
     "FTFXX",
+    "FRBXX",
+    "FRGXX",
+    "TOPXX",
+    "GOFXX",
+    "GOVXX",
+    "BEMXX",
+    "BUPXX",
     "BTFXX",
     "BFRXX",
     "MLBDP-5",
@@ -2685,18 +3217,18 @@
     "BILL-17W",
     "BILL-13W",
     "BILL-8W",
-    "BILL-4W",
     "BILL-6W",
+    "BILL-4W",
     "PD-100M",
     "PD-10M",
     "POIXX",
     "TMCXX",
     "FSIXX",
     "FISXX",
-    "TSTXX",
-    "FIGXX",
     "BIL",
     "SGOV",
+    "TSTXX",
+    "FIGXX",
     "TTTXX",
     "UTIXX",
     "TFFXX",
@@ -2717,6 +3249,13 @@
     "FRSXX",
     "UTPXX",
     "FTFXX",
+    "FRBXX",
+    "FRGXX",
+    "TOPXX",
+    "GOFXX",
+    "GOVXX",
+    "BEMXX",
+    "BUPXX",
     "BTFXX",
     "BFRXX",
     "MLBDP-5",
@@ -2776,7 +3315,7 @@
   {
    "name": "Treasury bill rates",
    "ok": true,
-   "asof": "2026-12-14",
+   "asof": "2026-12-15",
    "note": "fetched today"
   },
   {
@@ -2816,8 +3355,15 @@
    "note": "fetched today"
   }
  ],
+ "merrill_recheck_days": 90,
+ "merrill_checked": {
+  "oldest": "2026-12-11",
+  "newest": "2026-12-15",
+  "count": 28,
+  "stale": false
+ },
  "merrill_asof": "2026-12-14",
- "treasury_asof": "2026-12-14",
+ "treasury_asof": "2026-12-15",
  "calendar": {
   "holidays": [
    {
