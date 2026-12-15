@@ -1,8 +1,6 @@
 {
  "fed_rate_trust": 0.37,
  "niit_trust": 0.038,
- "fed_rate_partner": 0.37,
- "niit_partner": 0.038,
  "sc_rate": 0.0521,
  "sc_rate_note": "Act No. 110 of 2026 (H.4216), top rate for tax years after 2025, applies to trusts and estates; was 0.06 for 2025",
  "foundation_excise": 0.0139,
@@ -10,5 +8,18 @@
  "max_risk_tier_recommended": 3,
  "iap_accounts": false,
  "preferred_deposit_tier": null,
- "preferred_deposit_tier_note": "Set to the tier one account's own Preferred Deposit balance qualifies for (PD-100M, PD-10M, PD-5M, PD-2.5M or PD-<2.5M) to make it eligible for Recommended; null keeps every tier in the ranked list only"
+ "preferred_deposit_tier_note": "Set to the tier one account's own Preferred Deposit balance qualifies for (PD-100M, PD-10M, PD-5M, PD-2.5M or PD-<2.5M) to make it eligible for Recommended; null keeps every tier in the ranked list only",
+ "individual_active_years": [
+  2027
+ ],
+ "individual_defaults": {
+  "tax_year": 2027,
+  "state": "SC",
+  "status": "married_filing_jointly",
+  "fed_rate": 0.37,
+  "sc_rate": 0.0521,
+  "niit": false,
+  "sciad_phaseout": false
+ },
+ "individual_note": "Tax tables for the Individual tab live in config/individual/<year>.json. A year is offered on the page only when listed in individual_active_years; add a new year's file, verify it against the sources it names, then list it here. individual_defaults is the profile the page opens with and the one the change log and alerts follow."
 }

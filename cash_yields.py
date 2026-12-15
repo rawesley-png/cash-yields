@@ -44,7 +44,7 @@ ET = ZoneInfo("America/New_York")
 UA = "cash-yields/1.0 (personal rate dashboard; python-requests)"
 BREAK = {s.strip() for s in os.environ.get("CY_BREAK", "").split(",") if s.strip()}
 
-ENTITIES = [("sc_partner", "SC partners"), ("sc_trust", "SC trust"), ("fl_trust", "FL trust"), ("foundation", "Foundation")]
+ENTITIES = [("individual", "Individual"), ("sc_trust", "SC trust"), ("fl_trust", "FL trust"), ("foundation", "Foundation")]
 COLUMNS = [("same", "Same day", "Needed any day"), ("next", "Next day, no date", "T+1 liquidity, no maturity to match"),
            ("dated", "By your date", "Cash needed on a date you pick")]
 # Columns the engine tracks in the change log.  The page's date picker takes any date; the log follows two reference dates.
@@ -524,10 +524,104 @@ def get_cutoffs(instruments, state, today, feeds):
 
 
 # ---------------------------------------------------------------- tax and ranking
-def net_factor(entity, inst, tax):
+def load_individual(tax):
+    """Tax tables for the Individual tab: one file per tax year in config/individual/, offered only when the year is
+    listed in individual_active_years.  Older years stay on disk and stay selectable for as long as they are listed."""
+    years = {}
+    for y in tax.get("individual_active_years", []):
+        path = os.path.join(CONFIG, "individual", f"{y}.json")
+        if os.path.exists(path):
+            years[str(y)] = load(path, None)
+    d = dict(tax.get("individual_defaults") or {})
+    if str(d.get("tax_year")) not in years and years:
+        d["tax_year"] = int(max(years))
+    return {"years": years, "defaults": d}
+
+
+def individual_factor(inst, prof, table):
+    """Share of gross yield an individual keeps.  Marginal rates only: the standard deduction is never applied here.
+    Federal tax (plus NIIT when selected) falls on the federally taxable share.  South Carolina tax falls on the
+    SC-taxable share; when federal AGI is inside the SC income-adjusted deduction's phase-out range, each extra dollar
+    of federally taxable income also removes max/(end-start) dollars of that deduction, which is taxed at the SC rate.
+    The page mirrors this in indFactor()."""
     f, s = inst["fed_taxable_share"], inst["sc_taxable_share"]
-    if entity == "sc_partner":
-        return 1 - f * (tax["fed_rate_partner"] + tax["niit_partner"]) - s * tax["sc_rate"]
+    fed = prof["fed_rate"] + (table["niit"]["rate"] if prof.get("niit") else 0.0)
+    out = 1 - f * fed
+    if prof.get("state") == "SC":
+        phase = 0.0
+        if prof.get("sciad_phaseout"):
+            d = table["states"]["SC"]["income_adjusted_deduction"]["statuses"][prof["status"]]
+            phase = d["maximum_usd"] / (d["phaseout_end_agi_usd"] - d["phaseout_start_agi_usd"])
+        out -= prof["sc_rate"] * (s + phase * f)
+    return out
+
+
+TAX_RECHECK_DAYS = 7
+
+
+def check_tax_sources(individual, state, today, banners):
+    """Once a week, re-read the official pages each tax table names, confirm the figures in use still appear there, and
+    look for a newer tax year.  Nothing is changed or activated here: a new year goes live only when its file is added
+    to config/individual/, checked by a person, and listed in individual_active_years."""
+    prev = state.get("tax_check")
+    due = not prev or prev.get("retry") or (today - parse_iso(prev["date"])).days >= TAX_RECHECK_DAYS
+    if prev and not due and not os.environ.get("CY_TAXCHECK"):
+        result = prev
+    else:
+        def page(url):
+            r = http_get(url, "tax")
+            raw = pdf_text(r.content) if url.split("#")[0].lower().endswith(".pdf") else strip_tags(r.text)
+            return re.sub(r"\s+", " ", raw)
+
+        items = []
+
+        def confirm(year, name, url, wanted):
+            try:
+                txt = page(url)
+                missing = [w for w in wanted if w not in txt]
+                items.append({"year": year, "name": name, "url": url, "status": "mismatch" if missing else "verified", "missing": missing})
+            except Exception as ex:
+                print(f"tax source check failed for {name}: {ex}")
+                items.append({"year": year, "name": name, "url": url, "status": "unreachable", "missing": []})
+
+        for y, t in sorted(individual["years"].items()):
+            src, fed = t.get("sources", {}), t["federal"]["statuses"]
+            amounts = sorted({v["standard_deduction_usd"] for v in fed.values()} | {b for v in fed.values() for b in v["taxable_upper_bounds_usd"] if b})
+            irs = src.get(f"irs_{y}") or {}
+            if irs.get("html"):
+                confirm(y, "IRS brackets and standard deductions", irs["html"], [f"{a:,}" for a in amounts])
+            if src.get("irs_niit"):
+                confirm(y, "IRS net investment income tax", src["irs_niit"],
+                        [f"{t['niit']['rate'] * 100:g}"] + sorted({f"{v['niit_magi_threshold_usd']:,}" for v in fed.values()}))
+            sc = t["states"].get("SC") or {}
+            if src.get("sc_rates") and sc.get("rates"):
+                confirm(y, "SCDOR income tax rates", src["sc_rates"], [f"{r * 100:g}%" for r in sc["rates"]])
+        newest, newer = max(int(y) for y in individual["years"]), None
+        idx = individual["years"][str(newest)].get("sources", {}).get("irs_annual_index")
+        if idx:
+            try:
+                seen = [int(x) for x in re.findall(r"[Tt]ax [Yy]ear (20\d\d)", page(idx))]
+                newer = max(seen) if seen and max(seen) > newest else None
+            except Exception as ex:
+                print(f"tax year index check failed: {ex}")
+        result = {"date": iso(today), "items": items, "newer_year": newer, "retry": any(i["status"] == "unreachable" for i in items)}
+        state["tax_check"] = result
+    bad = [i for i in result["items"] if i["status"] == "mismatch"]
+    if bad:
+        banners.append({"level": "amber", "text": "Weekly tax check: " + "; ".join(
+            f"{i['name']} ({i['year']}) no longer shows {', '.join(i['missing'][:6])}" for i in bad)
+            + ". The Individual tab still uses the stored table — review config/individual/ before relying on it."})
+    if result.get("newer_year"):
+        banners.append({"level": "", "text": f"The IRS has published figures for tax year {result['newer_year']}. The Individual tab stays on the "
+                        f"verified table until a {result['newer_year']} file is added and checked."})
+    return result
+
+
+def net_factor(entity, inst, tax, individual=None):
+    f, s = inst["fed_taxable_share"], inst["sc_taxable_share"]
+    if entity == "individual":
+        prof = individual["defaults"]
+        return individual_factor(inst, prof, individual["years"][str(prof["tax_year"])])
     if entity == "sc_trust":
         return 1 - f * (tax["fed_rate_trust"] + tax["niit_trust"]) - s * tax["sc_rate"]
     if entity == "fl_trust":
@@ -687,6 +781,10 @@ def run():
     instruments = cfg["instruments"]
     state = load(STATE, {})
     feeds, banners, log_items = [], [], []
+    individual = load_individual(tax)
+    if not individual["years"]:
+        sys.exit("config/individual/<year>.json is required for every year in individual_active_years")
+    tax_check = check_tax_sources(individual, state, today, banners)
 
     cal_data = get_calendar(sources, today, feeds)
     cal = Cal(cal_data)
@@ -740,7 +838,7 @@ def run():
             r["status"], r["status_note"] = "no_data", "no data — no yield fetched; not ranked"
         else:
             r["status"], r["status_note"] = "ranked", None
-        r["net"] = {e: (round(r["gross"] * net_factor(e, i, tax), 4) if r["gross"] is not None else None) for e, _ in ENTITIES}
+        r["net"] = {e: (round(r["gross"] * net_factor(e, i, tax, individual), 4) if r["gross"] is not None else None) for e, _ in ENTITIES}
         r["timing"] = timing(r, now, cal)
         rows.append(r)
     by = {r["symbol"]: r for r in rows}
@@ -790,8 +888,11 @@ def run():
         state["baseline"] = last
     baseline = state.get("baseline")
     ename, cname = dict(ENTITIES), dict(LOG_COLUMNS)
+    ename["individual"] = "Individual (default settings)"     # the log and alerts follow the default profile, not a browser's
     if baseline:
         for e, _ in ENTITIES:
+            if e not in baseline["picks"]:                    # a tab added since the baseline run has nothing to compare with
+                continue
             for col, _ in LOG_COLUMNS:
                 o, n = (baseline["picks"].get(e) or {}).get(col), picks[e][col]
                 if (o or {}).get("symbol") != (n or {}).get("symbol"):
@@ -857,7 +958,7 @@ def run():
     data = {
         "updated": now.strftime("%a %-m/%-d/%Y %-I:%M %p ET"), "run_date": iso(today), "first_run": baseline is None, "compared_with": (baseline or {}).get("date"), "dated_start": iso(start),
         "entities": [{"key": k, "name": n} for k, n in ENTITIES], "columns": [{"key": k, "name": n, "sub": sub} for k, n, sub in COLUMNS],
-        "tax": tax, "rows": rows, "ranking": ranking, "watch": cfg.get("watch", []), "checks": checks, "banners": banners, "feeds": feeds,
+        "tax": tax, "individual": dict(individual, check=tax_check), "rows": rows, "ranking": ranking, "watch": cfg.get("watch", []), "checks": checks, "banners": banners, "feeds": feeds,
         "merrill_recheck_days": MERRILL_RECHECK_DAYS, "merrill_checked": merrill_checked,
         "merrill_asof": merrill["asof"] if merrill else None, "treasury_asof": bills["asof"] if bills else None,
         "calendar": {"holidays": [h for h in cal_data["holidays"] if h["date"] >= iso(today - dt.timedelta(days=7))],

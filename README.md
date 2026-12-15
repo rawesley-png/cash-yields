@@ -2,7 +2,7 @@
 
 A self-updating page that shows, every weekday morning, where cash should sit: three columns
 (**Same day**, **Next day, no date**, and **By your date** with a date picker), each
-ranked by net yield after the selected entity's taxes (SC partners, SC trust, FL trust, Foundation),
+ranked by net yield after the selected tab's taxes (Individual, SC trust, FL trust, Foundation),
 with today's order cutoff and the date the cash is available on every row.
 
 Same shape as the tripwires repo: `cash_yields.py` (engine) + `template.html` → `docs/index.html`,
@@ -40,6 +40,31 @@ starts, about 6:17, 7:17 and 9:17 a.m. Eastern in winter) and commits the output
   day's entry rather than clearing it. It tracks the Same-day and Next-day picks and the dated pick 13 and 52
   weeks out.
 
+## The Individual tab
+
+The Individual tab has a tax settings panel: state of residence (SC or FL), filing status, federal bracket, SC bracket,
+the 3.8% NIIT, and whether federal AGI is inside South Carolina's income-adjusted deduction phase-out range. Every change
+recomputes net yields, dollars per $1M, all three rankings, the muni break-even and the bill comparison in the browser.
+Selections are kept in the browser's local storage and are not sent anywhere; no income figure is entered.
+
+    net = gross × (1 − fed share × (bracket + NIIT if ticked) − SC rate × (SC share + phase-out × fed share))
+
+- These are marginal rates. The standard deduction only sets the "income before the standard deduction" ranges shown
+  beside each bracket; it is never subtracted from a yield.
+- The SC terms drop out for Florida. In the SC deduction's phase-out range each extra dollar of federal AGI removes
+  maximum ÷ (end − start) dollars of the deduction, so that fraction of federally taxable income is taxed at the SC rate
+  too, Treasury income included.
+- The SC bracket is chosen by hand until SCDOR confirms the year's income threshold.
+- The engine computes the same tab with `individual_defaults` from `config/tax.json`; that default profile is what the
+  change log and alerts follow ("Individual (default settings)"). `individual_factor()` in the engine and `indFactor()`
+  in the page must stay the same formula.
+
+**Tax tables** live in `config/individual/<year>.json`, one file per tax year, and a year is offered only when it is listed
+in `individual_active_years`. Old years stay on disk. Once a week the engine re-reads the official pages each file names
+(IRS revenue procedure, IRS NIIT page, SCDOR rates), confirms the figures in use still appear there, and looks for a newer
+tax year. It reports the result in the settings panel and raises a banner on a mismatch or a newer year. It never edits or
+activates a table: to move to a new year, add its file, check it against the sources, then list the year.
+
 ## Where the numbers come from
 
 | Data | Source |
@@ -61,7 +86,9 @@ says so.
 ## Config
 
 - `config/instruments.json` — instruments, risk tiers, taxable shares, cutoffs, settlement notes.
-- `config/tax.json` — rates, `max_risk_tier_recommended`, `iap_accounts`. Shown in the page footer.
+- `config/tax.json` — trust and foundation rates, `max_risk_tier_recommended`, `iap_accounts`, and the Individual tab's
+  default profile and active tax years. Shown in the page footer.
+- `config/individual/<year>.json` — federal brackets, standard deductions, NIIT thresholds and state rules for individuals.
 - `config/sources.json` — feed URLs.
 - `manual/ICCRateSheet.pdf` — optional hand-saved Merrill sheet, used if the download fails.
 
@@ -76,4 +103,5 @@ flips. With no secrets set, nothing is sent.
     CY_BREAK=merrill,federated python3 cash_yields.py     # force feeds to fail
     CY_NOW=2026-11-13T09:00 python3 cash_yields.py        # pretend it is this Eastern time
 
-`CY_BREAK` accepts: merrill, treasury, auctions, sifma, blackrock, federated, ishares, ssga.
+`CY_BREAK` accepts: merrill, treasury, auctions, sifma, blackrock, federated, ishares, ssga, tax.
+`CY_TAXCHECK=1` forces the weekly tax-source check to run now.

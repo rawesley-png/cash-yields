@@ -121,6 +121,27 @@
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .chip { font: inherit; font-size: 12.5px; padding: 4px 9px; border-radius: 999px; border: 1.5px solid var(--tile-edge); background: transparent; color: var(--ink-2); cursor: pointer; }
   .chip[aria-pressed="true"] { border-color: var(--ink); color: var(--ink); }
+  .ind { background: var(--tile); border: 1.5px solid var(--tile-edge); border-radius: 10px; padding: 12px 14px 10px; margin: 14px 0 0; }
+  .indhead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px; margin-bottom: 8px; }
+  .indhead h2 { margin: 0; font-size: 17px; font-weight: 700; font-variation-settings: "wdth" 87.5; }
+  .indhead .yr { font-size: 15px; font-weight: 700; color: var(--ink); border: 1.5px solid var(--ink); border-radius: 7px; padding: 1px 8px; white-space: nowrap; }
+  .indgrid { display: grid; grid-template-columns: 1fr; gap: 8px 12px; }
+  @media (min-width: 560px) { .indgrid { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 1100px) { .indgrid { grid-template-columns: 0.8fr 1fr 1.5fr 0.8fr; } }
+  .indgrid label { display: grid; gap: 3px; font-size: 12.5px; font-weight: 500; color: var(--ink-2); min-width: 0; }
+  .ind select { font: inherit; font-size: 16px; padding: 6px 8px; border-radius: 7px; border: 1.5px solid var(--tile-edge); background: var(--panel); color: var(--ink); color-scheme: light dark; width: 100%; min-width: 0; }
+  .indchecks { display: grid; gap: 6px; margin: 10px 0 2px; }
+  .indchecks label { display: grid; grid-template-columns: 20px 1fr; gap: 0 6px; font-size: 14px; align-items: start; cursor: pointer; }
+  .indchecks input { width: 17px; height: 17px; margin: 2px 0 0; accent-color: var(--green); }
+  .indchecks small { display: block; color: var(--ink-2); font-size: 12.5px; }
+  .indfacts { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--tile-edge); font-size: 13.5px; color: var(--ink-2); }
+  .indfacts p { margin: 0 0 4px; } .indfacts b { color: var(--ink); font-weight: 500; }
+  .indfacts .fine { font-size: 12.5px; color: var(--ink-3); margin-top: 6px; }
+  .indfacts summary { cursor: pointer; font-weight: 500; color: var(--ink); margin: 4px 0; }
+  .indfacts .tw { overflow-x: auto; }
+  .indfacts table { border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; min-width: 100%; }
+  .indfacts th, .indfacts td { text-align: left; padding: 3px 14px 3px 0; white-space: nowrap; border-bottom: 1px solid var(--tile-edge); }
+  .indfacts th { color: var(--ink-3); font-weight: 500; } .indfacts tr.on td { color: var(--ink); font-weight: 700; }
   .legend { margin: 14px 0 0; color: var(--ink-2); font-size: 13.5px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
 </style>
 </head>
@@ -205,6 +226,86 @@
       else { out.live = "cutoff passed"; out.liveClass = "past"; out.cash = `${late} (today's cutoff has passed)`; }
     } else { out.live = "market closed today"; out.liveClass = "past"; }
     return out;
+  }
+
+  // ---- Individual tab.  The tax settings are chosen in the browser, so net yields and the ranking are recomputed here on
+  //      every change; nothing is sent anywhere.  indFactor() mirrors individual_factor() and the sort mirrors order_key().
+  const IND = DATA.individual || { years: {}, defaults: {} };
+  const IND_YEARS = Object.keys(IND.years).sort();
+  const CAT_PREF = { fund: 0, bill: 1, deposit: 2, etf: 3 };
+  function indLoad() {
+    let s = {}; try { s = JSON.parse(store.get("cy-ind") || "{}") || {}; } catch (e) { s = {}; }
+    const d = IND.defaults || {}, o = {};
+    o.tax_year = IND.years[s.tax_year] ? String(s.tax_year) : String(d.tax_year);
+    const T = IND.years[o.tax_year]; if (!T) return null;
+    o.state = T.states[s.state] ? s.state : d.state;
+    o.status = T.federal.statuses[s.status] ? s.status : d.status;
+    o.fed_rate = T.federal.rates.includes(s.fed_rate) ? s.fed_rate : d.fed_rate;
+    o.sc_rate = ((T.states.SC || {}).rates || []).includes(s.sc_rate) ? s.sc_rate : d.sc_rate;
+    o.niit = typeof s.niit === "boolean" ? s.niit : !!d.niit;
+    o.sciad_phaseout = typeof s.sciad_phaseout === "boolean" ? s.sciad_phaseout : !!d.sciad_phaseout;
+    return o;
+  }
+  let ind = indLoad(), indOpen = false;
+  const indTable = () => IND.years[ind.tax_year];
+  const indSciad = () => indTable().states.SC.income_adjusted_deduction.statuses[ind.status];
+  // In the SC deduction's phase-out range, each extra $1 of federal AGI removes max/(end-start) dollars of the deduction.
+  function indPhase() { if (ind.state !== "SC" || !ind.sciad_phaseout) return 0; const d = indSciad(); return d.maximum_usd / (d.phaseout_end_agi_usd - d.phaseout_start_agi_usd); }
+  function indFactor(r) {
+    const f = r.fed_taxable_share, sc = r.sc_taxable_share;
+    let out = 1 - f * (ind.fed_rate + (ind.niit ? indTable().niit.rate : 0));     // NIIT only on federally taxable investment income
+    if (ind.state === "SC") out -= ind.sc_rate * (sc + indPhase() * f);
+    return out;
+  }
+  function applyIndividual() {
+    if (!ind) return;
+    const rows = DATA.rows || [];
+    rows.forEach(r => { r.net = r.net || {}; r.net.individual = r.gross == null ? null : Math.round(r.gross * indFactor(r) * 1e4) / 1e4; });
+    const key = r => { const c = r.cutoff || {}; return [-Math.round(r.net.individual * 100), CAT_PREF[r.category], r.risk_tier, -mins(c.merrill_time || c.time || "00:00")]; };
+    const ranked = rows.filter(r => r.status === "ranked").sort((a, b) => { const x = key(a), y = key(b); for (let i = 0; i < 4; i++) if (x[i] !== y[i]) return x[i] - y[i]; return a.symbol < b.symbol ? -1 : 1; });
+    DATA.ranking = DATA.ranking || {};
+    DATA.ranking.individual = { order: ranked.map(r => r.symbol), unranked: rows.filter(r => r.status !== "ranked").map(r => r.symbol) };
+  }
+  const usd0 = v => "$" + Math.round(v).toLocaleString("en-US");
+  const pc = v => (v * 100).toFixed(2).replace(/\.?0+$/, "") + "%";
+  function indBrackets() {            // taxable-income range of each federal bracket for the chosen filing status
+    const T = indTable(), ub = T.federal.statuses[ind.status].taxable_upper_bounds_usd;
+    return T.federal.rates.map((rate, i) => ({ rate, lo: i ? ub[i - 1] + 1 : 0, hi: ub[i] }));
+  }
+  const rngTaxable = b => b.hi == null ? `over ${usd0(b.lo - 1)}` : `${usd0(b.lo)}–${usd0(b.hi)}`;
+  const rngGross = (b, sd) => b.hi == null ? `over ${usd0(b.lo - 1 + sd)}` : b.lo === 0 ? `up to ${usd0(b.hi + sd)}` : `${usd0(b.lo + sd)}–${usd0(b.hi + sd)}`;
+  function indPanelHtml() {
+    if (!ind) return "";
+    const T = indTable(), st = T.federal.statuses[ind.status], sd = st.standard_deduction_usd, B = indBrackets(), cur = B.find(b => b.rate === ind.fed_rate);
+    const opt = (v, label, on) => `<option value="${esc(v)}"${on ? " selected" : ""}>${esc(label)}</option>`;
+    const isSC = ind.state === "SC", SC = T.states.SC, d = indSciad(), ph = d.maximum_usd / (d.phaseout_end_agi_usd - d.phaseout_start_agi_usd);
+    const year = IND_YEARS.length > 1 ? `<label class="yr">Tax year <select id="ind-year" style="width:auto">${IND_YEARS.map(y => opt(y, y, y === ind.tax_year)).join("")}</select></label>` : `<span class="yr">Tax year ${esc(ind.tax_year)}</span>`;
+    const ck = IND.check, word = { verified: "confirmed", mismatch: "figures not found — review", unreachable: "could not be read" };
+    const ckLine = ck && (ck.items || []).length ? `Official sources last checked ${mdy(ck.date)}: ${ck.items.filter(i => i.year === ind.tax_year).map(i => `${esc(i.name)} ${word[i.status] || esc(i.status)}`).join(" · ")}.` : "";
+    const applied = `federal ${pc(ind.fed_rate)}${ind.niit ? ` + ${pc(T.niit.rate)} NIIT` : ""} · ${isSC ? `South Carolina ${pc(ind.sc_rate)}${ind.sciad_phaseout ? " (plus deduction phase-out)" : ""}` : "Florida 0%"}`;
+    return `<section class="ind" id="indpanel" aria-label="Individual tax settings">
+      <div class="indhead"><h2>Individual tax settings</h2>${year}</div>
+      <div class="indgrid">
+        <label>State of residence<select id="ind-state">${Object.keys(T.states).sort((a, b) => (a === "SC" ? -1 : b === "SC" ? 1 : a < b ? -1 : 1)).map(k => opt(k, `${T.states[k].label} (${k})`, k === ind.state)).join("")}</select></label>
+        <label>Filing status<select id="ind-status">${Object.keys(T.federal.statuses).map(k => opt(k, T.federal.statuses[k].label, k === ind.status)).join("")}</select></label>
+        <label>Federal tax bracket<select id="ind-fed">${B.map(b => opt(b.rate, `${pc(b.rate)} · taxable income ${rngTaxable(b)}`, b.rate === ind.fed_rate)).join("")}</select></label>
+        ${isSC ? `<label>South Carolina bracket<select id="ind-sc">${SC.rates.map(r => opt(r, pc(r), r === ind.sc_rate)).join("")}</select></label>` : ""}
+      </div>
+      <div class="indchecks">
+        <label><input type="checkbox" id="ind-niit"${ind.niit ? " checked" : ""}><span>Add the ${pc(T.niit.rate)} net investment income tax (NIIT)<small>Applies only when modified adjusted gross income is over ${usd0(st.niit_magi_threshold_usd)} (${esc(st.label.toLowerCase())}), and only to taxable investment income. Your bracket alone does not decide it.</small></span></label>
+        ${isSC ? `<label><input type="checkbox" id="ind-sciad"${ind.sciad_phaseout ? " checked" : ""}><span>Federal AGI is between ${usd0(d.phaseout_start_agi_usd)} and ${usd0(d.phaseout_end_agi_usd)}<small>That is where South Carolina's income-adjusted deduction phases out. Leave unticked below or above that range.</small></span></label>` : ""}
+      </div>
+      <div class="indfacts">
+        <p><b>${pc(cur.rate)} bracket (${esc(st.label.toLowerCase())}):</b> taxable income ${rngTaxable(cur)} · ${cur.hi == null ? "" : "about "}${rngGross(cur, sd)} of income before the standard deduction, if there are no other adjustments.</p>
+        <p><b>Standard deduction ${esc(ind.tax_year)}:</b> ${usd0(sd)}. It is counted once, in the “before the standard deduction” range above, and is never subtracted from a yield.</p>
+        ${isSC ? `<p><b>South Carolina:</b> choose ${SC.rates.map(pc).join(" or ")} by hand — the ${esc(ind.tax_year)} income threshold between them has not been confirmed with SCDOR. Income-adjusted deduction: up to ${usd0(d.maximum_usd)}; full at or below ${usd0(d.phaseout_start_agi_usd)} of federal AGI, none at or above ${usd0(d.phaseout_end_agi_usd)}.${ind.sciad_phaseout ? ` In the phase-out range each extra $1 of federally taxable income also removes about ${Math.round(ph * 100)}¢ of that deduction, so that is taxed at ${pc(ind.sc_rate)} too — including on Treasury income.` : ""}</p>`
+          : `<p><b>Florida:</b> no personal income tax, so the state rate is 0%.</p>`}
+        <p><b>Applied below:</b> ${applied}, on each investment's own federal and state taxable shares.</p>
+        <details id="ind-all"${indOpen ? " open" : ""}><summary>All ${esc(ind.tax_year)} federal brackets for ${esc(st.label.toLowerCase())}</summary><div class="tw"><table>
+          <tr><th>Bracket</th><th>Taxable income</th><th>Before standard deduction</th></tr>
+          ${B.map(b => `<tr${b.rate === ind.fed_rate ? ' class="on"' : ""}><td>${pc(b.rate)}</td><td>${rngTaxable(b)}</td><td>${rngGross(b, sd)}</td></tr>`).join("")}</table></div></details>
+        <p class="fine">Your selections are saved in this browser only and are not sent anywhere. No income figure is needed. ${ckLine}</p>
+      </div></section>`;
   }
 
   const pct = v => v == null ? "—" : v.toFixed(2) + "%";
@@ -330,13 +431,17 @@
   function checksHtml() {
     const k = DATA.checks || {}, m = k.muni, p1 = v => (v * 100).toFixed(1) + "%";
     const st = m ? (entity === "fl_trust" ? m.fl : entity === "foundation" ? "green" : m.sc) : "";
-    const muni = m ? `<div class="check"><i class="lamp ${st}"></i><h3>Muni test — FFTXX ÷ TTTXX</h3>
+    const iF = entity === "individual" && ind && ROWS.FFTXX && ROWS.TTTXX, iBe = iF ? indFactor(ROWS.TTTXX) / indFactor(ROWS.FFTXX) : null;
+    const muni = iF && m ? `<div class="check"><i class="lamp ${m.ratio > iBe ? "amber" : "green"}"></i><h3>Muni test — FFTXX ÷ TTTXX</h3>
+        <p><b>${p1(m.ratio)}</b> vs break-even <b>${p1(iBe)}</b> for your tax settings</p>
+        <p>${m.ratio > iBe ? "FFTXX wins for sitting cash" : "Treasury-only wins"} · after tax: FFTXX <b>${pct(ROWS.FFTXX.net.individual)}</b> vs TTTXX <b>${pct(ROWS.TTTXX.net.individual)}</b></p></div>`
+      : m ? `<div class="check"><i class="lamp ${st}"></i><h3>Muni test — FFTXX ÷ TTTXX</h3>
         <p><b>${p1(m.ratio)}</b> vs break-even <b>${p1(m.be_sc)}</b> (SC) / <b>${p1(m.be_fl)}</b> (FL)</p>
         <p>SC: ${m.sc === "green" ? "Treasury-only wins" : "FFTXX wins for sitting cash"} · FL: ${m.fl === "green" ? "Treasury-only wins" : "FFTXX wins for sitting cash"}${entity === "foundation" ? " · Foundation: taxable funds win by a wide margin" : ""}</p></div>`
       : `<div class="check"><i class="lamp"></i><h3>Muni test</h3><p>No data for FFTXX or TTTXX.</p></div>`;
     const repo = k.repo ? `<div class="check"><i class="lamp ${k.repo.status}"></i><h3>Repo signal — TSTXX − TTTXX</h3><p><b>${k.repo.bp} bp</b> · ${k.repo.status === "green" ? "normal (10 bp or less)" : k.repo.status === "amber" ? "watch (10–25 bp)" : "repo paying up over bills — check the plumbing board"}</p></div>`
       : `<div class="check"><i class="lamp"></i><h3>Repo signal</h3><p>No data.</p></div>`;
-    const bill = k.bill_premium ? `<div class="check"><i class="lamp green"></i><h3>Bill premium — 13-week − TTTXX</h3><p><b>${k.bill_premium.bp} bp</b> for committing to a date (indicative)</p></div>`
+    const bill = k.bill_premium ? `<div class="check"><i class="lamp green"></i><h3>Bill premium — 13-week − TTTXX</h3><p><b>${k.bill_premium.bp} bp</b> for committing to a date (indicative)</p>${entity === "individual" && ind && ROWS["BILL-13W"] && ROWS.TTTXX && ROWS["BILL-13W"].net.individual != null ? `<p>After tax for your settings: 13-week bill <b>${pct(ROWS["BILL-13W"].net.individual)}</b> vs TTTXX <b>${pct(ROWS.TTTXX.net.individual)}</b></p>` : ""}</div>`
       : `<div class="check"><i class="lamp"></i><h3>Bill premium</h3><p>No data.</p></div>`;
     const bad = (DATA.feeds || []).filter(f => !f.ok).length;
     const mc = DATA.merrill_checked, mcDays = DATA.merrill_recheck_days || 90;
@@ -350,11 +455,11 @@
     const t = DATA.tax || {}, p = v => (v * 100).toFixed(2).replace(/\.?0+$/, "") + "%";
     return `<div class="foot"><h3>How it's computed</h3>
       <ul>
-        <li>SC partners: <code>net = gross × (1 − fed share × (${p(t.fed_rate_partner)} + ${p(t.niit_partner)}) − SC share × ${p(t.sc_rate)})</code></li>
+        <li>Individual: <code>net = gross × (1 − fed share × (your bracket + NIIT if ticked) − SC rate × (SC share + phase-out × fed share))</code>. The South Carolina terms drop out for Florida, and the phase-out term is zero unless that box is ticked. These are marginal rates from the settings panel; the standard deduction is never applied to a yield. Tax tables: <code>config/individual/</code>, one file per tax year.</li>
         <li>SC trust: <code>net = gross × (1 − fed share × (${p(t.fed_rate_trust)} + ${p(t.niit_trust)}) − SC share × ${p(t.sc_rate)})</code></li>
         <li>FL trust: <code>net = gross × (1 − fed share × (${p(t.fed_rate_trust)} + ${p(t.niit_trust)}))</code></li>
         <li>Foundation: <code>net = gross × (1 − ${p(t.foundation_excise)} × fed share)</code> — ${esc(t.foundation_excise_note || "")}</li>
-        <li>SC rate ${p(t.sc_rate)}: ${esc(t.sc_rate_note || "")}. Federal deductibility of state tax is ignored.</li>
+        <li>Trust SC rate ${p(t.sc_rate)}: ${esc(t.sc_rate_note || "")}. Federal deductibility of state tax is ignored.</li>
         <li>SC-taxable shares for the BlackRock and Fidelity funds come from the sponsors' 2025 tax letters — last year's figures, used as a planning proxy for this year. The Federated funds, the ETFs and the deposits still use unverified estimates. Tap a row to see which.</li>
         <li>Each fund is ranked on the newer of the Merrill-sheet yield and the sponsor's daily yield; tap a row to see both. ETFs rank on the 30-day SEC yield.</li>
         <li><b>Bill yields are indicative.</b> They are Treasury's closing bid-side rates for the most recently auctioned bill of each term — not a price Merrill is offering and not what the next auction will clear at. Before buying, get the CUSIP, price, amount and settlement date from the desk.</li>
@@ -395,7 +500,7 @@
       return;
     }
     const since = DATA.since_last_run || [];
-    main.innerHTML = checksHtml()
+    main.innerHTML = (entity === "individual" ? indPanelHtml() : "") + checksHtml()
       + `<p class="since">Since the previous day's run${DATA.compared_with ? ` (${mdy(DATA.compared_with)})` : ""}: ${DATA.first_run ? "first day — nothing to compare yet." : since.length ? since.map(i => `<b>${esc(i.text)}</b>`).join(" · ") : "nothing moved."}</p>`
       + `<div class="cols">${(DATA.columns || []).map(colHtml).join("")}</div>`
       + ((DATA.watch || []).length ? `<div class="section"><h3>Desk quote — not ranked</h3><p>No automated feed yet; ask the desk.</p></div><div class="watch">${DATA.watch.map(w => `<div><b>${esc(w.name)} <span class="tier t${w.risk_tier}">${w.risk_tier}</span></b>${esc(w.note)}</div>`).join("")}</div>` : "")
@@ -411,9 +516,27 @@
     else if (row && !ev.target.closest("a, input, button")) { const k = row.dataset.key; openRows.has(k) ? openRows.delete(k) : openRows.add(k); row.classList.toggle("open"); row.setAttribute("aria-expanded", openRows.has(k)); }
   });
   document.addEventListener("keydown", ev => { if ((ev.key === "Enter" || ev.key === " ") && ev.target.classList && ev.target.classList.contains("row")) { ev.preventDefault(); ev.target.click(); } });
-  document.addEventListener("change", ev => { if (ev.target.id === "need" && ev.target.value) { store.set("cy-date", ev.target.value); render(); } });
+  document.addEventListener("change", ev => {
+    const el = ev.target, id = el.id || "";
+    if (id === "need" && el.value) { store.set("cy-date", el.value); render(); return; }
+    if (!ind || id.indexOf("ind-") !== 0 || id === "ind-all") return;
+    if (id === "ind-year") ind.tax_year = el.value;
+    else if (id === "ind-state") ind.state = el.value;
+    else if (id === "ind-status") ind.status = el.value;
+    else if (id === "ind-fed") ind.fed_rate = +el.value;
+    else if (id === "ind-sc") ind.sc_rate = +el.value;
+    else if (id === "ind-niit") ind.niit = el.checked;
+    else if (id === "ind-sciad") ind.sciad_phaseout = el.checked;
+    store.set("cy-ind", JSON.stringify(ind));
+    ind = indLoad();                       // re-validate against the chosen year's table
+    applyIndividual(); render();
+    const again = document.getElementById(id); if (again) again.focus();
+  });
+  document.addEventListener("toggle", ev => { if (ev.target.id === "ind-all") indOpen = ev.target.open; }, true);
+  window.cashYieldsDebug = { settings: () => Object.assign({}, ind), ranking: () => DATA.ranking.individual, rows: ROWS };
+  applyIndividual();
   render();
-  setInterval(() => { if (view === "board" && !document.hidden && !(document.activeElement && document.activeElement.id === "need")) render(); }, 60000);
+  setInterval(() => { const a = document.activeElement; if (view === "board" && !document.hidden && !(a && (a.id === "need" || (a.closest && a.closest("#indpanel"))))) render(); }, 60000);
 })();
 </script>
 </body>
