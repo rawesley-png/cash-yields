@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-15",
+  "summary": "1 change against the previous day's run",
+  "items": [
+   {
+    "kind": "pick",
+    "label": "Foundation",
+    "entity": "foundation",
+    "column": "d13",
+    "old": "BILL-13W",
+    "new": "BILL-8W",
+    "old_net": 4.2994,
+    "new_net": 4.2205,
+    "text": "Foundation · Dated, 13 weeks out: BILL-13W (4.30% net) → BILL-8W (4.22% net)",
+    "alert": true
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "summary": "6 changes against the previous day's run",
   "items": [
