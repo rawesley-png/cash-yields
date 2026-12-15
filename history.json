@@ -1567,11 +1567,11 @@
    "BILL-52W": 4.66
   },
   "picks": {
-   "sc_partner": {
+   "individual": {
     "same": "FSIXX",
     "next": "FFTXX",
     "d13": "FFTXX",
-    "d52": "FFTXX"
+    "d52": "BILL-52W"
    },
    "sc_trust": {
     "same": "FSIXX",

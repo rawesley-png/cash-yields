@@ -437,10 +437,10 @@
  "last": {
   "date": "2026-12-15",
   "picks": {
-   "sc_partner": {
+   "individual": {
     "same": {
      "symbol": "FSIXX",
-     "net": 2.3731
+     "net": 2.5254
     },
     "next": {
      "symbol": "FFTXX",
@@ -451,8 +451,8 @@
      "net": 2.8816
     },
     "d52": {
-     "symbol": "FFTXX",
-     "net": 2.8816
+     "symbol": "BILL-52W",
+     "net": 2.9358
     }
    },
    "sc_trust": {
@@ -641,5 +641,33 @@
    "sc": "amber",
    "fl": "amber"
   }
+ },
+ "tax_check": {
+  "date": "2026-12-15",
+  "items": [
+   {
+    "year": "2027",
+    "name": "IRS brackets and standard deductions",
+    "url": "https://www.irs.gov/irb/2026-48_irb",
+    "status": "verified",
+    "missing": []
+   },
+   {
+    "year": "2027",
+    "name": "IRS net investment income tax",
+    "url": "https://www.irs.gov/individuals/net-investment-income-tax",
+    "status": "verified",
+    "missing": []
+   },
+   {
+    "year": "2027",
+    "name": "SCDOR income tax rates",
+    "url": "https://dor.sc.gov/iit/",
+    "status": "verified",
+    "missing": []
+   }
+  ],
+  "newer_year": null,
+  "retry": false
  }
 }
