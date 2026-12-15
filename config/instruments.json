@@ -20,7 +20,9 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_settlement": "same",
    "merrill_cutoff": "11:45",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "TTTXX",
@@ -49,7 +51,9 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_settlement": "same",
    "merrill_cutoff": "13:45",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "UTIXX",
@@ -78,7 +82,9 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_settlement": "same",
    "merrill_cutoff": "13:45",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "GOTXX",
@@ -99,7 +105,9 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_settlement": "same",
    "merrill_cutoff": "13:45",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "TSTXX",
@@ -127,7 +135,9 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_settlement": "next",
    "merrill_cutoff": "16:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "FISXX",
@@ -149,7 +159,9 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_settlement": "same",
    "merrill_cutoff": "13:45",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "TFFXX",
@@ -170,7 +182,9 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_settlement": "next",
    "merrill_cutoff": "14:30",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "TFDXX",
@@ -198,7 +212,9 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_settlement": "same",
    "merrill_cutoff": "17:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "FIGXX",
@@ -220,7 +236,9 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_settlement": "same",
    "merrill_cutoff": "13:45",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "TOIXX",
@@ -241,7 +259,9 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_settlement": "same",
    "merrill_cutoff": "13:45",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "GOIXX",
@@ -262,7 +282,9 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_settlement": "same",
    "merrill_cutoff": "13:45",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "TMCXX",
@@ -290,7 +312,9 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_settlement": "next",
    "merrill_cutoff": "15:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "POIXX",
@@ -311,7 +335,9 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_settlement": "next",
    "merrill_cutoff": "15:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "FFTXX",
@@ -340,7 +366,9 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_settlement": "next",
    "merrill_cutoff": "13:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "MCSXX",
@@ -368,7 +396,9 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_settlement": "next",
    "merrill_cutoff": "13:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "FRSXX",
@@ -390,7 +420,9 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_settlement": "same",
    "merrill_cutoff": "11:45",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true
   },
   {
    "symbol": "UTPXX",
@@ -445,7 +477,9 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_settlement": "next",
    "merrill_cutoff": "13:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail/Retirement",
+   "merrill_advisory_only": true
   },
   {
    "symbol": "BTFXX",
@@ -501,7 +535,9 @@
    "source": "merrill",
    "merrill_settlement": "same",
    "merrill_cutoff": "17:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "PD-10M",
@@ -521,7 +557,9 @@
    "source": "merrill",
    "merrill_settlement": "same",
    "merrill_cutoff": "17:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "PD-5M",
@@ -541,7 +579,9 @@
    "source": "merrill",
    "merrill_settlement": "same",
    "merrill_cutoff": "17:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "PD-2.5M",
@@ -561,7 +601,9 @@
    "source": "merrill",
    "merrill_settlement": "same",
    "merrill_cutoff": "17:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "PD-<2.5M",
@@ -581,7 +623,9 @@
    "source": "merrill",
    "merrill_settlement": "same",
    "merrill_cutoff": "17:00",
-   "merrill_cutoff_verified": "2026-12-15"
+   "merrill_cutoff_verified": "2026-12-15",
+   "merrill_account_types": "Retail",
+   "merrill_advisory_only": false
   },
   {
    "symbol": "ISA",
