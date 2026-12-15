@@ -700,7 +700,8 @@ def run():
     for i in instruments:
         sym, cat = i["symbol"], i["category"]
         r = {k: i.get(k) for k in ("symbol", "name", "category", "type", "availability", "risk_tier", "fed_taxable_share", "sc_taxable_share",
-                                   "same_day", "cutoff_buy", "cutoff_sell", "nav_strike", "settlement_note", "term_weeks", "expense_ratio", "sc_share_source")}
+                                   "same_day", "cutoff_buy", "cutoff_sell", "nav_strike", "settlement_note", "term_weeks", "expense_ratio", "sc_share_source",
+                                   "merrill_account_types", "merrill_advisory_only")}
         ys = {}
         if merrill and cat == "fund" and sym in merrill["funds"]:
             m = merrill["funds"][sym]
@@ -732,7 +733,8 @@ def run():
         r["caveat"] = caveat(i)
         if i["availability"] == "TMA sweep only":
             r["status"], r["status_note"] = "excluded", "TMA sweep only — bank-trustee / retirement accounts; never ranked"
-        elif i["availability"] == "IAP only" and not tax.get("iap_accounts"):
+        elif (i["availability"] == "IAP only" or i.get("merrill_advisory_only")) and not tax.get("iap_accounts"):
+            r["availability"] = "IAP only"
             r["status"], r["status_note"] = "excluded", "IAP only — advisory-program accounts (iap_accounts is off)"
         elif r["gross"] is None:
             r["status"], r["status_note"] = "no_data", "no data — no yield fetched; not ranked"
@@ -848,10 +850,15 @@ def run():
     save(HISTORY, history[-520:])
     save(STATE, state)
 
+    # when Merrill's cutoffs were last checked: the oldest date is the weakest link, so it drives the tile
+    mv = sorted(i["merrill_cutoff_verified"] for i in instruments if i.get("merrill_cutoff") and i.get("merrill_cutoff_verified"))
+    merrill_checked = {"oldest": mv[0], "newest": mv[-1], "count": len(mv),
+                       "stale": (today - parse_iso(mv[0])).days > MERRILL_RECHECK_DAYS} if mv else None
     data = {
         "updated": now.strftime("%a %-m/%-d/%Y %-I:%M %p ET"), "run_date": iso(today), "first_run": baseline is None, "compared_with": (baseline or {}).get("date"), "dated_start": iso(start),
         "entities": [{"key": k, "name": n} for k, n in ENTITIES], "columns": [{"key": k, "name": n, "sub": sub} for k, n, sub in COLUMNS],
         "tax": tax, "rows": rows, "ranking": ranking, "watch": cfg.get("watch", []), "checks": checks, "banners": banners, "feeds": feeds,
+        "merrill_recheck_days": MERRILL_RECHECK_DAYS, "merrill_checked": merrill_checked,
         "merrill_asof": merrill["asof"] if merrill else None, "treasury_asof": bills["asof"] if bills else None,
         "calendar": {"holidays": [h for h in cal_data["holidays"] if h["date"] >= iso(today - dt.timedelta(days=7))],
                      "early_closes": [e for e in cal_data["early_closes"] if e["date"] >= iso(today - dt.timedelta(days=7))], "upcoming": upcoming,

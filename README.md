@@ -31,7 +31,8 @@ starts, about 6:17, 7:17 and 9:17 a.m. Eastern in winter) and commits the output
   Solutions" page (behind the login, so they are entered by hand): per instrument, `merrill_cutoff` ("11:45"),
   `merrill_settlement` ("same" or "next") and `merrill_cutoff_verified` (ISO date). `merrill_settlement` decides whether a
   fund or deposit can appear in Same day. The page tags these "Merrill cutoff" and turns the tag amber once the verified
-  date is more than 90 days old. Instruments without them show the fund's own deadline, marked not verified. To re-check:
+  date is more than 90 days old (`MERRILL_RECHECK_DAYS` in the engine, the only place that number is set). `merrill_account_types`
+  and `merrill_advisory_only` are shown in a row's details; an instrument flagged advisory-only is excluded like an "IAP only" one. Instruments without them show the fund's own deadline, marked not verified. To re-check:
   save that page from the portal and update the three fields; do not commit the saved page (this repo is public).
 - SC-taxable shares for the BlackRock and Fidelity funds come from the sponsors' 2025 tax letters (a prior-year
   proxy). Federated funds, ETFs and deposits use unverified estimates; each row says which.
