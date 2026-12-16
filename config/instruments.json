@@ -22,7 +22,9 @@
    "merrill_cutoff": "11:45",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "TTTXX",
@@ -53,7 +55,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "UTIXX",
@@ -84,7 +88,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "GOTXX",
@@ -107,7 +113,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "TSTXX",
@@ -137,7 +145,9 @@
    "merrill_cutoff": "16:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "FISXX",
@@ -161,7 +171,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "TFFXX",
@@ -184,7 +196,9 @@
    "merrill_cutoff": "14:30",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "TFDXX",
@@ -214,7 +228,9 @@
    "merrill_cutoff": "17:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "FIGXX",
@@ -238,7 +254,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "TOIXX",
@@ -261,7 +279,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "GOIXX",
@@ -284,7 +304,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "TMCXX",
@@ -314,7 +336,9 @@
    "merrill_cutoff": "15:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "POIXX",
@@ -337,7 +361,9 @@
    "merrill_cutoff": "15:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "FFTXX",
@@ -345,7 +371,7 @@
    "category": "fund",
    "type": "Municipal (federally exempt)",
    "availability": "Brokerage",
-   "risk_tier": 3,
+   "risk_tier": 4,
    "fed_taxable_share": 0.0,
    "sc_taxable_share": 1.0,
    "same_day": false,
@@ -368,7 +394,9 @@
    "merrill_cutoff": "13:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "MCSXX",
@@ -376,7 +404,7 @@
    "category": "fund",
    "type": "Municipal (federally exempt)",
    "availability": "Brokerage",
-   "risk_tier": 3,
+   "risk_tier": 4,
    "fed_taxable_share": 0.0,
    "sc_taxable_share": 1.0,
    "same_day": false,
@@ -398,7 +426,9 @@
    "merrill_cutoff": "13:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "FRSXX",
@@ -422,7 +452,9 @@
    "merrill_cutoff": "11:45",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": true
+   "merrill_advisory_only": true,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "UTPXX",
@@ -456,7 +488,7 @@
    "category": "fund",
    "type": "Municipal",
    "availability": "IAP only",
-   "risk_tier": 3,
+   "risk_tier": 4,
    "fed_taxable_share": 0.0,
    "sc_taxable_share": 1.0,
    "same_day": false,
@@ -479,7 +511,9 @@
    "merrill_cutoff": "13:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": true
+   "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "FRBXX",
@@ -503,7 +537,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-11",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": true
+   "merrill_advisory_only": true,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "FRGXX",
@@ -527,7 +563,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-11",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": true
+   "merrill_advisory_only": true,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "TOPXX",
@@ -568,7 +606,9 @@
    "merrill_cutoff": "13:45",
    "merrill_cutoff_verified": "2026-12-11",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": true
+   "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "GOVXX",
@@ -591,7 +631,9 @@
    "merrill_cutoff": "16:00",
    "merrill_cutoff_verified": "2026-12-11",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": true
+   "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "BEMXX",
@@ -618,7 +660,9 @@
    "merrill_cutoff": "16:00",
    "merrill_cutoff_verified": "2026-12-11",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": true
+   "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "BUPXX",
@@ -645,7 +689,9 @@
    "merrill_cutoff": "16:00",
    "merrill_cutoff_verified": "2026-12-11",
    "merrill_account_types": "Retail/Retirement",
-   "merrill_advisory_only": true
+   "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0
   },
   {
    "symbol": "BTFXX",
@@ -703,7 +749,9 @@
    "merrill_cutoff": "17:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000
   },
   {
    "symbol": "PD-10M",
@@ -725,7 +773,9 @@
    "merrill_cutoff": "17:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000
   },
   {
    "symbol": "PD-5M",
@@ -747,7 +797,9 @@
    "merrill_cutoff": "17:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000
   },
   {
    "symbol": "PD-2.5M",
@@ -769,7 +821,9 @@
    "merrill_cutoff": "17:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000
   },
   {
    "symbol": "PD-<2.5M",
@@ -791,7 +845,9 @@
    "merrill_cutoff": "17:00",
    "merrill_cutoff_verified": "2026-12-15",
    "merrill_account_types": "Retail",
-   "merrill_advisory_only": false
+   "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000
   },
   {
    "symbol": "ISA",
@@ -905,26 +961,6 @@
     "kind": "ssga",
     "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-bloomberg-1-3-month-t-bill-etf-bil"
    },
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
-  },
-  {
-   "symbol": "USFR",
-   "name": "WisdomTree Floating Rate Treasury Fund",
-   "category": "etf",
-   "type": "Treasury bill ETF",
-   "availability": "Brokerage",
-   "risk_tier": 1,
-   "fed_taxable_share": 1.0,
-   "sc_taxable_share": 0.02,
-   "same_day": false,
-   "cutoff_buy": "Market hours 9:30 a.m.–4:00 p.m. ET",
-   "cutoff_sell": "Market hours 9:30 a.m.–4:00 p.m. ET",
-   "cutoff_time": "16:00",
-   "nav_strike": "—",
-   "settlement_note": "Trade any time during market hours (9:30–4:00 ET); cash T+1; price moves a few cents through the month as income accrues and is distributed; bid/ask ~0.01%.",
-   "expense_ratio": 0.15,
-   "source": "sponsor",
-   "sponsor": null,
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter"
   },
   {
@@ -1069,6 +1105,11 @@
    "name": "Other Treasury-only institutional funds Merrill may hold at $1",
    "risk_tier": 1,
    "note": "JPMorgan 100% U.S. Treasury Securities, Goldman Financial Square Treasury Instruments, Dreyfus Treasury Securities Cash Management, Morgan Stanley ILF Treasury Securities — confirm tickers and availability with Merrill before adding; they occasionally out-yield TTTXX by a few bp."
+  },
+  {
+   "name": "USFR — WisdomTree Floating Rate Treasury ETF",
+   "risk_tier": 1,
+   "note": "No public yield feed, so it is not ranked. Floating-rate Treasury notes; trades in market hours, cash T+1."
   }
  ]
 }

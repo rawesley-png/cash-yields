@@ -1,11 +1,9 @@
 name: Cash yields
 on:
   schedule:
-    # GitHub starts scheduled runs late, and sometimes skips them, at busy minutes such as :00 and :30,
-    # so these use an odd minute and repeat through the morning. A repeat run only refreshes the page.
-    - cron: "17 11 * * 1-5"    # 7:17am EDT / 6:17am EST
-    - cron: "17 12 * * 1-5"    # 8:17am EDT / 7:17am EST
-    - cron: "17 14 * * 1-5"    # 10:17am EDT / 9:17am EST, backup if the earlier ones were skipped
+    # Fallback only.  GitHub starts this repository's scheduled runs many hours late, so the page is kept current by an
+    # outside task that starts this workflow each weekday morning (workflow_dispatch).  The engine skips non-business days.
+    - cron: "17 14 * * 1-5"
   workflow_dispatch:
 permissions:
   contents: write
@@ -33,4 +31,4 @@ jobs:
           git config user.name cash-yields && git config user.email cash-yields@users.noreply.github.com
           git add docs history.json state.json changelog.json config/calendar.json
           git commit -m "cash yields $(date -u +%F)" || true
-          git push || true
+          git push || (git pull --rebase && git push)

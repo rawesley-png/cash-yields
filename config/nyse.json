@@ -1,0 +1,15 @@
+{
+ "note": "U.S. stock-exchange early closes, used for the ETF rows only (bills and funds follow the SIFMA bond calendar). Hand-maintained from the NYSE holiday schedule; add each year's dates.",
+ "early_closes": [
+  {
+   "date": "2026-12-24",
+   "time": "13:00",
+   "name": "Christmas Eve"
+  },
+  {
+   "date": "2027-11-26",
+   "time": "13:00",
+   "name": "Day after Thanksgiving"
+  }
+ ]
+}

@@ -14,17 +14,29 @@ Same shape as the tripwires repo: `cash_yields.py` (engine) + `template.html` �
     python3 cash_yields.py
     open docs/index.html
 
-GitHub Actions (`.github/workflows/cash-yields.yml`) runs it each weekday morning (three scheduled
-starts, about 6:17, 7:17 and 9:17 a.m. Eastern in winter) and commits the output; GitHub Pages serves `docs/`.
+GitHub Actions (`.github/workflows/cash-yields.yml`) runs the engine and commits the output; GitHub Pages serves `docs/`.
+GitHub starts this repository's scheduled runs many hours late, so the page is kept current by an outside task that starts
+the workflow each weekday morning (`workflow_dispatch`); the workflow's own schedule is a single fallback. The engine does
+nothing on a weekend or bond-market holiday (`CY_FORCE=1` overrides).
 
 ## How it ranks
 
 - Yields are compared at the two decimals they are published to. On a tie a fund ranks ahead of a bill, a
   deposit, then an ETF; then the safer tier, then the later cutoff.
+- **Picks are held, not chased.** A Same-day or Next-day pick moves to another instrument only after that one has been
+  the day's top yield, after tax, by `pick_change_margin_bp` or more on `pick_change_days` business days running, or by
+  any amount on `pick_change_days_any_lead` days running. The rule is replayed over the last 60 business days of
+  `history.json` on every run and again in the page (`held_pick()` / `heldPick()` must stay the same), so it needs no
+  stored state. The ranked list under each card always shows today's order.
+- **Municipal funds are tier 4**, with prime funds: both have a floating share price and mandatory liquidity fees. They
+  are ranked but not Recommended unless `muni_recommended` is switched on for a tab in `config/tax.json`.
+- **Preferred Deposit** tiers can be Recommended only where a tab's own tier is set in `preferred_deposit_tiers`. Deposit
+  rates are published as APYs and are converted to a simple annual rate so they compare with 7-day fund yields.
 - **Same day**: once a fund's cutoff has passed, the page moves the recommendation to the best fund still open.
 - **By your date**: pick the date the cash is needed. Only bills maturing on or before it qualify. Ranking is
   on net dollars per $1M from the next business day to that date; after a bill matures the cash is assumed to
-  sit in the Same-day pick. The card also shows the reinvestment rate at which rolling a shorter bill would
+  sit in the Same-day pick. The week buttons and the log's two reference dates sit on the real maturity dates of the
+  newest bills. A municipal fund is projected at its trailing-month average when that is lower than today's yield. The card also shows the reinvestment rate at which rolling a shorter bill would
   match the recommended one.
 - **Bill yields are indicative** (Treasury's closing bid-side rates), not purchase quotes.
 - **Merrill's cutoffs and settlement days override the funds' own.** They come from the MyMerrill "Cash Management
@@ -90,13 +102,14 @@ says so.
   default profile and active tax years. Shown in the page footer.
 - `config/individual/<year>.json` — federal brackets, standard deductions, NIIT thresholds and state rules for individuals.
 - `config/sources.json` — feed URLs.
+- `config/nyse.json` — stock-exchange early closes for the ETF rows; hand-maintained, add each year's dates.
 - `manual/ICCRateSheet.pdf` — optional hand-saved Merrill sheet, used if the download fails.
 
 ## Alerts
 
 Same module and secret names as tripwires (`SMTP_USER`, `SMTP_PASS`, `ALERT_EMAIL`, `PUSHOVER_USER`,
-`PUSHOVER_TOKEN`, `SITE_URL`). An alert goes out when a Recommended pick changes or the muni test
-flips. With no secrets set, nothing is sent.
+`PUSHOVER_TOKEN`, `SITE_URL`). An alert goes out when a held pick changes, the muni test flips, or a
+data feed fails or goes stale; the same items appear in the Log tab. With no secrets set, nothing is sent.
 
 ## Testing switches
 

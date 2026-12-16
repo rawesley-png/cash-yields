@@ -16,6 +16,7 @@ Test switches (environment):
 import datetime as dt
 import html as htmllib
 import json
+import math
 import os
 import re
 import smtplib
@@ -40,6 +41,7 @@ HISTORY = os.path.join(HERE, "history.json")
 CHANGELOG = os.path.join(HERE, "changelog.json")
 CALENDAR = os.path.join(CONFIG, "calendar.json")
 MANUAL_MERRILL = os.path.join(HERE, "manual", "ICCRateSheet.pdf")
+NYSE = os.path.join(CONFIG, "nyse.json")
 ET = ZoneInfo("America/New_York")
 UA = "cash-yields/1.0 (personal rate dashboard; python-requests)"
 BREAK = {s.strip() for s in os.environ.get("CY_BREAK", "").split(",") if s.strip()}
@@ -629,6 +631,74 @@ def net_factor(entity, inst, tax, individual=None):
     return 1 - tax["foundation_excise"] * f
 
 
+def simple_rate(apy, tax):
+    """A deposit APY as a simple annual rate, so it compares with a fund's 7-day yield (which does not compound)."""
+    n = tax.get("deposit_compounding_per_year", 12)
+    return round(n * ((1 + apy / 100) ** (1 / n) - 1) * 100, 2)
+
+
+def r4(x):
+    """Round to 4 decimals the way the page does (half up), so the engine and the browser never disagree on a tie."""
+    return math.floor(x * 1e4 + 0.5) / 1e4
+
+
+def cents(x):
+    return math.floor(x * 100 + 0.5)
+
+
+def can_rec(r, e, tax):
+    """Eligible for the Recommended card on tab e.  Municipal funds sit in tier 4 with prime funds (floating price,
+    mandatory liquidity fees) and are eligible only where muni_recommended turns them on; a Preferred Deposit tier only
+    where it is the tab's own tier."""
+    if r["status"] != "ranked":
+        return False
+    if r["type"].startswith("Municipal"):
+        if not (tax.get("muni_recommended") or {}).get(e):
+            return False
+    elif r["risk_tier"] > tax["max_risk_tier_recommended"]:
+        return False
+    if r["symbol"].startswith("PD-") and r["symbol"] != (tax.get("preferred_deposit_tiers") or {}).get(e):
+        return False
+    return True
+
+
+def static_key(r):
+    cut = r.get("cutoff") or {}
+    t = cut.get("merrill_time") or cut.get("time") or "00:00"
+    return (CAT_PREF[r["category"]], r["risk_tier"], -int(t[:2]) * 60 - int(t[3:]), r["symbol"])
+
+
+def held_pick(days, cands, factor, margin, need, need_any):
+    """The pick that is held for a column.  Replays the recent business days in order: the pick moves to another
+    instrument only after that instrument has been the day's top by `margin` (percentage points, after tax) on `need`
+    days running, or by any amount on `need_any` days running.  The second test stops an old tie from pinning a
+    lower-yielding pick for good, and makes the result independent of where the replay starts.  `cands` are today's
+    eligible rows; `factor` maps symbol to the share of gross kept.  heldPick() in the page mirrors this."""
+    cands = sorted(cands, key=static_key)
+    held = top = chal = None
+    wide = any_ = 0
+    for day in days:
+        g = day["gross"]
+        avail = [r for r in cands if g.get(r["symbol"]) is not None]
+        if not avail:
+            continue
+        net = {r["symbol"]: r4(g[r["symbol"]] * factor[r["symbol"]]) for r in avail}
+        top = min(avail, key=lambda r: -cents(net[r["symbol"]]))          # min keeps the first on a tie = static order
+        if held is None or held not in avail:
+            held, chal, wide, any_ = top, None, 0, 0
+            continue
+        if top is held:
+            chal, wide, any_ = None, 0, 0
+            continue
+        if chal is not top:
+            chal, wide, any_ = top, 0, 0
+        any_ += 1
+        wide = wide + 1 if net[top["symbol"]] - net[held["symbol"]] >= margin - 1e-9 else 0
+        if wide >= need or any_ >= need_any:
+            held, chal, wide, any_ = top, None, 0, 0
+    return {"held": held, "top": top, "challenger": chal, "wide": wide, "any": any_}
+
+
 def in_column(col, r):
     """Same day: same-day funds and sweep deposits.  Next day: every fund, deposit and ETF.  Bills only enter by date (dated_rank)."""
     c = r["category"]
@@ -641,9 +711,7 @@ def order_key(r, e):
     """Ranking order.  Yields are compared at the two decimals they are published to; on a tie a fund beats a bill beats a
     deposit beats an ETF (an ETF has to out-yield a fund to justify its spread and price movement), then the safer tier,
     then the later cutoff."""
-    cut = r.get("cutoff") or {}
-    t = cut.get("merrill_time") or cut.get("time") or "00:00"
-    return (-round(r["net"][e], 2), CAT_PREF[r["category"]], r["risk_tier"], -int(t[:2]) * 60 - int(t[3:]), r["symbol"])
+    return (-cents(r["net"][e]),) + static_key(r)
 
 
 def dated_rank(by, order, e, start, needed, reinvest):
@@ -663,7 +731,7 @@ def dated_rank(by, order, e, start, needed, reinvest):
             d = (m - start).days
             out.append((-round((r["net"][e] * d + reinvest * (total - d)) / 365 * 10000), i, sym))
         else:
-            out.append((-round(r["net"][e] * total / 365 * 10000), i, sym))
+            out.append((-round(r["net"][e] * (r.get("dated_scale") or 1) * total / 365 * 10000), i, sym))     # muni funds: trailing average
     return [(sym, -inc) for inc, _, sym in sorted(out)]
 
 
@@ -672,16 +740,16 @@ def caveat(i):
     if t.startswith("Prime"):
         return "Prime fund: floating NAV, liquidity fees possible — above the recommended risk tier."
     if t.startswith("Municipal"):
-        return "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber."
+        return "Municipal fund: floating share price and mandatory liquidity fees, like a prime fund — tier 4. Its yield resets weekly and swings; check AMT paper."
     if i["category"] == "bill":
         return "Indicative yield, not a purchase quote — price it with the desk."
     if i["symbol"].startswith("PD-"):
-        return "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier."
+        return "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless it is set as this tab's Preferred Deposit tier."
     return None
 
 
 # ---------------------------------------------------------------- timing (for the run date; the page recomputes live)
-def timing(r, now, cal):
+def timing(r, now, cal, nyse_early=None):
     today, hm = now.date(), now.strftime("%H:%M")
     open_today = cal.is_bd(today)
     nbd = cal.next_bd(today)
@@ -691,7 +759,8 @@ def timing(r, now, cal):
     cat, cut = r["category"], r["cutoff"]
     if cat in ("bill", "etf"):
         # a market trade placed after the close happens on the next session and settles the business day after that
-        close = "16:00" if cat == "etf" else (early["time"] if early else "17:00")
+        ny = (nyse_early or {}).get(iso(today)) if cat == "etf" else None
+        close = (ny["time"] if ny else "16:00") if cat == "etf" else (early["time"] if early else "17:00")
         mtrade = cal.next_bd(today) if (open_today and hm >= close) else trade
         when, settle = ("today" if mtrade == today else md(mtrade)), md(cal.next_bd(mtrade))
     if cat == "bill":
@@ -707,7 +776,7 @@ def timing(r, now, cal):
     if cat == "etf":
         if mtrade != today:
             return {"cutoff": f"market closed — next session {md(mtrade)} 9:30 a.m. ET", "cash": f"T+1 = {settle} (traded {md(mtrade)})"}
-        return {"cutoff": "market hours 9:30 a.m.–4:00 p.m. ET" + (" (early close — confirm)" if early else ""), "cash": f"T+1 = {settle}"}
+        return {"cutoff": f"market hours 9:30 a.m.–{clock(close)}" + (" (stock market closes early)" if ny else " (bond market closes early — confirm)" if early else ""), "cash": f"T+1 = {settle}"}
     merr = bool(cut.get("merrill_time"))
     if cat == "deposit" and not merr:
         if r["same_day"]:
@@ -779,7 +848,11 @@ def run():
     if not (cfg and tax and sources):
         sys.exit("config/instruments.json, config/tax.json and config/sources.json are required")
     instruments = cfg["instruments"]
+    if not Cal(load(CALENDAR, None) or {}).is_bd(today) and not os.environ.get("CY_FORCE"):
+        print(f"{iso(today)} is not a business day — nothing fetched or written (set CY_FORCE=1 to run anyway).")
+        return
     state = load(STATE, {})
+    nyse_early = {e["date"]: e for e in (load(NYSE, None) or {}).get("early_closes", [])}
     feeds, banners, log_items = [], [], []
     individual = load_individual(tax)
     if not individual["years"]:
@@ -799,7 +872,7 @@ def run():
         sym, cat = i["symbol"], i["category"]
         r = {k: i.get(k) for k in ("symbol", "name", "category", "type", "availability", "risk_tier", "fed_taxable_share", "sc_taxable_share",
                                    "same_day", "cutoff_buy", "cutoff_sell", "nav_strike", "settlement_note", "term_weeks", "expense_ratio", "sc_share_source",
-                                   "merrill_account_types", "merrill_advisory_only")}
+                                   "merrill_account_types", "merrill_advisory_only", "merrill_min_initial", "merrill_min_subsequent")}
         ys = {}
         if merrill and cat == "fund" and sym in merrill["funds"]:
             m = merrill["funds"][sym]
@@ -807,7 +880,9 @@ def run():
             r["name"] = r["name"] or m["name"]
             r["merrill_eligibility"] = m["eligibility"]
         if merrill and cat == "deposit" and sym in merrill["deposits"]:
-            ys["merrill"] = {"y": merrill["deposits"][sym], "asof": merrill.get("deposit_asof") or merrill["asof"], "source": "Merrill Yields at a Glance (APY)"}
+            apy = merrill["deposits"][sym]
+            ys["merrill"] = {"y": simple_rate(apy, tax), "apy": apy, "asof": merrill.get("deposit_asof") or merrill["asof"],
+                             "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"}
         if sym in sponsor:
             ys["sponsor"] = {k: sponsor[sym][k] for k in ("y", "asof", "source")}
             if sponsor[sym].get("ytm") is not None:
@@ -838,30 +913,60 @@ def run():
             r["status"], r["status_note"] = "no_data", "no data — no yield fetched; not ranked"
         else:
             r["status"], r["status_note"] = "ranked", None
-        r["net"] = {e: (round(r["gross"] * net_factor(e, i, tax, individual), 4) if r["gross"] is not None else None) for e, _ in ENTITIES}
-        r["timing"] = timing(r, now, cal)
+        r["factor"] = {e: net_factor(e, i, tax, individual) for e, _ in ENTITIES}
+        r["net"] = {e: (r4(r["gross"] * r["factor"][e]) if r["gross"] is not None else None) for e, _ in ENTITIES}
+        r["timing"] = timing(r, now, cal, nyse_early)
         rows.append(r)
     by = {r["symbol"]: r for r in rows}
 
-    # Preferred Deposit rates depend on one account's own balance, so a tier can only be Recommended when
-    # config/tax.json names it as the tier that applies (preferred_deposit_tier); the others stay in the list.
     for r in rows:
-        r["can_recommend"] = (r["status"] == "ranked" and r["risk_tier"] <= tax["max_risk_tier_recommended"]
-                              and (not r["symbol"].startswith("PD-") or r["symbol"] == tax.get("preferred_deposit_tier")))
+        r["rec"] = {e: can_rec(r, e, tax) for e, _ in ENTITIES}
         r["columns"] = [c for c in ("same", "next") if in_column(c, r)]
+
+    # recent business days of gross yields, oldest first and ending with this run: the hold rule replays them, and
+    # municipal funds are projected on their average over them
+    hist = load(HISTORY, [])
+    deposits = {r["symbol"] for r in rows if r["category"] == "deposit"}
+    days = []
+    for h in hist:
+        d = parse_iso(h["date"])
+        if d >= today or not cal.is_bd(d):
+            continue
+        g = dict(h["gross"])
+        if h.get("deposit_basis") != "simple":            # rows written before deposits were converted hold APYs
+            for sym in deposits & set(g):
+                g[sym] = simple_rate(g[sym], tax)
+        days.append({"date": h["date"], "gross": g})
+    days = days[-59:] + [{"date": iso(today), "gross": {r["symbol"]: r["gross"] for r in rows if r["gross"] is not None}}]
+    for r in rows:
+        if r["type"].startswith("Municipal") and r["gross"]:
+            past = [d["gross"][r["symbol"]] for d in days[-22:] if d["gross"].get(r["symbol"]) is not None]
+            avg = sum(past) / len(past)
+            if avg < r["gross"]:
+                r["dated_scale"], r["dated_gross"], r["dated_days"] = avg / r["gross"], round(avg, 2), len(past)
+
     start = cal.next_bd(today if cal.is_bd(today) else cal.next_bd(today))     # a purchase made on the next trading day settles here
+    margin, need = tax.get("pick_change_margin_bp", 0) / 100, max(1, tax.get("pick_change_days", 1))
+    need_any = max(need, tax.get("pick_change_days_any_lead", need))
+    # the log's two dated reference points are the real maturities of the 13- and 52-week bills, so a pick cannot flip
+    # just because the calendar moved a day past a bill
+    ref = {}
+    for col, sym, fallback in (("d13", "BILL-13W", 91), ("d52", "BILL-52W", 364)):
+        m = parse_iso(by[sym].get("bill_maturity")) if sym in by else None
+        ref[col] = m if m and m > start else today + dt.timedelta(days=fallback)
     ranking, picks = {}, {}
     for e, _ in ENTITIES:
         order = [r["symbol"] for r in sorted((r for r in rows if r["status"] == "ranked"), key=lambda r: order_key(r, e))]
         ranking[e] = {"order": order, "unranked": [r["symbol"] for r in rows if r["status"] != "ranked"]}
         picks[e] = {}
         for col in ("same", "next"):
-            rec = next((by[x] for x in order if col in by[x]["columns"] and by[x]["can_recommend"]), None)
+            hp = held_pick(days, [by[x] for x in order if col in by[x]["columns"] and by[x]["rec"][e]], {r["symbol"]: r["factor"][e] for r in rows}, margin, need, need_any)
+            rec = hp["held"]
             picks[e][col] = {"symbol": rec["symbol"], "net": rec["net"][e]} if rec else None
         reinvest = picks[e]["same"]["net"] if picks[e]["same"] else 0.0
-        for col, days in (("d13", 91), ("d52", 364)):
-            rk = dated_rank(by, order, e, start, today + dt.timedelta(days=days), reinvest)
-            rec = next((by[x] for x, _ in rk if by[x]["can_recommend"]), None)
+        for col in ("d13", "d52"):
+            rk = dated_rank(by, order, e, start, ref[col], reinvest)
+            rec = next((by[x] for x, _ in rk if by[x]["rec"][e]), None)
             picks[e][col] = {"symbol": rec["symbol"], "net": rec["net"][e]} if rec else None
 
     # checks
@@ -878,6 +983,27 @@ def run():
         checks["repo"] = {"bp": bp, "status": "green" if bp <= 10 else "amber" if bp <= 25 else "red"}
     if g("BILL-13W") and g("TTTXX"):
         checks["bill_premium"] = {"bp": round((g("BILL-13W") - g("TTTXX")) * 100)}
+
+    # feed notes that depend on the assembled rows: a feed is only green when every instrument it should cover has a value
+    for f in feeds:
+        if f["name"] == "Merrill Yields at a Glance":
+            miss = [r["symbol"] for r in rows if r["category"] in ("fund", "deposit") and "merrill" not in r["yields"]]
+            if miss:
+                f["note"] += f" — not found on the sheet: {', '.join(miss)}"
+                f["ok"] = False
+        if f["name"] == "Treasury bill rates":
+            miss = [r["symbol"] for r in rows if r["category"] == "bill" and "treasury" not in r["yields"]]
+            if miss:
+                f["note"] += f" — no rate for {', '.join(miss)}"
+                f["ok"] = False
+
+    # a feed that failed or went stale is logged and alerted like any other change, not left to a banner alone
+    for f in feeds:
+        if not f["ok"]:
+            log_items.append({"kind": "data", "label": "Data", "text": f"{f['name']}: {f['note']}", "alert": True})
+    for b in banners:
+        if b.get("level") in ("amber", "red"):
+            log_items.append({"kind": "data", "label": "Data", "text": b["text"], "alert": True})
 
     # change log — every run today is compared with the last run of an EARLIER day, so a second run on the same day
     # rebuilds today's entry instead of wiping it
@@ -903,7 +1029,7 @@ def run():
         if checks["muni"] and pm:
             for k, lab in (("sc", "SC"), ("fl", "FL")):
                 if pm.get(k) and pm[k] != checks["muni"][k]:
-                    txt = f"Muni test ({lab}) flipped: {'FFTXX wins for sitting cash' if checks['muni'][k] == 'amber' else 'Treasury-only wins'} (ratio {checks['muni']['ratio']:.1%})"
+                    txt = f"Muni test ({lab}) flipped: {'FFTXX yields more after tax' if checks['muni'][k] == 'amber' else 'Treasury-only yields more after tax'} (ratio {checks['muni']['ratio']:.1%})"
                     log_items.append({"kind": "muni", "label": "Muni test", "text": txt, "alert": True})
     cut_now = {sym: c["time"] for sym, c in cutoffs.items() if c.get("time")}
     cut_base = (baseline or {}).get("cutoffs") or {i["symbol"]: i["cutoff_time"] for i in instruments if i.get("cutoff_time")}
@@ -932,21 +1058,8 @@ def run():
     changelog = [c for c in changelog if c["date"] >= cutoff_date]
     save(CHANGELOG, changelog)
 
-    # feed notes that depend on the assembled rows: a feed is only green when every instrument it should cover has a value
-    for f in feeds:
-        if f["name"] == "Merrill Yields at a Glance":
-            miss = [r["symbol"] for r in rows if r["category"] in ("fund", "deposit") and "merrill" not in r["yields"]]
-            if miss:
-                f["note"] += f" — not found on the sheet: {', '.join(miss)}"
-                f["ok"] = False
-        if f["name"] == "Treasury bill rates":
-            miss = [r["symbol"] for r in rows if r["category"] == "bill" and "treasury" not in r["yields"]]
-            if miss:
-                f["note"] += f" — no rate for {', '.join(miss)}"
-                f["ok"] = False
-
-    history = [h for h in load(HISTORY, []) if h.get("date") != iso(today)]
-    history.append({"date": iso(today), "gross": {r["symbol"]: r["gross"] for r in rows if r["gross"] is not None},
+    history = [h for h in hist if h.get("date") != iso(today)]
+    history.append({"date": iso(today), "deposit_basis": "simple", "gross": {r["symbol"]: r["gross"] for r in rows if r["gross"] is not None},
                     "picks": {e: {c: (p or {}).get("symbol") for c, p in cols.items()} for e, cols in picks.items()}})
     save(HISTORY, history[-520:])
     save(STATE, state)
@@ -959,10 +1072,12 @@ def run():
         "updated": now.strftime("%a %-m/%-d/%Y %-I:%M %p ET"), "run_date": iso(today), "first_run": baseline is None, "compared_with": (baseline or {}).get("date"), "dated_start": iso(start),
         "entities": [{"key": k, "name": n} for k, n in ENTITIES], "columns": [{"key": k, "name": n, "sub": sub} for k, n, sub in COLUMNS],
         "tax": tax, "individual": dict(individual, check=tax_check), "rows": rows, "ranking": ranking, "watch": cfg.get("watch", []), "checks": checks, "banners": banners, "feeds": feeds,
+        "hold": {"margin_bp": tax.get("pick_change_margin_bp", 0), "days": need, "days_any": need_any}, "gross_days": days,
         "merrill_recheck_days": MERRILL_RECHECK_DAYS, "merrill_checked": merrill_checked,
         "merrill_asof": merrill["asof"] if merrill else None, "treasury_asof": bills["asof"] if bills else None,
         "calendar": {"holidays": [h for h in cal_data["holidays"] if h["date"] >= iso(today - dt.timedelta(days=7))],
                      "early_closes": [e for e in cal_data["early_closes"] if e["date"] >= iso(today - dt.timedelta(days=7))], "upcoming": upcoming,
+                     "nyse_early": [e for e in nyse_early.values() if e["date"] >= iso(today)],
                      "fetched": cal_data.get("fetched")},
         "since_last_run": log_items, "changelog": changelog[:120],
     }
