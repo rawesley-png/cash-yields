@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-16",
+  "summary": "2 changes against the previous day's run",
+  "items": [
+   {
+    "kind": "pick",
+    "label": "Individual (default settings)",
+    "entity": "individual",
+    "column": "d52",
+    "old": "BILL-52W",
+    "new": "FFTXX",
+    "old_net": 2.9358,
+    "new_net": 2.9764,
+    "text": "Individual (default settings) · Dated, 52 weeks out: BILL-52W (2.94% net) → FFTXX (2.98% net)",
+    "alert": true
+   },
+   {
+    "kind": "early_close",
+    "label": "Calendar",
+    "text": "SIFMA early close (2:00 p.m. ET) on Thu 12/31 is now inside the next 10 business days (New Year’s Day 2026/2027)"
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "summary": "1 change against the previous day's run",
   "items": [
