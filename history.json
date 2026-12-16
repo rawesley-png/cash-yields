@@ -1637,11 +1637,11 @@
    "BIL": 3.98,
    "BILL-4W": 4.18,
    "BILL-6W": 4.22,
-   "BILL-8W": 4.28,
+   "BILL-8W": 4.29,
    "BILL-13W": 4.39,
-   "BILL-17W": 4.46,
+   "BILL-17W": 4.5,
    "BILL-26W": 4.59,
-   "BILL-52W": 4.66
+   "BILL-52W": 4.67
   },
   "picks": {
    "individual": {

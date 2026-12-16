@@ -59,7 +59,7 @@
     "old": "FFTXX",
     "new": "BILL-52W",
     "old_net": 2.8816,
-    "new_net": 2.7587,
+    "new_net": 2.7646,
     "text": "SC trust · Dated, 52 weeks out: FFTXX (2.88% net) → BILL-52W (2.76% net)",
     "alert": true
    },
@@ -95,7 +95,7 @@
     "old": "FFTXX",
     "new": "BILL-52W",
     "old_net": 3.04,
-    "new_net": 2.7587,
+    "new_net": 2.7646,
     "text": "FL trust · Dated, 52 weeks out: FFTXX (3.04% net) → BILL-52W (2.76% net)",
     "alert": true
    },
