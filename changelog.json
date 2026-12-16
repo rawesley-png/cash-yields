@@ -11,8 +11,8 @@
     "old": "FFTXX",
     "new": "FSIXX",
     "old_net": 2.8816,
-    "new_net": 2.3731,
-    "text": "Individual (default settings) · Next day, no date: FFTXX (2.88% net) → FSIXX (2.37% net)",
+    "new_net": 2.379,
+    "text": "Individual (default settings) · Next day, no date: FFTXX (2.88% net) → FSIXX (2.38% net)",
     "alert": true
    },
    {
@@ -35,8 +35,8 @@
     "old": "FFTXX",
     "new": "FSIXX",
     "old_net": 2.8816,
-    "new_net": 2.3731,
-    "text": "SC trust · Next day, no date: FFTXX (2.88% net) → FSIXX (2.37% net)",
+    "new_net": 2.379,
+    "text": "SC trust · Next day, no date: FFTXX (2.88% net) → FSIXX (2.38% net)",
     "alert": true
    },
    {
@@ -71,8 +71,8 @@
     "old": "FFTXX",
     "new": "FSIXX",
     "old_net": 3.04,
-    "new_net": 2.3739,
-    "text": "FL trust · Next day, no date: FFTXX (3.04% net) → FSIXX (2.37% net)",
+    "new_net": 2.3798,
+    "text": "FL trust · Next day, no date: FFTXX (3.04% net) → FSIXX (2.38% net)",
     "alert": true
    },
    {

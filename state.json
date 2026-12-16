@@ -1,30 +1,30 @@
 {
  "merrill": {
-  "asof": "2026-12-14",
-  "deposit_asof": "2026-12-14",
+  "asof": "2026-12-15",
+  "deposit_asof": "2026-12-15",
   "funds": {
    "TFFXX": {
-    "y": 3.94,
+    "y": 3.97,
     "name": "BlackRock Select Treasury Based Liquidity Fund – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "TFDXX": {
-    "y": 3.94,
+    "y": 3.96,
     "name": "BlackRock Liquidity Funds: FedFund – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "BUPXX": {
-    "y": 3.94,
+    "y": 3.96,
     "name": "BlackRock Liquidity Funds: FedFund – Premier Class",
     "eligibility": "IAP"
    },
    "TSTXX": {
-    "y": 3.97,
+    "y": 3.99,
     "name": "BlackRock Liquidity Funds: T-Fund – institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "BEMXX": {
-    "y": 3.97,
+    "y": 3.99,
     "name": "BlackRock Liquidity Funds: T-Fund – Premier Class",
     "eligibility": "IAP"
    },
@@ -34,32 +34,32 @@
     "eligibility": "Brokerage, IAP"
    },
    "GOTXX": {
-    "y": 3.92,
+    "y": 3.93,
     "name": "Federated Hermes Government Obligations Tax-Managed Fund – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "GOIXX": {
-    "y": 3.91,
+    "y": 3.93,
     "name": "Federated Hermes Government Obligations Fund – Institutional Class",
     "eligibility": "Brokerage"
    },
    "GOFXX": {
-    "y": 3.96,
+    "y": 3.98,
     "name": "Federated Hermes Government ObligationsFund – Premier Class",
     "eligibility": "IAP"
    },
    "GOVXX": {
-    "y": 3.96,
+    "y": 3.98,
     "name": "Federated Hermes Government Obligations Fund – Advisor Class",
     "eligibility": "IAP"
    },
    "TOIXX": {
-    "y": 3.93,
+    "y": 3.96,
     "name": "Federated Hermes Treasury Obligations Fund – Institutional Class",
     "eligibility": "Brokerage"
    },
    "TOPXX": {
-    "y": 3.98,
+    "y": 4.0,
     "name": "Federated Hermes Treasury Obligations Fund – Premier Class",
     "eligibility": "IAP"
    },
@@ -69,67 +69,67 @@
     "eligibility": "Brokerage"
    },
    "UTPXX": {
-    "y": 4.0,
+    "y": 4.01,
     "name": "Federated Hermes U.S. Treasury Cash Reserves – Premier Class",
     "eligibility": "IAP"
    },
    "FIGXX": {
-    "y": 3.97,
+    "y": 3.99,
     "name": "Fidelity Investments Money Market Government Portfolio – Class I",
     "eligibility": "Brokerage"
    },
    "FRGXX": {
-    "y": 4.01,
+    "y": 4.03,
     "name": "Fidelity Investments Money Market Government Portfolio – Institutional Class",
     "eligibility": "IAP"
    },
    "FISXX": {
-    "y": 4.0,
+    "y": 4.02,
     "name": "Fidelity Investments Money Market Treasury Portfolio – Class I",
     "eligibility": "Brokerage"
    },
    "FRBXX": {
-    "y": 4.04,
+    "y": 4.06,
     "name": "Fidelity Investments Money Market Treasury Portfolio – Institutional Class",
     "eligibility": "IAP"
    },
    "FSIXX": {
-    "y": 4.01,
+    "y": 4.02,
     "name": "Fidelity Investments Money Market Treasury Only Portfolio – Class I",
     "eligibility": "Brokerage"
    },
    "FRSXX": {
-    "y": 4.05,
+    "y": 4.06,
     "name": "Fidelity Investments Money Market Treasury Only Portfolio – Institutional Class I",
     "eligibility": "IAP"
    },
    "TMCXX": {
-    "y": 4.08,
+    "y": 4.11,
     "name": "BlackRock Liquidity Funds: TempCash Fund – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "POIXX": {
-    "y": 4.09,
+    "y": 4.12,
     "name": "Federated Hermes Institutional Prime Obligations Fund – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "MCSXX": {
-    "y": 2.96,
+    "y": 3.07,
     "name": "BlackRock Liquidity Funds: MuniCash – Institutional Class",
     "eligibility": "Brokerage, IAP"
    },
    "FFTXX": {
-    "y": 3.04,
+    "y": 3.14,
     "name": "Federated Hermes Institutional Tax-Free Cash Trust – Institutional Class",
     "eligibility": "Brokerage"
    },
    "FTFXX": {
-    "y": 3.09,
+    "y": 3.19,
     "name": "Federated Hermes Institutional Tax-Free Cash Trust – Premier Class",
     "eligibility": "IAP"
    },
    "BFRXX": {
-    "y": 3.54,
+    "y": 3.56,
     "name": "BlackRock Liquidity Funds: FedFund – Cash Reserve Class",
     "eligibility": "Sweep only"
    },
@@ -440,11 +440,11 @@
    "individual": {
     "same": {
      "symbol": "FSIXX",
-     "net": 2.3731
+     "net": 2.379
     },
     "next": {
      "symbol": "FSIXX",
-     "net": 2.3731
+     "net": 2.379
     },
     "d13": {
      "symbol": "BILL-13W",
@@ -458,11 +458,11 @@
    "sc_trust": {
     "same": {
      "symbol": "FSIXX",
-     "net": 2.3731
+     "net": 2.379
     },
     "next": {
      "symbol": "FSIXX",
-     "net": 2.3731
+     "net": 2.379
     },
     "d13": {
      "symbol": "BILL-13W",
@@ -476,11 +476,11 @@
    "fl_trust": {
     "same": {
      "symbol": "FSIXX",
-     "net": 2.3739
+     "net": 2.3798
     },
     "next": {
      "symbol": "FSIXX",
-     "net": 2.3739
+     "net": 2.3798
     },
     "d13": {
      "symbol": "BILL-13W",
@@ -494,11 +494,11 @@
    "foundation": {
     "same": {
      "symbol": "FSIXX",
-     "net": 3.9543
+     "net": 3.9641
     },
     "next": {
      "symbol": "FSIXX",
-     "net": 3.9543
+     "net": 3.9641
     },
     "d13": {
      "symbol": "BILL-13W",
