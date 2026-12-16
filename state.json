@@ -440,19 +440,19 @@
    "individual": {
     "same": {
      "symbol": "FSIXX",
-     "net": 2.5254
+     "net": 2.3731
     },
     "next": {
-     "symbol": "FFTXX",
-     "net": 2.9764
+     "symbol": "FSIXX",
+     "net": 2.3731
     },
     "d13": {
-     "symbol": "FFTXX",
-     "net": 2.9764
+     "symbol": "BILL-13W",
+     "net": 2.5989
     },
     "d52": {
-     "symbol": "FFTXX",
-     "net": 2.9764
+     "symbol": "BILL-52W",
+     "net": 2.7587
     }
    },
    "sc_trust": {
@@ -461,16 +461,16 @@
      "net": 2.3731
     },
     "next": {
-     "symbol": "FFTXX",
-     "net": 2.9764
+     "symbol": "FSIXX",
+     "net": 2.3731
     },
     "d13": {
-     "symbol": "FFTXX",
-     "net": 2.9764
+     "symbol": "BILL-13W",
+     "net": 2.5989
     },
     "d52": {
-     "symbol": "FFTXX",
-     "net": 2.9764
+     "symbol": "BILL-52W",
+     "net": 2.7587
     }
    },
    "fl_trust": {
@@ -479,16 +479,16 @@
      "net": 2.3739
     },
     "next": {
-     "symbol": "FFTXX",
-     "net": 3.14
+     "symbol": "FSIXX",
+     "net": 2.3739
     },
     "d13": {
-     "symbol": "FFTXX",
-     "net": 3.14
+     "symbol": "BILL-13W",
+     "net": 2.5989
     },
     "d52": {
-     "symbol": "FFTXX",
-     "net": 3.14
+     "symbol": "BILL-52W",
+     "net": 2.7587
     }
    },
    "foundation": {
@@ -501,8 +501,8 @@
      "net": 3.9543
     },
     "d13": {
-     "symbol": "BILL-8W",
-     "net": 4.2205
+     "symbol": "BILL-13W",
+     "net": 4.329
     },
     "d52": {
      "symbol": "BILL-52W",
@@ -529,8 +529,7 @@
    "BEMXX": "17:00",
    "BUPXX": "17:00",
    "SGOV": "16:00",
-   "BIL": "16:00",
-   "USFR": "16:00"
+   "BIL": "16:00"
   },
   "early_seen": [
    "2026-12-24",

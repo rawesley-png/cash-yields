@@ -1,5 +1,5 @@
 {
- "updated": "Wed 12/16/2026 12:59 AM ET",
+ "updated": "Wed 12/16/2026 1:48 AM ET",
  "run_date": "2026-12-16",
  "first_run": false,
  "compared_with": "2026-12-15",
@@ -47,9 +47,27 @@
   "foundation_excise": 0.0139,
   "foundation_excise_note": "§4940; tax-exempt municipal interest is excluded from the excise base (Form 990-PF instructions, Part I col. (b), lines 3–4)",
   "max_risk_tier_recommended": 3,
+  "muni_recommended": {
+   "individual": false,
+   "sc_trust": false,
+   "fl_trust": false,
+   "foundation": false
+  },
+  "muni_recommended_note": "Municipal funds are tier 4: floating share price and mandatory liquidity fees, like prime funds. Set a tab to true to let them be Recommended there anyway.",
+  "pick_change_margin_bp": 5,
+  "pick_change_days": 3,
+  "pick_change_days_any_lead": 10,
+  "pick_change_note": "Same-day and Next-day picks move to another instrument only after it has been the top yield, after tax, by pick_change_margin_bp or more on pick_change_days business days running, or by any amount on pick_change_days_any_lead days running.",
+  "deposit_compounding_per_year": 12,
+  "deposit_compounding_note": "Deposit rates are published as APYs; they are converted to a simple annual rate so they compare with 7-day fund yields. Monthly compounding is assumed.",
   "iap_accounts": false,
-  "preferred_deposit_tier": null,
-  "preferred_deposit_tier_note": "Set to the tier one account's own Preferred Deposit balance qualifies for (PD-100M, PD-10M, PD-5M, PD-2.5M or PD-<2.5M) to make it eligible for Recommended; null keeps every tier in the ranked list only",
+  "preferred_deposit_tiers": {
+   "individual": null,
+   "sc_trust": null,
+   "fl_trust": null,
+   "foundation": null
+  },
+  "preferred_deposit_tiers_note": "Per tab: the tier that one account's own Preferred Deposit balance qualifies for (PD-100M, PD-10M, PD-5M, PD-2.5M or PD-<2.5M). Only that tier can be Recommended on that tab; null keeps every tier in the ranked list only.",
   "individual_active_years": [
    2027
   ],
@@ -59,7 +77,7 @@
    "status": "married_filing_jointly",
    "fed_rate": 0.37,
    "sc_rate": 0.0521,
-   "niit": false,
+   "niit": true,
    "sciad_phaseout": false
   },
   "individual_note": "Tax tables for the Individual tab live in config/individual/<year>.json. A year is offered on the page only when listed in individual_active_years; add a new year's file, verify it against the sources it names, then list it here. individual_defaults is the profile the page opens with and the one the change log and alerts follow."
@@ -239,7 +257,7 @@
    "status": "married_filing_jointly",
    "fed_rate": 0.37,
    "sc_rate": 0.0521,
-   "niit": false,
+   "niit": true,
    "sciad_phaseout": false
   },
   "check": {
@@ -291,6 +309,8 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -319,8 +339,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5917871194000001,
+    "sc_trust": 0.5917871194000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.5254,
+    "individual": 2.3731,
     "sc_trust": 2.3731,
     "fl_trust": 2.3739,
     "foundation": 3.9543
@@ -329,7 +355,12 @@
     "cutoff": "11:45 a.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 11:45 a.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -354,6 +385,8 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -389,8 +422,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5894992000000001,
+    "sc_trust": 0.5894992000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.4849,
+    "individual": 2.3344,
     "sc_trust": 2.3344,
     "fl_trust": 2.3443,
     "foundation": 3.905
@@ -399,7 +438,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -424,6 +468,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -459,8 +505,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5920000000000001,
+    "sc_trust": 0.5920000000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.4948,
+    "individual": 2.3443,
     "sc_trust": 2.3443,
     "fl_trust": 2.3443,
     "foundation": 3.905
@@ -469,7 +521,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -494,6 +551,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -522,8 +581,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.58679,
+    "sc_trust": 0.58679,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.4492,
+    "individual": 2.3002,
     "sc_trust": 2.3002,
     "fl_trust": 2.3206,
     "foundation": 3.8655
@@ -532,7 +597,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -557,6 +627,8 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -592,8 +664,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5661427700000001,
+    "sc_trust": 0.5661427700000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.4105,
+    "individual": 2.2589,
     "sc_trust": 2.2589,
     "fl_trust": 2.3621,
     "foundation": 3.9345
@@ -602,7 +680,12 @@
     "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 4:00 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "next"
    ]
@@ -626,6 +709,8 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -654,8 +739,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5714361821000001,
+    "sc_trust": 0.5714361821000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.4377,
+    "individual": 2.2857,
     "sc_trust": 2.2857,
     "fl_trust": 2.368,
     "foundation": 3.9444
@@ -664,7 +755,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -689,6 +785,8 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -717,8 +815,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5877590600000001,
+    "sc_trust": 0.5877590600000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.4655,
+    "individual": 2.3158,
     "sc_trust": 2.3158,
     "fl_trust": 2.3325,
     "foundation": 3.8852
@@ -727,7 +831,12 @@
     "cutoff": "2:30 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 2:30 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "next"
    ]
@@ -751,6 +860,8 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -786,8 +897,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5677839200000001,
+    "sc_trust": 0.5677839200000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3989,
+    "individual": 2.2484,
     "sc_trust": 2.2484,
     "fl_trust": 2.3443,
     "foundation": 3.905
@@ -796,7 +913,12 @@
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 5:00 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -821,6 +943,8 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -849,8 +973,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5660059554000001,
+    "sc_trust": 0.5660059554000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3979,
+    "individual": 2.247,
     "sc_trust": 2.247,
     "fl_trust": 2.3502,
     "foundation": 3.9148
@@ -859,7 +989,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -884,6 +1019,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -912,8 +1049,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.55032,
+    "sc_trust": 0.55032,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3121,
+    "individual": 2.1628,
     "sc_trust": 2.1628,
     "fl_trust": 2.3266,
     "foundation": 3.8754
@@ -922,7 +1065,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -947,6 +1095,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -975,8 +1125,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5607400000000001,
+    "sc_trust": 0.5607400000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3411,
+    "individual": 2.1925,
     "sc_trust": 2.1925,
     "fl_trust": 2.3147,
     "foundation": 3.8557
@@ -985,7 +1141,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -1010,6 +1171,8 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -1045,8 +1208,14 @@
    "caveat": "Prime fund: floating NAV, liquidity fees possible — above the recommended risk tier.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5404783100000001,
+    "sc_trust": 0.5404783100000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3775,
+    "individual": 2.2214,
     "sc_trust": 2.2214,
     "fl_trust": 2.4331,
     "foundation": 4.0529
@@ -1055,7 +1224,12 @@
     "cutoff": "3:00 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 3:00 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "next"
    ]
@@ -1079,6 +1253,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -1107,8 +1283,14 @@
    "caveat": "Prime fund: floating NAV, liquidity fees possible — above the recommended risk tier.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3636,
+    "individual": 2.2082,
     "sc_trust": 2.2082,
     "fl_trust": 2.4213,
     "foundation": 4.0331
@@ -1117,7 +1299,12 @@
     "cutoff": "3:00 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 3:00 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "next"
    ]
@@ -1128,7 +1315,7 @@
    "category": "fund",
    "type": "Municipal (federally exempt)",
    "availability": "Brokerage",
-   "risk_tier": 3,
+   "risk_tier": 4,
    "fed_taxable_share": 0.0,
    "sc_taxable_share": 1.0,
    "same_day": false,
@@ -1141,6 +1328,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
@@ -1173,9 +1362,15 @@
     "verified": "2026-12-16"
    },
    "fund_same_day": false,
-   "caveat": "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber.",
+   "caveat": "Municipal fund: floating share price and mandatory liquidity fees, like a prime fund — tier 4. Its yield resets weekly and swings; check AMT paper.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.9479,
+    "sc_trust": 0.9479,
+    "fl_trust": 1.0,
+    "foundation": 1.0
+   },
    "net": {
     "individual": 2.9764,
     "sc_trust": 2.9764,
@@ -1186,10 +1381,18 @@
     "cutoff": "1:00 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 1:00 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "next"
-   ]
+   ],
+   "dated_scale": 0.7896641574985523,
+   "dated_gross": 2.48,
+   "dated_days": 22
   },
   {
    "symbol": "MCSXX",
@@ -1197,7 +1400,7 @@
    "category": "fund",
    "type": "Municipal (federally exempt)",
    "availability": "Brokerage",
-   "risk_tier": 3,
+   "risk_tier": 4,
    "fed_taxable_share": 0.0,
    "sc_taxable_share": 1.0,
    "same_day": false,
@@ -1210,6 +1413,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
@@ -1242,9 +1447,15 @@
     "verified": "2026-12-16"
    },
    "fund_same_day": false,
-   "caveat": "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber.",
+   "caveat": "Municipal fund: floating share price and mandatory liquidity fees, like a prime fund — tier 4. Its yield resets weekly and swings; check AMT paper.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.9479,
+    "sc_trust": 0.9479,
+    "fl_trust": 1.0,
+    "foundation": 1.0
+   },
    "net": {
     "individual": 2.9101,
     "sc_trust": 2.9101,
@@ -1255,10 +1466,18 @@
     "cutoff": "1:00 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 1:00 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "next"
-   ]
+   ],
+   "dated_scale": 0.7899022801302933,
+   "dated_gross": 2.43,
+   "dated_days": 22
   },
   {
    "symbol": "FRSXX",
@@ -1279,6 +1498,8 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": true,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1307,8 +1528,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.5917871194000001,
+    "sc_trust": 0.5917871194000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.5506,
+    "individual": 2.3967,
     "sc_trust": 2.3967,
     "fl_trust": 2.3976,
     "foundation": 3.9937
@@ -1317,7 +1544,12 @@
     "cutoff": "11:45 a.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 11:45 a.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -1342,6 +1574,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1377,8 +1611,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.5920000000000001,
+    "sc_trust": 0.5920000000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.5263,
+    "individual": 2.3739,
     "sc_trust": 2.3739,
     "fl_trust": 2.3739,
     "foundation": 3.9543
@@ -1387,7 +1627,12 @@
     "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
     "cash": "today if ordered by 3:00 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -1399,7 +1644,7 @@
    "category": "fund",
    "type": "Municipal",
    "availability": "IAP only",
-   "risk_tier": 3,
+   "risk_tier": 4,
    "fed_taxable_share": 0.0,
    "sc_taxable_share": 1.0,
    "same_day": false,
@@ -1412,6 +1657,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1444,9 +1691,15 @@
     "verified": "2026-12-16"
    },
    "fund_same_day": false,
-   "caveat": "Municipal fund: floating NAV, fees possible, check AMT paper; only wins when the muni test is amber.",
+   "caveat": "Municipal fund: floating share price and mandatory liquidity fees, like a prime fund — tier 4. Its yield resets weekly and swings; check AMT paper.",
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.9479,
+    "sc_trust": 0.9479,
+    "fl_trust": 1.0,
+    "foundation": 1.0
+   },
    "net": {
     "individual": 3.0238,
     "sc_trust": 3.0238,
@@ -1457,10 +1710,18 @@
     "cutoff": "1:00 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 1:00 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "next"
-   ]
+   ],
+   "dated_scale": 0.79296095753776,
+   "dated_gross": 2.53,
+   "dated_days": 22
   },
   {
    "symbol": "FRBXX",
@@ -1481,6 +1742,8 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": true,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1509,8 +1772,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.5714361821000001,
+    "sc_trust": 0.5714361821000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.4621,
+    "individual": 2.3086,
     "sc_trust": 2.3086,
     "fl_trust": 2.3917,
     "foundation": 3.9838
@@ -1519,7 +1788,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -1544,6 +1818,8 @@
    "sc_share_source": "Fidelity 2025 percentage of income from U.S. Government securities — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": true,
+   "merrill_min_initial": 1,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1572,8 +1848,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.5660059554000001,
+    "sc_trust": 0.5660059554000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.4221,
+    "individual": 2.2697,
     "sc_trust": 2.2697,
     "fl_trust": 2.3739,
     "foundation": 3.9543
@@ -1582,7 +1864,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -1607,6 +1894,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1635,8 +1924,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.55032,
+    "sc_trust": 0.55032,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3415,
+    "individual": 2.1903,
     "sc_trust": 2.1903,
     "fl_trust": 2.3562,
     "foundation": 3.9247
@@ -1645,7 +1940,12 @@
     "cutoff": "not verified — ask Merrill",
     "cash": "same day only if Merrill confirms the cutoff; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -1670,6 +1970,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1698,8 +2000,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.5607400000000001,
+    "sc_trust": 0.5607400000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.371,
+    "individual": 2.2205,
     "sc_trust": 2.2205,
     "fl_trust": 2.3443,
     "foundation": 3.905
@@ -1708,7 +2016,12 @@
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 1:45 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -1733,6 +2046,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1761,8 +2076,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.5607400000000001,
+    "sc_trust": 0.5607400000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.371,
+    "individual": 2.2205,
     "sc_trust": 2.2205,
     "fl_trust": 2.3443,
     "foundation": 3.905
@@ -1771,7 +2092,12 @@
     "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 4:00 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "next"
    ]
@@ -1795,6 +2121,8 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1825,8 +2153,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.5661427700000001,
+    "sc_trust": 0.5661427700000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3984,
+    "individual": 2.2476,
     "sc_trust": 2.2476,
     "fl_trust": 2.3502,
     "foundation": 3.9148
@@ -1835,7 +2169,12 @@
     "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 4:00 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "next"
    ]
@@ -1859,6 +2198,8 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_account_types": "Retail/Retirement",
    "merrill_advisory_only": true,
+   "merrill_min_initial": 1000,
+   "merrill_min_subsequent": 0,
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
@@ -1889,8 +2230,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.5677839200000001,
+    "sc_trust": 0.5677839200000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3868,
+    "individual": 2.2371,
     "sc_trust": 2.2371,
     "fl_trust": 2.3325,
     "foundation": 3.8852
@@ -1899,7 +2246,12 @@
     "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
     "cash": "Thu 12/17 if ordered by 4:00 p.m. ET; otherwise Fri 12/18"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "next"
    ]
@@ -1923,6 +2275,8 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "merrill_eligibility": "Sweep only",
    "yields": {
     "merrill": {
@@ -1951,8 +2305,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "TMA sweep only — bank-trustee / retirement accounts; never ranked",
+   "factor": {
+    "individual": 0.5894992000000001,
+    "sc_trust": 0.5894992000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.2339,
+    "individual": 2.0986,
     "sc_trust": 2.0986,
     "fl_trust": 2.1075,
     "foundation": 3.5105
@@ -1961,7 +2321,12 @@
     "cutoff": "automatic sweep",
     "cash": "same day (sweep)"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -1986,6 +2351,8 @@
    "sc_share_source": "BlackRock Liquidity Funds 2025 tax letter (income from Federal Obligations) — prior-year proxy",
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "merrill_eligibility": "Sweep only",
    "yields": {
     "merrill": {
@@ -2014,8 +2381,14 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "TMA sweep only — bank-trustee / retirement accounts; never ranked",
+   "factor": {
+    "individual": 0.5677839200000001,
+    "sc_trust": 0.5677839200000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.1445,
+    "individual": 2.01,
     "sc_trust": 2.01,
     "fl_trust": 2.0957,
     "foundation": 3.4908
@@ -2024,7 +2397,12 @@
     "cutoff": "automatic sweep",
     "cash": "same day (sweep)"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -2049,16 +2427,19 @@
    "sc_share_source": null,
    "merrill_account_types": "Retail",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000,
    "yields": {
     "merrill": {
-     "y": 4.18,
+     "y": 4.1,
+     "apy": 4.18,
      "asof": "2026-12-14",
-     "source": "Merrill Yields at a Glance (APY)"
+     "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
-   "gross": 4.18,
+   "gross": 4.1,
    "gross_asof": "2026-12-14",
-   "gross_source": "Merrill Yields at a Glance (APY)",
+   "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
     "time": null,
@@ -2073,20 +2454,31 @@
     "refreshed_today": null
    },
    "fund_same_day": false,
-   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
+   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless it is set as this tab's Preferred Deposit tier.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.4156,
-    "sc_trust": 2.2568,
-    "fl_trust": 2.4746,
-    "foundation": 4.1219
+    "individual": 2.2136,
+    "sc_trust": 2.2136,
+    "fl_trust": 2.4272,
+    "foundation": 4.043
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 5:00 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -2111,16 +2503,19 @@
    "sc_share_source": null,
    "merrill_account_types": "Retail",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000,
    "yields": {
     "merrill": {
-     "y": 4.13,
+     "y": 4.05,
+     "apy": 4.13,
      "asof": "2026-12-14",
-     "source": "Merrill Yields at a Glance (APY)"
+     "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
-   "gross": 4.13,
+   "gross": 4.05,
    "gross_asof": "2026-12-14",
-   "gross_source": "Merrill Yields at a Glance (APY)",
+   "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
     "time": null,
@@ -2135,20 +2530,31 @@
     "refreshed_today": null
    },
    "fund_same_day": false,
-   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
+   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless it is set as this tab's Preferred Deposit tier.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.3867,
-    "sc_trust": 2.2298,
-    "fl_trust": 2.445,
-    "foundation": 4.0726
+    "individual": 2.1866,
+    "sc_trust": 2.1866,
+    "fl_trust": 2.3976,
+    "foundation": 3.9937
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 5:00 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -2173,16 +2579,19 @@
    "sc_share_source": null,
    "merrill_account_types": "Retail",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000,
    "yields": {
     "merrill": {
-     "y": 3.87,
+     "y": 3.8,
+     "apy": 3.87,
      "asof": "2026-12-14",
-     "source": "Merrill Yields at a Glance (APY)"
+     "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
-   "gross": 3.87,
+   "gross": 3.8,
    "gross_asof": "2026-12-14",
-   "gross_source": "Merrill Yields at a Glance (APY)",
+   "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
     "time": null,
@@ -2197,20 +2606,31 @@
     "refreshed_today": null
    },
    "fund_same_day": false,
-   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
+   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless it is set as this tab's Preferred Deposit tier.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.2365,
-    "sc_trust": 2.0894,
-    "fl_trust": 2.291,
-    "foundation": 3.8162
+    "individual": 2.0516,
+    "sc_trust": 2.0516,
+    "fl_trust": 2.2496,
+    "foundation": 3.7472
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 5:00 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -2235,16 +2655,19 @@
    "sc_share_source": null,
    "merrill_account_types": "Retail",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000,
    "yields": {
     "merrill": {
-     "y": 3.77,
+     "y": 3.71,
+     "apy": 3.77,
      "asof": "2026-12-14",
-     "source": "Merrill Yields at a Glance (APY)"
+     "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
-   "gross": 3.77,
+   "gross": 3.71,
    "gross_asof": "2026-12-14",
-   "gross_source": "Merrill Yields at a Glance (APY)",
+   "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
     "time": null,
@@ -2259,20 +2682,31 @@
     "refreshed_today": null
    },
    "fund_same_day": false,
-   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
+   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless it is set as this tab's Preferred Deposit tier.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.1787,
-    "sc_trust": 2.0354,
-    "fl_trust": 2.2318,
-    "foundation": 3.7176
+    "individual": 2.003,
+    "sc_trust": 2.003,
+    "fl_trust": 2.1963,
+    "foundation": 3.6584
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 5:00 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -2297,16 +2731,19 @@
    "sc_share_source": null,
    "merrill_account_types": "Retail",
    "merrill_advisory_only": false,
+   "merrill_min_initial": 100000,
+   "merrill_min_subsequent": 1000,
    "yields": {
     "merrill": {
-     "y": 3.41,
+     "y": 3.36,
+     "apy": 3.41,
      "asof": "2026-12-14",
-     "source": "Merrill Yields at a Glance (APY)"
+     "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
-   "gross": 3.41,
+   "gross": 3.36,
    "gross_asof": "2026-12-14",
-   "gross_source": "Merrill Yields at a Glance (APY)",
+   "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
     "time": null,
@@ -2321,20 +2758,31 @@
     "refreshed_today": null
    },
    "fund_same_day": false,
-   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless set as preferred_deposit_tier.",
+   "caveat": "Rate applies only to an account whose own balance is in this tier; FDIC to $250,000. Not eligible for Recommended unless it is set as this tab's Preferred Deposit tier.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 1.9706,
-    "sc_trust": 1.8411,
-    "fl_trust": 2.0187,
-    "foundation": 3.3626
+    "individual": 1.8141,
+    "sc_trust": 1.8141,
+    "fl_trust": 1.9891,
+    "foundation": 3.3133
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
     "cash": "today if ordered by 5:00 p.m. ET; otherwise Thu 12/17"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -2359,16 +2807,19 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "yields": {
     "merrill": {
-     "y": 2.09,
+     "y": 2.07,
+     "apy": 2.09,
      "asof": "2026-12-14",
-     "source": "Merrill Yields at a Glance (APY)"
+     "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
-   "gross": 2.09,
+   "gross": 2.07,
    "gross_asof": "2026-12-14",
-   "gross_source": "Merrill Yields at a Glance (APY)",
+   "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
     "time": null,
@@ -2386,17 +2837,28 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 1.2078,
-    "sc_trust": 1.1284,
-    "fl_trust": 1.2373,
-    "foundation": 2.0609
+    "individual": 1.1176,
+    "sc_trust": 1.1176,
+    "fl_trust": 1.2254,
+    "foundation": 2.0412
    },
    "timing": {
     "cutoff": "by instruction",
     "cash": "posts Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "next"
    ]
@@ -2420,16 +2882,19 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "yields": {
     "merrill": {
      "y": 0.01,
+     "apy": 0.01,
      "asof": "2026-12-14",
-     "source": "Merrill Yields at a Glance (APY)"
+     "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 0.01,
    "gross_asof": "2026-12-14",
-   "gross_source": "Merrill Yields at a Glance (APY)",
+   "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
     "time": null,
@@ -2447,8 +2912,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 0.0058,
+    "individual": 0.0054,
     "sc_trust": 0.0054,
     "fl_trust": 0.0059,
     "foundation": 0.0099
@@ -2457,7 +2928,12 @@
     "cutoff": "automatic sweep",
     "cash": "same day (sweep)"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -2482,16 +2958,19 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "yields": {
     "merrill": {
      "y": 0.15,
+     "apy": 0.15,
      "asof": "2026-12-14",
-     "source": "Merrill Yields at a Glance (APY)"
+     "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 0.15,
    "gross_asof": "2026-12-14",
-   "gross_source": "Merrill Yields at a Glance (APY)",
+   "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
     "time": null,
@@ -2509,8 +2988,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 0.0867,
+    "individual": 0.081,
     "sc_trust": 0.081,
     "fl_trust": 0.0888,
     "foundation": 0.1479
@@ -2519,7 +3004,12 @@
     "cutoff": "automatic sweep",
     "cash": "same day (sweep)"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "same",
     "next"
@@ -2544,16 +3034,19 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "yields": {
     "merrill": {
-     "y": 3.56,
+     "y": 3.5,
+     "apy": 3.56,
      "asof": "2026-12-14",
-     "source": "Merrill Yields at a Glance (APY)"
+     "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
-   "gross": 3.56,
+   "gross": 3.5,
    "gross_asof": "2026-12-14",
-   "gross_source": "Merrill Yields at a Glance (APY)",
+   "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
     "time": null,
@@ -2571,17 +3064,28 @@
    "caveat": null,
    "status": "excluded",
    "status_note": "IAP only — advisory-program accounts (iap_accounts is off)",
+   "factor": {
+    "individual": 0.5399,
+    "sc_trust": 0.5399,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.0573,
-    "sc_trust": 1.922,
-    "fl_trust": 2.1075,
-    "foundation": 3.5105
+    "individual": 1.8897,
+    "sc_trust": 1.8897,
+    "fl_trust": 2.072,
+    "foundation": 3.4514
    },
    "timing": {
     "cutoff": "automatic sweep",
     "cash": "same day (sweep)"
    },
-   "can_recommend": false,
+   "rec": {
+    "individual": false,
+    "sc_trust": false,
+    "fl_trust": false,
+    "foundation": false
+   },
    "columns": [
     "same",
     "next"
@@ -2606,6 +3110,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "ytm": 4.23,
    "yields": {
     "sponsor": {
@@ -2634,8 +3140,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5909580000000001,
+    "sc_trust": 0.5909580000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.5033,
+    "individual": 2.352,
     "sc_trust": 2.352,
     "fl_trust": 2.3562,
     "foundation": 3.9247
@@ -2644,7 +3156,12 @@
     "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
     "cash": "T+1 = Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": [
     "next"
    ]
@@ -2668,6 +3185,8 @@
    "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "ytm": 4.21,
    "yields": {
     "sponsor": {
@@ -2696,8 +3215,14 @@
    "caveat": null,
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5909580000000001,
+    "sc_trust": 0.5909580000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.5033,
+    "individual": 2.352,
     "sc_trust": 2.352,
     "fl_trust": 2.3562,
     "foundation": 3.9247
@@ -2706,62 +3231,12 @@
     "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
     "cash": "T+1 = Thu 12/17"
    },
-   "can_recommend": true,
-   "columns": [
-    "next"
-   ]
-  },
-  {
-   "symbol": "USFR",
-   "name": "WisdomTree Floating Rate Treasury Fund",
-   "category": "etf",
-   "type": "Treasury bill ETF",
-   "availability": "Brokerage",
-   "risk_tier": 1,
-   "fed_taxable_share": 1.0,
-   "sc_taxable_share": 0.02,
-   "same_day": false,
-   "cutoff_buy": "Market hours 9:30 a.m.–4:00 p.m. ET",
-   "cutoff_sell": "Market hours 9:30 a.m.–4:00 p.m. ET",
-   "nav_strike": "—",
-   "settlement_note": "Trade any time during market hours (9:30–4:00 ET); cash T+1; price moves a few cents through the month as income accrues and is distributed; bid/ask ~0.01%.",
-   "term_weeks": null,
-   "expense_ratio": 0.15,
-   "sc_share_source": "build-brief estimate — not verified against a sponsor tax letter",
-   "merrill_account_types": null,
-   "merrill_advisory_only": null,
-   "yields": {},
-   "gross": null,
-   "gross_asof": null,
-   "gross_source": null,
-   "stale": false,
-   "cutoff": {
-    "time": "16:00",
-    "merrill_time": null,
-    "merrill_verified": null,
-    "merrill_settlement": null,
-    "merrill_stale": false,
-    "buy": null,
-    "sell": null,
-    "early_time": null,
-    "source": "config (not verified)",
-    "refreshed_today": null
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
    },
-   "fund_same_day": false,
-   "caveat": null,
-   "status": "no_data",
-   "status_note": "no data — no yield fetched; not ranked",
-   "net": {
-    "individual": null,
-    "sc_trust": null,
-    "fl_trust": null,
-    "foundation": null
-   },
-   "timing": {
-    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
-    "cash": "T+1 = Thu 12/17"
-   },
-   "can_recommend": false,
    "columns": [
     "next"
    ]
@@ -2785,6 +3260,8 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "bill_maturity": "2027-01-12",
    "bill_cusip": "912797WP8",
    "auctions": [
@@ -2825,8 +3302,14 @@
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5920000000000001,
+    "sc_trust": 0.5920000000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.6334,
+    "individual": 2.4746,
     "sc_trust": 2.4746,
     "fl_trust": 2.4746,
     "foundation": 4.1219
@@ -2835,7 +3318,12 @@
     "cutoff": "next auction closes Thu 12/17 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
     "cash": "auction settles Tue 12/22; secondary bought today settles T+1 = Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": []
   },
   {
@@ -2857,6 +3345,8 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "bill_maturity": "2027-01-28",
    "bill_cusip": "912797VU8",
    "auctions": [
@@ -2897,8 +3387,14 @@
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5920000000000001,
+    "sc_trust": 0.5920000000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.6586,
+    "individual": 2.4982,
     "sc_trust": 2.4982,
     "fl_trust": 2.4982,
     "foundation": 4.1613
@@ -2907,7 +3403,12 @@
     "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
     "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": []
   },
   {
@@ -2929,6 +3430,8 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "bill_maturity": "2027-02-09",
    "bill_cusip": "912797WY9",
    "auctions": [
@@ -2969,8 +3472,14 @@
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5920000000000001,
+    "sc_trust": 0.5920000000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.6964,
+    "individual": 2.5338,
     "sc_trust": 2.5338,
     "fl_trust": 2.5338,
     "foundation": 4.2205
@@ -2979,7 +3488,12 @@
     "cutoff": "next auction closes Thu 12/17 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
     "cash": "auction settles Tue 12/22; secondary bought today settles T+1 = Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": []
   },
   {
@@ -3001,6 +3515,8 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "bill_maturity": "2027-03-18",
    "bill_cusip": "912797UD7",
    "auctions": [
@@ -3041,8 +3557,14 @@
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5920000000000001,
+    "sc_trust": 0.5920000000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.7657,
+    "individual": 2.5989,
     "sc_trust": 2.5989,
     "fl_trust": 2.5989,
     "foundation": 4.329
@@ -3051,7 +3573,12 @@
     "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
     "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": []
   },
   {
@@ -3073,6 +3600,8 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "bill_maturity": "2027-04-13",
    "bill_cusip": "912797XR3",
    "auctions": [
@@ -3113,8 +3642,14 @@
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5920000000000001,
+    "sc_trust": 0.5920000000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.8098,
+    "individual": 2.6403,
     "sc_trust": 2.6403,
     "fl_trust": 2.6403,
     "foundation": 4.398
@@ -3123,7 +3658,12 @@
     "cutoff": "next auction closes Wed 12/16 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
     "cash": "auction settles Tue 12/22; secondary bought today settles T+1 = Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": []
   },
   {
@@ -3145,6 +3685,8 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "bill_maturity": "2027-06-17",
    "bill_cusip": "912797XM4",
    "auctions": [
@@ -3185,8 +3727,14 @@
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5920000000000001,
+    "sc_trust": 0.5920000000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.8917,
+    "individual": 2.7173,
     "sc_trust": 2.7173,
     "fl_trust": 2.7173,
     "foundation": 4.5262
@@ -3195,7 +3743,12 @@
     "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
     "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": []
   },
   {
@@ -3217,6 +3770,8 @@
    "sc_share_source": null,
    "merrill_account_types": null,
    "merrill_advisory_only": null,
+   "merrill_min_initial": null,
+   "merrill_min_subsequent": null,
    "bill_maturity": "2027-11-26",
    "bill_cusip": "912797XC6",
    "auctions": [
@@ -3257,8 +3812,14 @@
    "caveat": "Indicative yield, not a purchase quote — price it with the desk.",
    "status": "ranked",
    "status_note": null,
+   "factor": {
+    "individual": 0.5920000000000001,
+    "sc_trust": 0.5920000000000001,
+    "fl_trust": 0.5920000000000001,
+    "foundation": 0.9861
+   },
    "net": {
-    "individual": 2.9358,
+    "individual": 2.7587,
     "sc_trust": 2.7587,
     "fl_trust": 2.7587,
     "foundation": 4.5952
@@ -3267,7 +3828,12 @@
     "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
     "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Thu 12/17"
    },
-   "can_recommend": true,
+   "rec": {
+    "individual": true,
+    "sc_trust": true,
+    "fl_trust": true,
+    "foundation": true
+   },
    "columns": []
   }
  ],
@@ -3275,8 +3841,8 @@
   "individual": {
    "order": [
     "FFTXX",
-    "BILL-52W",
     "MCSXX",
+    "BILL-52W",
     "BILL-26W",
     "BILL-17W",
     "BILL-13W",
@@ -3291,14 +3857,14 @@
     "TFFXX",
     "GOTXX",
     "FISXX",
-    "PD-100M",
     "TSTXX",
     "TFDXX",
     "FIGXX",
-    "PD-10M",
     "TMCXX",
     "POIXX",
+    "PD-100M",
     "GOIXX",
+    "PD-10M",
     "TOIXX",
     "PD-5M",
     "PD-2.5M",
@@ -3320,8 +3886,7 @@
     "BUPXX",
     "BTFXX",
     "BFRXX",
-    "MLBDP-5",
-    "USFR"
+    "MLBDP-5"
    ]
   },
   "sc_trust": {
@@ -3344,13 +3909,13 @@
     "GOTXX",
     "FISXX",
     "TSTXX",
-    "PD-100M",
     "TFDXX",
     "FIGXX",
-    "PD-10M",
     "TMCXX",
     "POIXX",
+    "PD-100M",
     "GOIXX",
+    "PD-10M",
     "TOIXX",
     "PD-5M",
     "PD-2.5M",
@@ -3372,8 +3937,7 @@
     "BUPXX",
     "BTFXX",
     "BFRXX",
-    "MLBDP-5",
-    "USFR"
+    "MLBDP-5"
    ]
   },
   "fl_trust": {
@@ -3387,10 +3951,10 @@
     "BILL-8W",
     "BILL-6W",
     "BILL-4W",
-    "PD-100M",
-    "PD-10M",
     "TMCXX",
+    "PD-100M",
     "POIXX",
+    "PD-10M",
     "FSIXX",
     "FISXX",
     "TSTXX",
@@ -3424,8 +3988,7 @@
     "BUPXX",
     "BTFXX",
     "BFRXX",
-    "MLBDP-5",
-    "USFR"
+    "MLBDP-5"
    ]
   },
   "foundation": {
@@ -3437,19 +4000,19 @@
     "BILL-8W",
     "BILL-6W",
     "BILL-4W",
-    "PD-100M",
-    "PD-10M",
     "TMCXX",
+    "PD-100M",
     "POIXX",
+    "PD-10M",
     "FSIXX",
     "FISXX",
     "TSTXX",
     "BIL",
     "SGOV",
-    "FIGXX",
     "TTTXX",
     "UTIXX",
     "TFDXX",
+    "FIGXX",
     "TFFXX",
     "TOIXX",
     "GOTXX",
@@ -3476,8 +4039,7 @@
     "BUPXX",
     "BTFXX",
     "BFRXX",
-    "MLBDP-5",
-    "USFR"
+    "MLBDP-5"
    ]
   }
  },
@@ -3496,6 +4058,11 @@
    "name": "Other Treasury-only institutional funds Merrill may hold at $1",
    "risk_tier": 1,
    "note": "JPMorgan 100% U.S. Treasury Securities, Goldman Financial Square Treasury Instruments, Dreyfus Treasury Securities Cash Management, Morgan Stanley ILF Treasury Securities — confirm tickers and availability with Merrill before adding; they occasionally out-yield TTTXX by a few bp."
+  },
+  {
+   "name": "USFR — WisdomTree Floating Rate Treasury ETF",
+   "risk_tier": 1,
+   "note": "No public yield feed, so it is not ranked. Floating-rate Treasury notes; trades in market hours, cash T+1."
   }
  ],
  "checks": {
@@ -3571,6 +4138,973 @@
    "ok": true,
    "asof": "2026-12-16",
    "note": "fetched today"
+  }
+ ],
+ "hold": {
+  "margin_bp": 5,
+  "days": 3,
+  "days_any": 10
+ },
+ "gross_days": [
+  {
+   "date": "2026-11-13",
+   "gross": {
+    "FSIXX": 3.87,
+    "TTTXX": 3.86,
+    "UTIXX": 3.84,
+    "GOTXX": 3.81,
+    "TSTXX": 3.81,
+    "FISXX": 3.82,
+    "TFFXX": 3.79,
+    "TFDXX": 3.79,
+    "FIGXX": 3.79,
+    "TOIXX": 3.76,
+    "GOIXX": 3.75,
+    "TMCXX": 3.95,
+    "POIXX": 3.94,
+    "FFTXX": 2.28,
+    "MCSXX": 2.17,
+    "FRSXX": 3.91,
+    "UTPXX": 3.88,
+    "FTFXX": 2.33,
+    "BTFXX": 3.46,
+    "BFRXX": 3.39,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.04,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.86,
+    "BIL": 3.87,
+    "BILL-4W": 4.02,
+    "BILL-6W": 4.08,
+    "BILL-8W": 4.16,
+    "BILL-13W": 4.23,
+    "BILL-17W": 4.34,
+    "BILL-26W": 4.47,
+    "BILL-52W": 4.63
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "gross": {
+    "FSIXX": 3.88,
+    "TTTXX": 3.87,
+    "UTIXX": 3.85,
+    "GOTXX": 3.81,
+    "TSTXX": 3.81,
+    "FISXX": 3.83,
+    "TFFXX": 3.8,
+    "TFDXX": 3.79,
+    "FIGXX": 3.79,
+    "TOIXX": 3.76,
+    "GOIXX": 3.75,
+    "TMCXX": 3.95,
+    "POIXX": 3.94,
+    "FFTXX": 2.47,
+    "MCSXX": 2.37,
+    "FRSXX": 3.92,
+    "UTPXX": 3.89,
+    "FTFXX": 2.52,
+    "BTFXX": 3.47,
+    "BFRXX": 3.39,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.04,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.86,
+    "BIL": 3.87,
+    "BILL-4W": 4.02,
+    "BILL-6W": 4.08,
+    "BILL-8W": 4.16,
+    "BILL-13W": 4.23,
+    "BILL-17W": 4.34,
+    "BILL-26W": 4.47,
+    "BILL-52W": 4.63
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "gross": {
+    "FSIXX": 3.88,
+    "TTTXX": 3.87,
+    "UTIXX": 3.85,
+    "GOTXX": 3.81,
+    "TSTXX": 3.81,
+    "FISXX": 3.83,
+    "TFFXX": 3.8,
+    "TFDXX": 3.8,
+    "FIGXX": 3.8,
+    "TOIXX": 3.77,
+    "GOIXX": 3.76,
+    "TMCXX": 3.95,
+    "POIXX": 3.95,
+    "FFTXX": 2.49,
+    "MCSXX": 2.43,
+    "FRSXX": 3.92,
+    "UTPXX": 3.89,
+    "FTFXX": 2.54,
+    "BTFXX": 3.47,
+    "BFRXX": 3.4,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.04,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.88,
+    "BIL": 3.88,
+    "BILL-4W": 3.99,
+    "BILL-6W": 4.14,
+    "BILL-8W": 4.15,
+    "BILL-13W": 4.25,
+    "BILL-17W": 4.32,
+    "BILL-26W": 4.45,
+    "BILL-52W": 4.57
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "gross": {
+    "FSIXX": 3.89,
+    "TTTXX": 3.87,
+    "UTIXX": 3.85,
+    "GOTXX": 3.82,
+    "TSTXX": 3.82,
+    "FISXX": 3.84,
+    "TFFXX": 3.81,
+    "TFDXX": 3.8,
+    "FIGXX": 3.81,
+    "TOIXX": 3.78,
+    "GOIXX": 3.76,
+    "TMCXX": 3.95,
+    "POIXX": 3.95,
+    "FFTXX": 2.48,
+    "MCSXX": 2.47,
+    "FRSXX": 3.93,
+    "UTPXX": 3.9,
+    "FTFXX": 2.53,
+    "BTFXX": 3.47,
+    "BFRXX": 3.4,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.04,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.88,
+    "BIL": 3.89,
+    "BILL-4W": 3.98,
+    "BILL-6W": 4.14,
+    "BILL-8W": 4.15,
+    "BILL-13W": 4.26,
+    "BILL-17W": 4.36,
+    "BILL-26W": 4.47,
+    "BILL-52W": 4.6
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "gross": {
+    "FSIXX": 3.89,
+    "TTTXX": 3.88,
+    "UTIXX": 3.86,
+    "GOTXX": 3.82,
+    "TSTXX": 3.82,
+    "FISXX": 3.85,
+    "TFFXX": 3.81,
+    "TFDXX": 3.8,
+    "FIGXX": 3.81,
+    "TOIXX": 3.78,
+    "GOIXX": 3.77,
+    "TMCXX": 3.95,
+    "POIXX": 3.95,
+    "FFTXX": 2.46,
+    "MCSXX": 2.5,
+    "FRSXX": 3.93,
+    "UTPXX": 3.9,
+    "FTFXX": 2.51,
+    "BTFXX": 3.48,
+    "BFRXX": 3.4,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.03,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.89,
+    "BIL": 3.89,
+    "BILL-4W": 4.12,
+    "BILL-6W": 4.16,
+    "BILL-8W": 4.19,
+    "BILL-13W": 4.26,
+    "BILL-17W": 4.36,
+    "BILL-26W": 4.47,
+    "BILL-52W": 4.6
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "gross": {
+    "FSIXX": 3.9,
+    "TTTXX": 3.88,
+    "UTIXX": 3.86,
+    "GOTXX": 3.82,
+    "TSTXX": 3.83,
+    "FISXX": 3.86,
+    "TFFXX": 3.81,
+    "TFDXX": 3.81,
+    "FIGXX": 3.82,
+    "TOIXX": 3.78,
+    "GOIXX": 3.77,
+    "TMCXX": 3.95,
+    "POIXX": 3.96,
+    "FFTXX": 2.44,
+    "MCSXX": 2.45,
+    "FRSXX": 3.94,
+    "UTPXX": 3.91,
+    "FTFXX": 2.49,
+    "BTFXX": 3.48,
+    "BFRXX": 3.41,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.03,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.89,
+    "BIL": 3.89,
+    "BILL-4W": 4.11,
+    "BILL-6W": 4.14,
+    "BILL-8W": 4.18,
+    "BILL-13W": 4.23,
+    "BILL-17W": 4.33,
+    "BILL-26W": 4.41,
+    "BILL-52W": 4.5
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "gross": {
+    "FSIXX": 3.91,
+    "TTTXX": 3.89,
+    "UTIXX": 3.88,
+    "GOTXX": 3.82,
+    "TSTXX": 3.84,
+    "FISXX": 3.86,
+    "TFFXX": 3.83,
+    "TFDXX": 3.81,
+    "FIGXX": 3.82,
+    "TOIXX": 3.79,
+    "GOIXX": 3.78,
+    "TMCXX": 3.95,
+    "POIXX": 3.96,
+    "FFTXX": 2.34,
+    "MCSXX": 2.36,
+    "FRSXX": 3.95,
+    "UTPXX": 3.92,
+    "FTFXX": 2.39,
+    "BTFXX": 3.49,
+    "BFRXX": 3.41,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.03,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.89,
+    "BIL": 3.9,
+    "BILL-4W": 4.11,
+    "BILL-6W": 4.15,
+    "BILL-8W": 4.19,
+    "BILL-13W": 4.28,
+    "BILL-17W": 4.36,
+    "BILL-26W": 4.49,
+    "BILL-52W": 4.55
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "gross": {
+    "FSIXX": 3.92,
+    "TTTXX": 3.89,
+    "UTIXX": 3.88,
+    "GOTXX": 3.83,
+    "TSTXX": 3.84,
+    "FISXX": 3.88,
+    "TFFXX": 3.83,
+    "TFDXX": 3.82,
+    "FIGXX": 3.84,
+    "TOIXX": 3.8,
+    "GOIXX": 3.78,
+    "TMCXX": 3.95,
+    "POIXX": 3.96,
+    "FFTXX": 2.33,
+    "MCSXX": 2.33,
+    "FRSXX": 3.96,
+    "UTPXX": 3.92,
+    "FTFXX": 2.38,
+    "BTFXX": 3.49,
+    "BFRXX": 3.42,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.03,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.9,
+    "BIL": 3.91,
+    "BILL-4W": 4.11,
+    "BILL-6W": 4.17,
+    "BILL-8W": 4.17,
+    "BILL-13W": 4.28,
+    "BILL-17W": 4.36,
+    "BILL-26W": 4.5,
+    "BILL-52W": 4.59
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "gross": {
+    "FSIXX": 3.93,
+    "TTTXX": 3.9,
+    "UTIXX": 3.88,
+    "GOTXX": 3.84,
+    "TSTXX": 3.85,
+    "FISXX": 3.88,
+    "TFFXX": 3.83,
+    "TFDXX": 3.82,
+    "FIGXX": 3.84,
+    "TOIXX": 3.8,
+    "GOIXX": 3.79,
+    "TMCXX": 3.95,
+    "POIXX": 3.97,
+    "FFTXX": 2.34,
+    "MCSXX": 2.31,
+    "FRSXX": 3.97,
+    "UTPXX": 3.93,
+    "FTFXX": 2.39,
+    "BTFXX": 3.5,
+    "BFRXX": 3.42,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.03,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.9,
+    "BIL": 3.91,
+    "BILL-4W": 4.19,
+    "BILL-6W": 4.17,
+    "BILL-8W": 4.2,
+    "BILL-13W": 4.26,
+    "BILL-17W": 4.38,
+    "BILL-26W": 4.48,
+    "BILL-52W": 4.56
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "gross": {
+    "FSIXX": 3.93,
+    "TTTXX": 3.9,
+    "UTIXX": 3.89,
+    "GOTXX": 3.84,
+    "TSTXX": 3.85,
+    "FISXX": 3.89,
+    "TFFXX": 3.84,
+    "TFDXX": 3.83,
+    "FIGXX": 3.85,
+    "TOIXX": 3.81,
+    "GOIXX": 3.79,
+    "TMCXX": 3.96,
+    "POIXX": 3.97,
+    "FFTXX": 2.34,
+    "MCSXX": 2.29,
+    "FRSXX": 3.97,
+    "UTPXX": 3.93,
+    "FTFXX": 2.39,
+    "BTFXX": 3.5,
+    "BFRXX": 3.43,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.03,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.91,
+    "BIL": 3.92,
+    "BILL-4W": 4.19,
+    "BILL-6W": 4.18,
+    "BILL-8W": 4.2,
+    "BILL-13W": 4.27,
+    "BILL-17W": 4.39,
+    "BILL-26W": 4.5,
+    "BILL-52W": 4.6
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "gross": {
+    "FSIXX": 3.94,
+    "TTTXX": 3.92,
+    "UTIXX": 3.91,
+    "GOTXX": 3.84,
+    "TSTXX": 3.88,
+    "FISXX": 3.9,
+    "TFFXX": 3.86,
+    "TFDXX": 3.85,
+    "FIGXX": 3.86,
+    "TOIXX": 3.81,
+    "GOIXX": 3.79,
+    "TMCXX": 3.98,
+    "POIXX": 3.97,
+    "FFTXX": 2.28,
+    "MCSXX": 2.24,
+    "FRSXX": 3.98,
+    "UTPXX": 3.96,
+    "FTFXX": 2.33,
+    "BTFXX": 3.51,
+    "BFRXX": 3.44,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.03,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.91,
+    "BIL": 3.93,
+    "BILL-4W": 4.19,
+    "BILL-6W": 4.17,
+    "BILL-8W": 4.2,
+    "BILL-13W": 4.31,
+    "BILL-17W": 4.4,
+    "BILL-26W": 4.52,
+    "BILL-52W": 4.64
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "gross": {
+    "FSIXX": 3.95,
+    "TTTXX": 3.92,
+    "UTIXX": 3.92,
+    "GOTXX": 3.86,
+    "TSTXX": 3.88,
+    "FISXX": 3.92,
+    "TFFXX": 3.88,
+    "TFDXX": 3.86,
+    "FIGXX": 3.89,
+    "TOIXX": 3.85,
+    "GOIXX": 3.83,
+    "TMCXX": 3.99,
+    "POIXX": 4.0,
+    "FFTXX": 2.25,
+    "MCSXX": 2.21,
+    "FRSXX": 3.99,
+    "UTPXX": 3.96,
+    "FTFXX": 2.3,
+    "BTFXX": 3.52,
+    "BFRXX": 3.46,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.03,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.92,
+    "BIL": 3.93,
+    "BILL-4W": 4.19,
+    "BILL-6W": 4.17,
+    "BILL-8W": 4.2,
+    "BILL-13W": 4.31,
+    "BILL-17W": 4.4,
+    "BILL-26W": 4.52,
+    "BILL-52W": 4.64
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "gross": {
+    "FSIXX": 3.95,
+    "TTTXX": 3.92,
+    "UTIXX": 3.92,
+    "GOTXX": 3.87,
+    "TSTXX": 3.89,
+    "FISXX": 3.92,
+    "TFFXX": 3.88,
+    "TFDXX": 3.86,
+    "FIGXX": 3.89,
+    "TOIXX": 3.86,
+    "GOIXX": 3.83,
+    "TMCXX": 3.99,
+    "POIXX": 4.01,
+    "FFTXX": 2.22,
+    "MCSXX": 2.19,
+    "FRSXX": 3.99,
+    "UTPXX": 3.97,
+    "FTFXX": 2.27,
+    "BTFXX": 3.52,
+    "BFRXX": 3.46,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.1,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.93,
+    "BIL": 3.95,
+    "BILL-4W": 4.19,
+    "BILL-6W": 4.17,
+    "BILL-8W": 4.2,
+    "BILL-13W": 4.31,
+    "BILL-17W": 4.4,
+    "BILL-26W": 4.52,
+    "BILL-52W": 4.64
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "gross": {
+    "FSIXX": 3.96,
+    "TTTXX": 3.92,
+    "UTIXX": 3.92,
+    "GOTXX": 3.87,
+    "TSTXX": 3.89,
+    "FISXX": 3.93,
+    "TFFXX": 3.88,
+    "TFDXX": 3.87,
+    "FIGXX": 3.9,
+    "TOIXX": 3.86,
+    "GOIXX": 3.83,
+    "TMCXX": 3.99,
+    "POIXX": 4.01,
+    "FFTXX": 2.22,
+    "MCSXX": 2.19,
+    "FRSXX": 4.0,
+    "UTPXX": 3.97,
+    "FTFXX": 2.27,
+    "BTFXX": 3.52,
+    "BFRXX": 3.47,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.1,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.94,
+    "BIL": 3.95,
+    "BILL-4W": 4.18,
+    "BILL-6W": 4.18,
+    "BILL-8W": 4.25,
+    "BILL-13W": 4.32,
+    "BILL-17W": 4.43,
+    "BILL-26W": 4.53,
+    "BILL-52W": 4.71
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "gross": {
+    "FSIXX": 3.96,
+    "TTTXX": 3.93,
+    "UTIXX": 3.93,
+    "GOTXX": 3.87,
+    "TSTXX": 3.88,
+    "FISXX": 3.93,
+    "TFFXX": 3.85,
+    "TFDXX": 3.85,
+    "FIGXX": 3.9,
+    "TOIXX": 3.86,
+    "GOIXX": 3.83,
+    "TMCXX": 3.99,
+    "POIXX": 4.01,
+    "FFTXX": 2.3,
+    "MCSXX": 2.2,
+    "FRSXX": 4.0,
+    "UTPXX": 3.98,
+    "FTFXX": 2.35,
+    "BTFXX": 3.53,
+    "BFRXX": 3.46,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.1,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.95,
+    "BIL": 3.95,
+    "BILL-4W": 4.17,
+    "BILL-6W": 4.17,
+    "BILL-8W": 4.26,
+    "BILL-13W": 4.37,
+    "BILL-17W": 4.43,
+    "BILL-26W": 4.55,
+    "BILL-52W": 4.68
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "gross": {
+    "FSIXX": 3.97,
+    "TTTXX": 3.93,
+    "UTIXX": 3.94,
+    "GOTXX": 3.87,
+    "TSTXX": 3.88,
+    "FISXX": 3.92,
+    "TFFXX": 3.83,
+    "TFDXX": 3.85,
+    "FIGXX": 3.89,
+    "TOIXX": 3.84,
+    "GOIXX": 3.81,
+    "TMCXX": 3.99,
+    "POIXX": 4.0,
+    "FFTXX": 2.34,
+    "MCSXX": 2.2,
+    "FRSXX": 4.01,
+    "UTPXX": 3.98,
+    "FTFXX": 2.39,
+    "BTFXX": 3.53,
+    "BFRXX": 3.45,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.1,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.95,
+    "BIL": 3.96,
+    "BILL-4W": 4.17,
+    "BILL-6W": 4.21,
+    "BILL-8W": 4.26,
+    "BILL-13W": 4.37,
+    "BILL-17W": 4.44,
+    "BILL-26W": 4.55,
+    "BILL-52W": 4.7
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "gross": {
+    "FSIXX": 3.98,
+    "TTTXX": 3.94,
+    "UTIXX": 3.94,
+    "GOTXX": 3.87,
+    "TSTXX": 3.87,
+    "FISXX": 3.92,
+    "TFFXX": 3.82,
+    "TFDXX": 3.84,
+    "FIGXX": 3.88,
+    "TOIXX": 3.83,
+    "GOIXX": 3.8,
+    "TMCXX": 3.98,
+    "POIXX": 3.99,
+    "FFTXX": 2.43,
+    "MCSXX": 2.31,
+    "FRSXX": 4.02,
+    "UTPXX": 3.98,
+    "FTFXX": 2.48,
+    "BTFXX": 3.54,
+    "BFRXX": 3.45,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.1,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.96,
+    "BIL": 3.96,
+    "BILL-4W": 4.17,
+    "BILL-6W": 4.23,
+    "BILL-8W": 4.24,
+    "BILL-13W": 4.37,
+    "BILL-17W": 4.46,
+    "BILL-26W": 4.56,
+    "BILL-52W": 4.7
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "gross": {
+    "FSIXX": 3.98,
+    "TTTXX": 3.95,
+    "UTIXX": 3.94,
+    "GOTXX": 3.87,
+    "TSTXX": 3.89,
+    "FISXX": 3.92,
+    "TFFXX": 3.82,
+    "TFDXX": 3.84,
+    "FIGXX": 3.88,
+    "TOIXX": 3.83,
+    "GOIXX": 3.8,
+    "TMCXX": 3.99,
+    "POIXX": 3.99,
+    "FFTXX": 2.54,
+    "MCSXX": 2.44,
+    "FRSXX": 4.02,
+    "UTPXX": 3.99,
+    "FTFXX": 2.59,
+    "BTFXX": 3.54,
+    "BFRXX": 3.45,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.1,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.97,
+    "BIL": 3.97,
+    "BILL-4W": 4.18,
+    "BILL-6W": 4.2,
+    "BILL-8W": 4.28,
+    "BILL-13W": 4.36,
+    "BILL-17W": 4.45,
+    "BILL-26W": 4.55,
+    "BILL-52W": 4.69
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "gross": {
+    "FSIXX": 3.99,
+    "TTTXX": 3.96,
+    "UTIXX": 3.95,
+    "GOTXX": 3.88,
+    "TSTXX": 3.94,
+    "FISXX": 3.93,
+    "TFFXX": 3.84,
+    "TFDXX": 3.91,
+    "FIGXX": 3.89,
+    "TOIXX": 3.84,
+    "GOIXX": 3.81,
+    "TMCXX": 4.05,
+    "POIXX": 4.0,
+    "FFTXX": 2.91,
+    "MCSXX": 2.83,
+    "FRSXX": 4.03,
+    "UTPXX": 4.0,
+    "FTFXX": 2.96,
+    "BTFXX": 3.55,
+    "BFRXX": 3.45,
+    "PD-100M": 3.85,
+    "PD-10M": 3.8,
+    "PD-5M": 3.55,
+    "PD-2.5M": 3.45,
+    "PD-<2.5M": 3.11,
+    "ISA": 2.07,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.3,
+    "SGOV": 3.97,
+    "BIL": 3.97,
+    "BILL-4W": 4.18,
+    "BILL-6W": 4.19,
+    "BILL-8W": 4.28,
+    "BILL-13W": 4.36,
+    "BILL-17W": 4.45,
+    "BILL-26W": 4.56,
+    "BILL-52W": 4.68
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "gross": {
+    "FSIXX": 4.0,
+    "TTTXX": 3.96,
+    "UTIXX": 3.95,
+    "GOTXX": 3.89,
+    "TSTXX": 3.94,
+    "FISXX": 3.95,
+    "TFFXX": 3.91,
+    "TFDXX": 3.91,
+    "FIGXX": 3.91,
+    "TOIXX": 3.87,
+    "GOIXX": 3.83,
+    "TMCXX": 4.05,
+    "POIXX": 4.02,
+    "FFTXX": 2.91,
+    "MCSXX": 2.83,
+    "FRSXX": 4.04,
+    "UTPXX": 4.0,
+    "FTFXX": 2.96,
+    "BTFXX": 3.56,
+    "BFRXX": 3.51,
+    "PD-100M": 4.1,
+    "PD-10M": 4.05,
+    "PD-5M": 3.8,
+    "PD-2.5M": 3.71,
+    "PD-<2.5M": 3.36,
+    "ISA": 2.07,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.5,
+    "SGOV": 3.97,
+    "BIL": 3.97,
+    "BILL-4W": 4.18,
+    "BILL-6W": 4.19,
+    "BILL-8W": 4.28,
+    "BILL-13W": 4.36,
+    "BILL-17W": 4.45,
+    "BILL-26W": 4.56,
+    "BILL-52W": 4.68
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "gross": {
+    "FSIXX": 4.01,
+    "TTTXX": 3.96,
+    "UTIXX": 3.96,
+    "GOTXX": 3.92,
+    "TSTXX": 3.97,
+    "FISXX": 4.0,
+    "TFFXX": 3.94,
+    "TFDXX": 3.94,
+    "FIGXX": 3.97,
+    "TOIXX": 3.93,
+    "GOIXX": 3.91,
+    "TMCXX": 4.08,
+    "POIXX": 4.09,
+    "FFTXX": 3.04,
+    "MCSXX": 2.96,
+    "FRSXX": 4.05,
+    "UTPXX": 4.0,
+    "FTFXX": 3.09,
+    "FRBXX": 4.04,
+    "FRGXX": 4.01,
+    "TOPXX": 3.98,
+    "GOFXX": 3.96,
+    "GOVXX": 3.96,
+    "BEMXX": 3.97,
+    "BUPXX": 3.94,
+    "BTFXX": 3.56,
+    "BFRXX": 3.54,
+    "PD-100M": 4.1,
+    "PD-10M": 4.05,
+    "PD-5M": 3.8,
+    "PD-2.5M": 3.71,
+    "PD-<2.5M": 3.36,
+    "ISA": 2.07,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.5,
+    "SGOV": 3.98,
+    "BIL": 3.98,
+    "BILL-4W": 4.18,
+    "BILL-6W": 4.22,
+    "BILL-8W": 4.28,
+    "BILL-13W": 4.39,
+    "BILL-17W": 4.46,
+    "BILL-26W": 4.59,
+    "BILL-52W": 4.66
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "gross": {
+    "FSIXX": 4.01,
+    "TTTXX": 3.96,
+    "UTIXX": 3.96,
+    "GOTXX": 3.92,
+    "TSTXX": 3.99,
+    "FISXX": 4.0,
+    "TFFXX": 3.94,
+    "TFDXX": 3.96,
+    "FIGXX": 3.97,
+    "TOIXX": 3.93,
+    "GOIXX": 3.91,
+    "TMCXX": 4.11,
+    "POIXX": 4.09,
+    "FFTXX": 3.14,
+    "MCSXX": 3.07,
+    "FRSXX": 4.05,
+    "UTPXX": 4.01,
+    "FTFXX": 3.19,
+    "FRBXX": 4.04,
+    "FRGXX": 4.01,
+    "TOPXX": 3.98,
+    "GOFXX": 3.96,
+    "GOVXX": 3.96,
+    "BEMXX": 3.97,
+    "BUPXX": 3.94,
+    "BTFXX": 3.56,
+    "BFRXX": 3.54,
+    "PD-100M": 4.1,
+    "PD-10M": 4.05,
+    "PD-5M": 3.8,
+    "PD-2.5M": 3.71,
+    "PD-<2.5M": 3.36,
+    "ISA": 2.07,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.5,
+    "SGOV": 3.98,
+    "BIL": 3.98,
+    "BILL-4W": 4.18,
+    "BILL-6W": 4.22,
+    "BILL-8W": 4.28,
+    "BILL-13W": 4.39,
+    "BILL-17W": 4.46,
+    "BILL-26W": 4.59,
+    "BILL-52W": 4.66
+   }
   }
  ],
  "merrill_recheck_days": 90,
@@ -3698,6 +5232,18 @@
     "time": "14:00"
    }
   ],
+  "nyse_early": [
+   {
+    "date": "2026-12-24",
+    "time": "13:00",
+    "name": "Christmas Eve"
+   },
+   {
+    "date": "2027-11-26",
+    "time": "13:00",
+    "name": "Day after Thanksgiving"
+   }
+  ],
   "fetched": "2026-12-11"
  },
  "since_last_run": [
@@ -3705,12 +5251,108 @@
    "kind": "pick",
    "label": "Individual (default settings)",
    "entity": "individual",
+   "column": "next",
+   "old": "FFTXX",
+   "new": "FSIXX",
+   "old_net": 2.8816,
+   "new_net": 2.3731,
+   "text": "Individual (default settings) · Next day, no date: FFTXX (2.88% net) → FSIXX (2.37% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "Individual (default settings)",
+   "entity": "individual",
+   "column": "d13",
+   "old": "FFTXX",
+   "new": "BILL-13W",
+   "old_net": 2.8816,
+   "new_net": 2.5989,
+   "text": "Individual (default settings) · Dated, 13 weeks out: FFTXX (2.88% net) → BILL-13W (2.60% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "SC trust",
+   "entity": "sc_trust",
+   "column": "next",
+   "old": "FFTXX",
+   "new": "FSIXX",
+   "old_net": 2.8816,
+   "new_net": 2.3731,
+   "text": "SC trust · Next day, no date: FFTXX (2.88% net) → FSIXX (2.37% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "SC trust",
+   "entity": "sc_trust",
+   "column": "d13",
+   "old": "FFTXX",
+   "new": "BILL-13W",
+   "old_net": 2.8816,
+   "new_net": 2.5989,
+   "text": "SC trust · Dated, 13 weeks out: FFTXX (2.88% net) → BILL-13W (2.60% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "SC trust",
+   "entity": "sc_trust",
    "column": "d52",
-   "old": "BILL-52W",
-   "new": "FFTXX",
-   "old_net": 2.9358,
-   "new_net": 2.9764,
-   "text": "Individual (default settings) · Dated, 52 weeks out: BILL-52W (2.94% net) → FFTXX (2.98% net)",
+   "old": "FFTXX",
+   "new": "BILL-52W",
+   "old_net": 2.8816,
+   "new_net": 2.7587,
+   "text": "SC trust · Dated, 52 weeks out: FFTXX (2.88% net) → BILL-52W (2.76% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "FL trust",
+   "entity": "fl_trust",
+   "column": "next",
+   "old": "FFTXX",
+   "new": "FSIXX",
+   "old_net": 3.04,
+   "new_net": 2.3739,
+   "text": "FL trust · Next day, no date: FFTXX (3.04% net) → FSIXX (2.37% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "FL trust",
+   "entity": "fl_trust",
+   "column": "d13",
+   "old": "FFTXX",
+   "new": "BILL-13W",
+   "old_net": 3.04,
+   "new_net": 2.5989,
+   "text": "FL trust · Dated, 13 weeks out: FFTXX (3.04% net) → BILL-13W (2.60% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "FL trust",
+   "entity": "fl_trust",
+   "column": "d52",
+   "old": "FFTXX",
+   "new": "BILL-52W",
+   "old_net": 3.04,
+   "new_net": 2.7587,
+   "text": "FL trust · Dated, 52 weeks out: FFTXX (3.04% net) → BILL-52W (2.76% net)",
+   "alert": true
+  },
+  {
+   "kind": "pick",
+   "label": "Foundation",
+   "entity": "foundation",
+   "column": "d13",
+   "old": "BILL-8W",
+   "new": "BILL-13W",
+   "old_net": 4.2205,
+   "new_net": 4.329,
+   "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.22% net) → BILL-13W (4.33% net)",
    "alert": true
   },
   {
@@ -3722,18 +5364,114 @@
  "changelog": [
   {
    "date": "2026-12-16",
-   "summary": "2 changes against the previous day's run",
+   "summary": "10 changes against the previous day's run",
    "items": [
     {
      "kind": "pick",
      "label": "Individual (default settings)",
      "entity": "individual",
+     "column": "next",
+     "old": "FFTXX",
+     "new": "FSIXX",
+     "old_net": 2.8816,
+     "new_net": 2.3731,
+     "text": "Individual (default settings) · Next day, no date: FFTXX (2.88% net) → FSIXX (2.37% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "Individual (default settings)",
+     "entity": "individual",
+     "column": "d13",
+     "old": "FFTXX",
+     "new": "BILL-13W",
+     "old_net": 2.8816,
+     "new_net": 2.5989,
+     "text": "Individual (default settings) · Dated, 13 weeks out: FFTXX (2.88% net) → BILL-13W (2.60% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "SC trust",
+     "entity": "sc_trust",
+     "column": "next",
+     "old": "FFTXX",
+     "new": "FSIXX",
+     "old_net": 2.8816,
+     "new_net": 2.3731,
+     "text": "SC trust · Next day, no date: FFTXX (2.88% net) → FSIXX (2.37% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "SC trust",
+     "entity": "sc_trust",
+     "column": "d13",
+     "old": "FFTXX",
+     "new": "BILL-13W",
+     "old_net": 2.8816,
+     "new_net": 2.5989,
+     "text": "SC trust · Dated, 13 weeks out: FFTXX (2.88% net) → BILL-13W (2.60% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "SC trust",
+     "entity": "sc_trust",
      "column": "d52",
-     "old": "BILL-52W",
-     "new": "FFTXX",
-     "old_net": 2.9358,
-     "new_net": 2.9764,
-     "text": "Individual (default settings) · Dated, 52 weeks out: BILL-52W (2.94% net) → FFTXX (2.98% net)",
+     "old": "FFTXX",
+     "new": "BILL-52W",
+     "old_net": 2.8816,
+     "new_net": 2.7587,
+     "text": "SC trust · Dated, 52 weeks out: FFTXX (2.88% net) → BILL-52W (2.76% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "FL trust",
+     "entity": "fl_trust",
+     "column": "next",
+     "old": "FFTXX",
+     "new": "FSIXX",
+     "old_net": 3.04,
+     "new_net": 2.3739,
+     "text": "FL trust · Next day, no date: FFTXX (3.04% net) → FSIXX (2.37% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "FL trust",
+     "entity": "fl_trust",
+     "column": "d13",
+     "old": "FFTXX",
+     "new": "BILL-13W",
+     "old_net": 3.04,
+     "new_net": 2.5989,
+     "text": "FL trust · Dated, 13 weeks out: FFTXX (3.04% net) → BILL-13W (2.60% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "FL trust",
+     "entity": "fl_trust",
+     "column": "d52",
+     "old": "FFTXX",
+     "new": "BILL-52W",
+     "old_net": 3.04,
+     "new_net": 2.7587,
+     "text": "FL trust · Dated, 52 weeks out: FFTXX (3.04% net) → BILL-52W (2.76% net)",
+     "alert": true
+    },
+    {
+     "kind": "pick",
+     "label": "Foundation",
+     "entity": "foundation",
+     "column": "d13",
+     "old": "BILL-8W",
+     "new": "BILL-13W",
+     "old_net": 4.2205,
+     "new_net": 4.329,
+     "text": "Foundation · Dated, 13 weeks out: BILL-8W (4.22% net) → BILL-13W (4.33% net)",
      "alert": true
     },
     {
