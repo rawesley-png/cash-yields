@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/17/2026 7:13 AM ET",
+ "updated": "Thu 12/17/2026 2:05 PM ET",
  "run_date": "2026-12-17",
  "first_run": false,
  "compared_with": "2026-12-16",
@@ -3112,7 +3112,7 @@
    "merrill_advisory_only": null,
    "merrill_min_initial": null,
    "merrill_min_subsequent": null,
-   "ytm": 4.24,
+   "ytm": 4.23,
    "yields": {
     "sponsor": {
      "y": 3.98,
@@ -3191,12 +3191,12 @@
    "yields": {
     "sponsor": {
      "y": 3.98,
-     "asof": "2026-12-15",
+     "asof": "2026-12-16",
      "source": "State Street (30-day SEC yield)"
     }
    },
    "gross": 3.98,
-   "gross_asof": "2026-12-15",
+   "gross_asof": "2026-12-16",
    "gross_source": "State Street (30-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -3264,17 +3264,7 @@
    "merrill_min_subsequent": null,
    "bill_maturity": "2027-01-12",
    "bill_cusip": "912797WP8",
-   "auctions": [
-    {
-     "close_date": "2026-12-17",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-22",
-     "maturity": "2027-01-19",
-     "cusip": "912797WQ6",
-     "announced": "2026-12-15"
-    }
-   ],
+   "auctions": [],
    "yields": {
     "treasury": {
      "y": 4.18,
@@ -3315,8 +3305,8 @@
     "foundation": 4.1219
    },
    "timing": {
-    "cutoff": "next auction closes Thu 12/17 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Tue 12/22; secondary bought today settles T+1 = Fri 12/18"
+    "cutoff": "no auction announced; secondary: during trading hours",
+    "cash": "secondary bought today settles T+1 = Fri 12/18"
    },
    "rec": {
     "individual": true,
@@ -3351,11 +3341,11 @@
    "bill_cusip": "912797VU8",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-22",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-24",
-     "maturity": null,
+     "maturity": "2027-02-04",
      "cusip": "912797VV6",
      "announced": "2026-12-17"
     }
@@ -3400,8 +3390,8 @@
     "foundation": 4.1613
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Fri 12/18"
+    "cutoff": "next auction closes Tue 12/22 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 12/24; secondary bought today settles T+1 = Fri 12/18"
    },
    "rec": {
     "individual": true,
@@ -3434,17 +3424,7 @@
    "merrill_min_subsequent": null,
    "bill_maturity": "2027-02-09",
    "bill_cusip": "912797WY9",
-   "auctions": [
-    {
-     "close_date": "2026-12-17",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-22",
-     "maturity": "2027-02-16",
-     "cusip": "912797WZ6",
-     "announced": "2026-12-15"
-    }
-   ],
+   "auctions": [],
    "yields": {
     "treasury": {
      "y": 4.29,
@@ -3485,8 +3465,8 @@
     "foundation": 4.2304
    },
    "timing": {
-    "cutoff": "next auction closes Thu 12/17 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Tue 12/22; secondary bought today settles T+1 = Fri 12/18"
+    "cutoff": "no auction announced; secondary: during trading hours",
+    "cash": "secondary bought today settles T+1 = Fri 12/18"
    },
    "rec": {
     "individual": true,
@@ -3521,11 +3501,11 @@
    "bill_cusip": "912797UD7",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-21",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-24",
-     "maturity": null,
+     "maturity": "2027-03-25",
      "cusip": "912797WL7",
      "announced": "2026-12-17"
     }
@@ -3570,8 +3550,8 @@
     "foundation": 4.329
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Fri 12/18"
+    "cutoff": "next auction closes Mon 12/21 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 12/24; secondary bought today settles T+1 = Fri 12/18"
    },
    "rec": {
     "individual": true,
@@ -3681,11 +3661,11 @@
    "bill_cusip": "912797XM4",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-21",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-24",
-     "maturity": null,
+     "maturity": "2027-06-24",
      "cusip": "912797XN2",
      "announced": "2026-12-17"
     }
@@ -3730,8 +3710,8 @@
     "foundation": 4.5262
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Fri 12/18"
+    "cutoff": "next auction closes Mon 12/21 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 12/24; secondary bought today settles T+1 = Fri 12/18"
    },
    "rec": {
     "individual": true,
@@ -3766,11 +3746,11 @@
    "bill_cusip": "912797XC6",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2026-12-22",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-24",
-     "maturity": null,
+     "maturity": "2027-12-23",
      "cusip": "912797XL6",
      "announced": "2026-12-17"
     }
@@ -3815,8 +3795,8 @@
     "foundation": 4.6051
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/17; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/24; secondary bought today settles T+1 = Fri 12/18"
+    "cutoff": "next auction closes Tue 12/22 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 12/24; secondary bought today settles T+1 = Fri 12/18"
    },
    "rec": {
     "individual": true,

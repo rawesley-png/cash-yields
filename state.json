@@ -195,68 +195,46 @@
  "auctions": {
   "fetched": "2026-12-17",
   "by_term": {
-   "BILL-4W": [
-    {
-     "close_date": "2026-12-17",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-22",
-     "maturity": "2027-01-19",
-     "cusip": "912797WQ6",
-     "announced": "2026-12-15"
-    }
-   ],
-   "BILL-8W": [
-    {
-     "close_date": "2026-12-17",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-22",
-     "maturity": "2027-02-16",
-     "cusip": "912797WZ6",
-     "announced": "2026-12-15"
-    }
-   ],
    "BILL-13W": [
     {
-     "close_date": null,
+     "close_date": "2026-12-21",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-24",
-     "maturity": null,
+     "maturity": "2027-03-25",
      "cusip": "912797WL7",
      "announced": "2026-12-17"
     }
    ],
    "BILL-26W": [
     {
-     "close_date": null,
+     "close_date": "2026-12-21",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-24",
-     "maturity": null,
+     "maturity": "2027-06-24",
      "cusip": "912797XN2",
      "announced": "2026-12-17"
     }
    ],
    "BILL-52W": [
     {
-     "close_date": null,
+     "close_date": "2026-12-22",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-24",
-     "maturity": null,
+     "maturity": "2027-12-23",
      "cusip": "912797XL6",
      "announced": "2026-12-17"
     }
    ],
    "BILL-6W": [
     {
-     "close_date": null,
+     "close_date": "2026-12-22",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-24",
-     "maturity": null,
+     "maturity": "2027-02-04",
      "cusip": "912797VV6",
      "announced": "2026-12-17"
     }
@@ -323,11 +301,11 @@
    "asof": "2026-12-15",
    "source": "iShares (30-day SEC yield)",
    "fetched": "2026-12-17",
-   "ytm": 4.24
+   "ytm": 4.23
   },
   "BIL": {
    "y": 3.98,
-   "asof": "2026-12-15",
+   "asof": "2026-12-16",
    "source": "State Street (30-day SEC yield)",
    "fetched": "2026-12-17",
    "ytm": 4.21
