@@ -91,6 +91,46 @@
   {
    "date": "2027-12-24",
    "name": "Christmas Day"
+  },
+  {
+   "date": "2028-01-17",
+   "name": "Martin Luther King Day"
+  },
+  {
+   "date": "2028-02-21",
+   "name": "Presidents Day"
+  },
+  {
+   "date": "2028-04-14",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2028-05-29",
+   "name": "Memorial Day"
+  },
+  {
+   "date": "2028-06-19",
+   "name": "Juneteenth"
+  },
+  {
+   "date": "2028-07-04",
+   "name": "U.S. Independence Day"
+  },
+  {
+   "date": "2028-09-04",
+   "name": "Labor Day"
+  },
+  {
+   "date": "2028-10-09",
+   "name": "Columbus Day"
+  },
+  {
+   "date": "2028-11-23",
+   "name": "Thanksgiving Day/Labour Thanksgiving day"
+  },
+  {
+   "date": "2028-12-25",
+   "name": "Christmas Day"
   }
  ],
  "early_closes": [
@@ -158,8 +198,28 @@
    "date": "2027-12-31",
    "time": "14:00",
    "name": "New Year’s Day 2027/2028"
+  },
+  {
+   "date": "2028-04-13",
+   "time": "14:00",
+   "name": "Good Friday"
+  },
+  {
+   "date": "2028-05-26",
+   "time": "14:00",
+   "name": "Memorial Day"
+  },
+  {
+   "date": "2028-07-03",
+   "time": "14:00",
+   "name": "U.S. Independence Day"
+  },
+  {
+   "date": "2028-11-24",
+   "time": "14:00",
+   "name": "Thanksgiving Day"
   }
  ],
- "fetched": "2026-12-11",
+ "fetched": "2026-12-18",
  "source": "https://www.sifma.org/resources/general/holiday-schedule/"
 }
