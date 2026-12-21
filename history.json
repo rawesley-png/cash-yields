@@ -1865,14 +1865,14 @@
    "MLBDP-4": 0.15,
    "MLBDP-5": 3.5,
    "SGOV": 3.99,
-   "BIL": 3.98,
+   "BIL": 3.99,
    "BILL-4W": 4.2,
-   "BILL-6W": 4.21,
+   "BILL-6W": 4.22,
    "BILL-8W": 4.34,
-   "BILL-13W": 4.41,
-   "BILL-17W": 4.51,
-   "BILL-26W": 4.61,
-   "BILL-52W": 4.72
+   "BILL-13W": 4.45,
+   "BILL-17W": 4.52,
+   "BILL-26W": 4.67,
+   "BILL-52W": 4.75
   },
   "picks": {
    "individual": {
