@@ -1,9 +1,9 @@
 {
- "updated": "Mon 12/21/2026 5:07 PM ET",
- "run_date": "2026-12-21",
+ "updated": "Tue 12/22/2026 7:12 AM ET",
+ "run_date": "2026-12-22",
  "first_run": false,
- "compared_with": "2026-12-18",
- "dated_start": "2026-12-22",
+ "compared_with": "2026-12-21",
+ "dated_start": "2026-12-23",
  "entities": [
   {
    "key": "individual",
@@ -261,7 +261,7 @@
    "sciad_phaseout": false
   },
   "check": {
-   "date": "2026-12-15",
+   "date": "2026-12-22",
    "items": [
     {
      "year": "2027",
@@ -314,13 +314,13 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 4.03,
-     "asof": "2026-12-18",
+     "y": 4.04,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.03,
-   "gross_asof": "2026-12-18",
+   "gross": 4.04,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -346,14 +346,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3849,
-    "sc_trust": 2.3849,
-    "fl_trust": 2.3858,
-    "foundation": 3.974
+    "individual": 2.3908,
+    "sc_trust": 2.3908,
+    "fl_trust": 2.3917,
+    "foundation": 3.9838
    },
    "timing": {
     "cutoff": "11:45 a.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 11:45 a.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 11:45 a.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -390,18 +390,18 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 3.98,
-     "asof": "2026-12-18",
+     "y": 3.99,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.98,
-     "asof": "2026-12-18",
+     "y": 3.99,
+     "asof": "2026-12-21",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
-   "gross": 3.98,
-   "gross_asof": "2026-12-18",
+   "gross": 3.99,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -416,7 +416,7 @@
     "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": true,
    "caveat": null,
@@ -429,14 +429,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3462,
-    "sc_trust": 2.3462,
-    "fl_trust": 2.3562,
-    "foundation": 3.9247
+    "individual": 2.3521,
+    "sc_trust": 2.3521,
+    "fl_trust": 2.3621,
+    "foundation": 3.9345
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -473,19 +473,19 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 3.98,
-     "asof": "2026-12-18",
+     "y": 4.0,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
      "y": 4.0,
-     "asof": "2026-12-20",
+     "asof": "2026-12-21",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
    "gross": 4.0,
-   "gross_asof": "2026-12-20",
-   "gross_source": "Federated Hermes (7-day net yield)",
+   "gross_asof": "2026-12-21",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "15:00",
@@ -496,10 +496,10 @@
     "buy": "15:00",
     "sell": "15:00",
     "early_time": null,
-    "source": "Federated page 12/21/2026",
+    "source": "Federated page 12/22/2026",
     "refreshed_today": true,
     "t1_time": "16:00",
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": true,
    "caveat": null,
@@ -519,7 +519,7 @@
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -556,13 +556,13 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 3.97,
-     "asof": "2026-12-18",
+     "y": 3.99,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.97,
-   "gross_asof": "2026-12-18",
+   "gross": 3.99,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -588,14 +588,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3296,
-    "sc_trust": 2.3296,
-    "fl_trust": 2.3502,
-    "foundation": 3.9148
+    "individual": 2.3413,
+    "sc_trust": 2.3413,
+    "fl_trust": 2.3621,
+    "foundation": 3.9345
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -633,17 +633,17 @@
    "yields": {
     "merrill": {
      "y": 4.04,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
      "y": 4.04,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
    "gross": 4.04,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -658,7 +658,7 @@
     "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": true,
    "caveat": null,
@@ -678,7 +678,7 @@
    },
    "timing": {
     "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 4:00 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 4:00 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": true,
@@ -714,13 +714,13 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 4.04,
-     "asof": "2026-12-18",
+     "y": 4.06,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.04,
-   "gross_asof": "2026-12-18",
+   "gross": 4.06,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -746,14 +746,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3086,
-    "sc_trust": 2.3086,
-    "fl_trust": 2.3917,
-    "foundation": 3.9838
+    "individual": 2.32,
+    "sc_trust": 2.32,
+    "fl_trust": 2.4035,
+    "foundation": 4.0036
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -791,12 +791,12 @@
    "yields": {
     "merrill": {
      "y": 4.02,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
    "gross": 4.02,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -829,7 +829,7 @@
    },
    "timing": {
     "cutoff": "2:30 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 2:30 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 2:30 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": true,
@@ -865,18 +865,18 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 4.02,
-     "asof": "2026-12-18",
+     "y": 4.03,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 4.02,
-     "asof": "2026-12-18",
+     "y": 4.03,
+     "asof": "2026-12-21",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
-   "gross": 4.02,
-   "gross_asof": "2026-12-18",
+   "gross": 4.03,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -891,7 +891,7 @@
     "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": true,
    "caveat": null,
@@ -904,14 +904,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.2825,
-    "sc_trust": 2.2825,
-    "fl_trust": 2.3798,
-    "foundation": 3.9641
+    "individual": 2.2882,
+    "sc_trust": 2.2882,
+    "fl_trust": 2.3858,
+    "foundation": 3.974
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 5:00 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -948,13 +948,13 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 4.03,
-     "asof": "2026-12-18",
+     "y": 4.04,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.03,
-   "gross_asof": "2026-12-18",
+   "gross": 4.04,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -980,14 +980,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.281,
-    "sc_trust": 2.281,
-    "fl_trust": 2.3858,
-    "foundation": 3.974
+    "individual": 2.2867,
+    "sc_trust": 2.2867,
+    "fl_trust": 2.3917,
+    "foundation": 3.9838
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -1024,13 +1024,13 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 3.99,
-     "asof": "2026-12-18",
+     "y": 4.0,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.99,
-   "gross_asof": "2026-12-18",
+   "gross": 4.0,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -1056,14 +1056,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.1958,
-    "sc_trust": 2.1958,
-    "fl_trust": 2.3621,
-    "foundation": 3.9345
+    "individual": 2.2013,
+    "sc_trust": 2.2013,
+    "fl_trust": 2.368,
+    "foundation": 3.9444
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -1100,13 +1100,13 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 3.98,
-     "asof": "2026-12-18",
+     "y": 3.99,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.98,
-   "gross_asof": "2026-12-18",
+   "gross": 3.99,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -1132,14 +1132,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.2317,
-    "sc_trust": 2.2317,
-    "fl_trust": 2.3562,
-    "foundation": 3.9247
+    "individual": 2.2374,
+    "sc_trust": 2.2374,
+    "fl_trust": 2.3621,
+    "foundation": 3.9345
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -1177,17 +1177,17 @@
    "yields": {
     "merrill": {
      "y": 4.18,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
      "y": 4.18,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
    "gross": 4.18,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -1202,7 +1202,7 @@
     "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": true,
    "caveat": "Prime fund: floating NAV, liquidity fees possible — above the recommended risk tier.",
@@ -1222,7 +1222,7 @@
    },
    "timing": {
     "cutoff": "3:00 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 3:00 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 3:00 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": false,
@@ -1258,13 +1258,13 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 4.17,
-     "asof": "2026-12-18",
+     "y": 4.2,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.17,
-   "gross_asof": "2026-12-18",
+   "gross": 4.2,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -1290,14 +1290,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.2514,
-    "sc_trust": 2.2514,
-    "fl_trust": 2.4686,
-    "foundation": 4.112
+    "individual": 2.2676,
+    "sc_trust": 2.2676,
+    "fl_trust": 2.4864,
+    "foundation": 4.1416
    },
    "timing": {
     "cutoff": "3:00 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 3:00 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 3:00 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": false,
@@ -1333,19 +1333,19 @@
    "merrill_eligibility": "Brokerage",
    "yields": {
     "merrill": {
-     "y": 3.24,
-     "asof": "2026-12-18",
+     "y": 3.25,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.26,
-     "asof": "2026-12-20",
+     "y": 3.25,
+     "asof": "2026-12-21",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 3.26,
-   "gross_asof": "2026-12-20",
-   "gross_source": "Federated Hermes (7-day net yield)",
+   "gross": 3.25,
+   "gross_asof": "2026-12-21",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "13:00",
@@ -1356,10 +1356,10 @@
     "buy": "13:00",
     "sell": "13:00",
     "early_time": null,
-    "source": "Federated page 12/21/2026",
+    "source": "Federated page 12/22/2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": false,
    "caveat": "Municipal fund: floating share price and mandatory liquidity fees, like a prime fund — tier 4. Its yield resets weekly and swings; check AMT paper.",
@@ -1372,14 +1372,14 @@
     "foundation": 1.0
    },
    "net": {
-    "individual": 3.0902,
-    "sc_trust": 3.0902,
-    "fl_trust": 3.26,
-    "foundation": 3.26
+    "individual": 3.0807,
+    "sc_trust": 3.0807,
+    "fl_trust": 3.25,
+    "foundation": 3.25
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 1:00 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 1:00 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": false,
@@ -1390,8 +1390,8 @@
    "columns": [
     "next"
    ],
-   "dated_scale": 0.7946179587283881,
-   "dated_gross": 2.59,
+   "dated_scale": 0.8078321678321678,
+   "dated_gross": 2.63,
    "dated_days": 22
   },
   {
@@ -1418,18 +1418,18 @@
    "merrill_eligibility": "Brokerage, IAP",
    "yields": {
     "merrill": {
-     "y": 3.19,
-     "asof": "2026-12-18",
+     "y": 3.18,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.19,
-     "asof": "2026-12-18",
+     "y": 3.18,
+     "asof": "2026-12-21",
      "source": "BlackRock (7-day SEC yield)"
     }
    },
-   "gross": 3.19,
-   "gross_asof": "2026-12-18",
+   "gross": 3.18,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -1444,7 +1444,7 @@
     "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": false,
    "caveat": "Municipal fund: floating share price and mandatory liquidity fees, like a prime fund — tier 4. Its yield resets weekly and swings; check AMT paper.",
@@ -1457,14 +1457,14 @@
     "foundation": 1.0
    },
    "net": {
-    "individual": 3.0238,
-    "sc_trust": 3.0238,
-    "fl_trust": 3.19,
-    "foundation": 3.19
+    "individual": 3.0143,
+    "sc_trust": 3.0143,
+    "fl_trust": 3.18,
+    "foundation": 3.18
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 1:00 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 1:00 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": false,
@@ -1475,8 +1475,8 @@
    "columns": [
     "next"
    ],
-   "dated_scale": 0.7958107722998005,
-   "dated_gross": 2.54,
+   "dated_scale": 0.8084619782732989,
+   "dated_gross": 2.57,
    "dated_days": 22
   },
   {
@@ -1503,13 +1503,13 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 4.07,
-     "asof": "2026-12-18",
+     "y": 4.08,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.07,
-   "gross_asof": "2026-12-18",
+   "gross": 4.08,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -1535,14 +1535,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.4086,
-    "sc_trust": 2.4086,
-    "fl_trust": 2.4094,
-    "foundation": 4.0134
+    "individual": 2.4145,
+    "sc_trust": 2.4145,
+    "fl_trust": 2.4154,
+    "foundation": 4.0233
    },
    "timing": {
     "cutoff": "11:45 a.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 11:45 a.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 11:45 a.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -1579,19 +1579,19 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 4.03,
-     "asof": "2026-12-18",
+     "y": 4.05,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 4.04,
-     "asof": "2026-12-20",
+     "y": 4.05,
+     "asof": "2026-12-21",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 4.04,
-   "gross_asof": "2026-12-20",
-   "gross_source": "Federated Hermes (7-day net yield)",
+   "gross": 4.05,
+   "gross_asof": "2026-12-21",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "15:00",
@@ -1602,10 +1602,10 @@
     "buy": "15:00",
     "sell": "15:00",
     "early_time": null,
-    "source": "Federated page 12/21/2026",
+    "source": "Federated page 12/22/2026",
     "refreshed_today": true,
     "t1_time": "16:00",
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": true,
    "caveat": null,
@@ -1618,14 +1618,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3917,
-    "sc_trust": 2.3917,
-    "fl_trust": 2.3917,
-    "foundation": 3.9838
+    "individual": 2.3976,
+    "sc_trust": 2.3976,
+    "fl_trust": 2.3976,
+    "foundation": 3.9937
    },
    "timing": {
     "cutoff": "3:00 p.m. ET today (fund deadline; Merrill's own cutoff not verified)",
-    "cash": "today if ordered by 3:00 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 3:00 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -1662,19 +1662,19 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 3.29,
-     "asof": "2026-12-18",
+     "y": 3.3,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     },
     "sponsor": {
-     "y": 3.31,
-     "asof": "2026-12-20",
+     "y": 3.3,
+     "asof": "2026-12-21",
      "source": "Federated Hermes (7-day net yield)"
     }
    },
-   "gross": 3.31,
-   "gross_asof": "2026-12-20",
-   "gross_source": "Federated Hermes (7-day net yield)",
+   "gross": 3.3,
+   "gross_asof": "2026-12-21",
+   "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
     "time": "13:00",
@@ -1685,10 +1685,10 @@
     "buy": "13:00",
     "sell": "13:00",
     "early_time": null,
-    "source": "Federated page 12/21/2026",
+    "source": "Federated page 12/22/2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": false,
    "caveat": "Municipal fund: floating share price and mandatory liquidity fees, like a prime fund — tier 4. Its yield resets weekly and swings; check AMT paper.",
@@ -1701,14 +1701,14 @@
     "foundation": 1.0
    },
    "net": {
-    "individual": 3.1375,
-    "sc_trust": 3.1375,
-    "fl_trust": 3.31,
-    "foundation": 3.31
+    "individual": 3.1281,
+    "sc_trust": 3.1281,
+    "fl_trust": 3.3,
+    "foundation": 3.3
    },
    "timing": {
     "cutoff": "1:00 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 1:00 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 1:00 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": false,
@@ -1719,8 +1719,8 @@
    "columns": [
     "next"
    ],
-   "dated_scale": 0.7977204064817358,
-   "dated_gross": 2.64,
+   "dated_scale": 0.8107438016528926,
+   "dated_gross": 2.68,
    "dated_days": 22
   },
   {
@@ -1747,13 +1747,13 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 4.08,
-     "asof": "2026-12-18",
+     "y": 4.1,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.08,
-   "gross_asof": "2026-12-18",
+   "gross": 4.1,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -1779,14 +1779,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3315,
-    "sc_trust": 2.3315,
-    "fl_trust": 2.4154,
-    "foundation": 4.0233
+    "individual": 2.3429,
+    "sc_trust": 2.3429,
+    "fl_trust": 2.4272,
+    "foundation": 4.043
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -1823,13 +1823,13 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 4.07,
-     "asof": "2026-12-18",
+     "y": 4.08,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.07,
-   "gross_asof": "2026-12-18",
+   "gross": 4.08,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -1855,14 +1855,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3036,
-    "sc_trust": 2.3036,
-    "fl_trust": 2.4094,
-    "foundation": 4.0134
+    "individual": 2.3093,
+    "sc_trust": 2.3093,
+    "fl_trust": 2.4154,
+    "foundation": 4.0233
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -1899,13 +1899,13 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 4.04,
-     "asof": "2026-12-18",
+     "y": 4.05,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.04,
-   "gross_asof": "2026-12-18",
+   "gross": 4.05,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -1931,14 +1931,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.2233,
-    "sc_trust": 2.2233,
-    "fl_trust": 2.3917,
-    "foundation": 3.9838
+    "individual": 2.2288,
+    "sc_trust": 2.2288,
+    "fl_trust": 2.3976,
+    "foundation": 3.9937
    },
    "timing": {
     "cutoff": "not verified — ask Merrill",
-    "cash": "same day only if Merrill confirms the cutoff; otherwise Tue 12/22"
+    "cash": "same day only if Merrill confirms the cutoff; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -1975,13 +1975,13 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 4.03,
-     "asof": "2026-12-18",
+     "y": 4.04,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.03,
-   "gross_asof": "2026-12-18",
+   "gross": 4.04,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -2007,14 +2007,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.2598,
-    "sc_trust": 2.2598,
-    "fl_trust": 2.3858,
-    "foundation": 3.974
+    "individual": 2.2654,
+    "sc_trust": 2.2654,
+    "fl_trust": 2.3917,
+    "foundation": 3.9838
    },
    "timing": {
     "cutoff": "1:45 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 1:45 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 1:45 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -2051,13 +2051,13 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 4.03,
-     "asof": "2026-12-18",
+     "y": 4.04,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.03,
-   "gross_asof": "2026-12-18",
+   "gross": 4.04,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -2083,14 +2083,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.2598,
-    "sc_trust": 2.2598,
-    "fl_trust": 2.3858,
-    "foundation": 3.974
+    "individual": 2.2654,
+    "sc_trust": 2.2654,
+    "fl_trust": 2.3917,
+    "foundation": 3.9838
    },
    "timing": {
     "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 4:00 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 4:00 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": false,
@@ -2127,12 +2127,12 @@
    "yields": {
     "merrill": {
      "y": 4.04,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
    "gross": 4.04,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -2147,7 +2147,7 @@
     "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": true,
    "caveat": null,
@@ -2167,7 +2167,7 @@
    },
    "timing": {
     "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 4:00 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 4:00 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": false,
@@ -2203,13 +2203,13 @@
    "merrill_eligibility": "IAP",
    "yields": {
     "merrill": {
-     "y": 4.02,
-     "asof": "2026-12-18",
+     "y": 4.03,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 4.02,
-   "gross_asof": "2026-12-18",
+   "gross": 4.03,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -2224,7 +2224,7 @@
     "source": "BlackRock fact sheet Nov 2026",
     "refreshed_today": true,
     "t1_time": null,
-    "verified": "2026-12-21"
+    "verified": "2026-12-22"
    },
    "fund_same_day": true,
    "caveat": null,
@@ -2237,14 +2237,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.2825,
-    "sc_trust": 2.2825,
-    "fl_trust": 2.3798,
-    "foundation": 3.9641
+    "individual": 2.2882,
+    "sc_trust": 2.2882,
+    "fl_trust": 2.3858,
+    "foundation": 3.974
    },
    "timing": {
     "cutoff": "4:00 p.m. ET today (Merrill cutoff)",
-    "cash": "Tue 12/22 if ordered by 4:00 p.m. ET; otherwise Wed 12/23"
+    "cash": "Wed 12/23 if ordered by 4:00 p.m. ET; otherwise Thu 12/24"
    },
    "rec": {
     "individual": false,
@@ -2280,13 +2280,13 @@
    "merrill_eligibility": "Sweep only",
    "yields": {
     "merrill": {
-     "y": 3.58,
-     "asof": "2026-12-18",
+     "y": 3.59,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.58,
-   "gross_asof": "2026-12-18",
+   "gross": 3.59,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -2312,10 +2312,10 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.1104,
-    "sc_trust": 2.1104,
-    "fl_trust": 2.1194,
-    "foundation": 3.5302
+    "individual": 2.1163,
+    "sc_trust": 2.1163,
+    "fl_trust": 2.1253,
+    "foundation": 3.5401
    },
    "timing": {
     "cutoff": "automatic sweep",
@@ -2356,13 +2356,13 @@
    "merrill_eligibility": "Sweep only",
    "yields": {
     "merrill": {
-     "y": 3.62,
-     "asof": "2026-12-18",
+     "y": 3.63,
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (7-day yield)"
     }
    },
-   "gross": 3.62,
-   "gross_asof": "2026-12-18",
+   "gross": 3.63,
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (7-day yield)",
    "stale": false,
    "cutoff": {
@@ -2388,10 +2388,10 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.0554,
-    "sc_trust": 2.0554,
-    "fl_trust": 2.143,
-    "foundation": 3.5697
+    "individual": 2.0611,
+    "sc_trust": 2.0611,
+    "fl_trust": 2.149,
+    "foundation": 3.5795
    },
    "timing": {
     "cutoff": "automatic sweep",
@@ -2433,12 +2433,12 @@
     "merrill": {
      "y": 4.1,
      "apy": 4.18,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 4.1,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
@@ -2471,7 +2471,7 @@
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 5:00 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -2509,12 +2509,12 @@
     "merrill": {
      "y": 4.05,
      "apy": 4.13,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 4.05,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
@@ -2547,7 +2547,7 @@
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 5:00 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -2585,12 +2585,12 @@
     "merrill": {
      "y": 3.8,
      "apy": 3.87,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 3.8,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
@@ -2623,7 +2623,7 @@
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 5:00 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -2661,12 +2661,12 @@
     "merrill": {
      "y": 3.71,
      "apy": 3.77,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 3.71,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
@@ -2699,7 +2699,7 @@
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 5:00 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -2737,12 +2737,12 @@
     "merrill": {
      "y": 3.36,
      "apy": 3.41,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 3.36,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
@@ -2775,7 +2775,7 @@
    },
    "timing": {
     "cutoff": "5:00 p.m. ET today (Merrill cutoff)",
-    "cash": "today if ordered by 5:00 p.m. ET; otherwise Tue 12/22"
+    "cash": "today if ordered by 5:00 p.m. ET; otherwise Wed 12/23"
    },
    "rec": {
     "individual": false,
@@ -2813,12 +2813,12 @@
     "merrill": {
      "y": 2.19,
      "apy": 2.21,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 2.19,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
@@ -2851,7 +2851,7 @@
    },
    "timing": {
     "cutoff": "by instruction",
-    "cash": "posts Tue 12/22"
+    "cash": "posts Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -2888,12 +2888,12 @@
     "merrill": {
      "y": 0.01,
      "apy": 0.01,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 0.01,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
@@ -2964,12 +2964,12 @@
     "merrill": {
      "y": 0.15,
      "apy": 0.15,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 0.15,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
@@ -3040,12 +3040,12 @@
     "merrill": {
      "y": 3.5,
      "apy": 3.56,
-     "asof": "2026-12-18",
+     "asof": "2026-12-21",
      "source": "Merrill Yields at a Glance (APY, converted to a simple rate)"
     }
    },
    "gross": 3.5,
-   "gross_asof": "2026-12-18",
+   "gross_asof": "2026-12-21",
    "gross_source": "Merrill Yields at a Glance (APY, converted to a simple rate)",
    "stale": false,
    "cutoff": {
@@ -3115,13 +3115,13 @@
    "ytm": 4.26,
    "yields": {
     "sponsor": {
-     "y": 3.99,
-     "asof": "2026-12-17",
+     "y": 4.01,
+     "asof": "2026-12-18",
      "source": "iShares (30-day SEC yield)"
     }
    },
-   "gross": 3.99,
-   "gross_asof": "2026-12-17",
+   "gross": 4.01,
+   "gross_asof": "2026-12-18",
    "gross_source": "iShares (30-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -3147,14 +3147,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3579,
-    "sc_trust": 2.3579,
-    "fl_trust": 2.3621,
-    "foundation": 3.9345
+    "individual": 2.3697,
+    "sc_trust": 2.3697,
+    "fl_trust": 2.3739,
+    "foundation": 3.9543
    },
    "timing": {
-    "cutoff": "market closed — next session Tue 12/22 9:30 a.m. ET",
-    "cash": "T+1 = Wed 12/23 (traded Tue 12/22)"
+    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
+    "cash": "T+1 = Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -3228,8 +3228,8 @@
     "foundation": 3.9345
    },
    "timing": {
-    "cutoff": "market closed — next session Tue 12/22 9:30 a.m. ET",
-    "cash": "T+1 = Wed 12/23 (traded Tue 12/22)"
+    "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET",
+    "cash": "T+1 = Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -3316,7 +3316,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Tue 12/22; secondary: during trading hours",
-    "cash": "next auction settles Tue 12/29; secondary bought Tue 12/22 settles T+1 = Wed 12/23"
+    "cash": "next auction settles Tue 12/29; secondary bought today settles T+1 = Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -3410,7 +3410,7 @@
    },
    "timing": {
     "cutoff": "next auction closes Tue 12/22 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Thu 12/24; secondary bought Tue 12/22 settles T+1 = Wed 12/23"
+    "cash": "auction settles Thu 12/24; secondary bought today settles T+1 = Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -3495,7 +3495,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Tue 12/22; secondary: during trading hours",
-    "cash": "next auction settles Tue 12/29; secondary bought Tue 12/22 settles T+1 = Wed 12/23"
+    "cash": "next auction settles Tue 12/29; secondary bought today settles T+1 = Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -3580,7 +3580,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Wed 12/23; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/31; secondary bought Tue 12/22 settles T+1 = Wed 12/23"
+    "cash": "next auction settles Thu 12/31; secondary bought today settles T+1 = Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -3665,7 +3665,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Tue 12/22; secondary: during trading hours",
-    "cash": "next auction settles Tue 12/29; secondary bought Tue 12/22 settles T+1 = Wed 12/23"
+    "cash": "next auction settles Tue 12/29; secondary bought today settles T+1 = Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -3750,7 +3750,7 @@
    },
    "timing": {
     "cutoff": "next auction to be announced Wed 12/23; secondary: during trading hours",
-    "cash": "next auction settles Thu 12/31; secondary bought Tue 12/22 settles T+1 = Wed 12/23"
+    "cash": "next auction settles Thu 12/31; secondary bought today settles T+1 = Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -3835,7 +3835,7 @@
    },
    "timing": {
     "cutoff": "next auction closes Tue 12/22 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Thu 12/24; secondary bought Tue 12/22 settles T+1 = Wed 12/23"
+    "cash": "auction settles Thu 12/24; secondary bought today settles T+1 = Wed 12/23"
    },
    "rec": {
     "individual": true,
@@ -3860,17 +3860,17 @@
     "BILL-4W",
     "FSIXX",
     "UTIXX",
+    "SGOV",
     "TFFXX",
     "BIL",
-    "SGOV",
     "TTTXX",
     "GOTXX",
     "FISXX",
     "TSTXX",
     "TFDXX",
     "FIGXX",
-    "TMCXX",
     "POIXX",
+    "TMCXX",
     "GOIXX",
     "PD-100M",
     "TOIXX",
@@ -3911,17 +3911,17 @@
     "BILL-4W",
     "FSIXX",
     "UTIXX",
+    "SGOV",
     "TFFXX",
     "BIL",
-    "SGOV",
     "TTTXX",
     "GOTXX",
     "FISXX",
     "TSTXX",
     "TFDXX",
     "FIGXX",
-    "TMCXX",
     "POIXX",
+    "TMCXX",
     "GOIXX",
     "PD-100M",
     "TOIXX",
@@ -3959,24 +3959,24 @@
     "BILL-13W",
     "BILL-8W",
     "BILL-6W",
-    "BILL-4W",
     "POIXX",
+    "BILL-4W",
     "TMCXX",
     "PD-100M",
+    "FISXX",
     "PD-10M",
     "FSIXX",
     "TSTXX",
-    "FISXX",
+    "TFDXX",
     "FIGXX",
     "TFFXX",
-    "TFDXX",
     "UTIXX",
-    "TTTXX",
     "TOIXX",
-    "GOIXX",
-    "BIL",
     "SGOV",
+    "TTTXX",
+    "GOIXX",
     "GOTXX",
+    "BIL",
     "PD-5M",
     "PD-2.5M",
     "PD-<2.5M",
@@ -4008,24 +4008,24 @@
     "BILL-13W",
     "BILL-8W",
     "BILL-6W",
+    "POIXX",
     "BILL-4W",
     "TMCXX",
-    "POIXX",
     "PD-100M",
-    "PD-10M",
-    "TSTXX",
     "FISXX",
+    "PD-10M",
     "FSIXX",
+    "TSTXX",
     "FIGXX",
-    "TFFXX",
     "TFDXX",
+    "TFFXX",
+    "SGOV",
     "UTIXX",
     "TOIXX",
-    "BIL",
-    "SGOV",
     "TTTXX",
     "GOIXX",
     "GOTXX",
+    "BIL",
     "PD-5M",
     "PD-2.5M",
     "PD-<2.5M",
@@ -4076,20 +4076,20 @@
  ],
  "checks": {
   "muni": {
-   "ratio": 0.8191,
+   "ratio": 0.8145,
    "be_sc": 0.6245,
    "be_fl": 0.592,
-   "fftxx": 3.26,
-   "tttxx": 3.98,
+   "fftxx": 3.25,
+   "tttxx": 3.99,
    "sc": "amber",
    "fl": "amber"
   },
   "repo": {
-   "bp": 6,
+   "bp": 5,
    "status": "green"
   },
   "bill_premium": {
-   "bp": 47
+   "bp": 46
   }
  },
  "banners": [],
@@ -4103,7 +4103,7 @@
   {
    "name": "Merrill Yields at a Glance",
    "ok": true,
-   "asof": "2026-12-18",
+   "asof": "2026-12-21",
    "note": "fetched today"
   },
   {
@@ -4115,37 +4115,37 @@
   {
    "name": "TreasuryDirect auction calendar",
    "ok": true,
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "note": "fetched today"
   },
   {
    "name": "BlackRock daily yields",
    "ok": true,
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "note": "5 of 5 updated today"
   },
   {
    "name": "Federated Hermes daily yields",
    "ok": true,
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "note": "4 of 4 updated today"
   },
   {
    "name": "ETF sponsor pages",
    "ok": true,
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "note": "2 of 2 updated today"
   },
   {
    "name": "BlackRock fact sheets (cutoffs)",
    "ok": true,
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "note": "fetched today"
   },
   {
    "name": "Federated Hermes pages (cutoffs)",
    "ok": true,
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "note": "fetched today"
   }
  ],
@@ -5264,6 +5264,56 @@
     "BILL-26W": 4.67,
     "BILL-52W": 4.75
    }
+  },
+  {
+   "date": "2026-12-22",
+   "gross": {
+    "FSIXX": 4.04,
+    "TTTXX": 3.99,
+    "UTIXX": 4.0,
+    "GOTXX": 3.99,
+    "TSTXX": 4.04,
+    "FISXX": 4.06,
+    "TFFXX": 4.02,
+    "TFDXX": 4.03,
+    "FIGXX": 4.04,
+    "TOIXX": 4.0,
+    "GOIXX": 3.99,
+    "TMCXX": 4.18,
+    "POIXX": 4.2,
+    "FFTXX": 3.25,
+    "MCSXX": 3.18,
+    "FRSXX": 4.08,
+    "UTPXX": 4.05,
+    "FTFXX": 3.3,
+    "FRBXX": 4.1,
+    "FRGXX": 4.08,
+    "TOPXX": 4.05,
+    "GOFXX": 4.04,
+    "GOVXX": 4.04,
+    "BEMXX": 4.04,
+    "BUPXX": 4.03,
+    "BTFXX": 3.59,
+    "BFRXX": 3.63,
+    "PD-100M": 4.1,
+    "PD-10M": 4.05,
+    "PD-5M": 3.8,
+    "PD-2.5M": 3.71,
+    "PD-<2.5M": 3.36,
+    "ISA": 2.19,
+    "MLBDP-1": 0.01,
+    "MLBDP-4": 0.15,
+    "MLBDP-5": 3.5,
+    "SGOV": 4.01,
+    "BIL": 3.99,
+    "BILL-4W": 4.2,
+    "BILL-6W": 4.22,
+    "BILL-8W": 4.34,
+    "BILL-13W": 4.45,
+    "BILL-17W": 4.52,
+    "BILL-26W": 4.67,
+    "BILL-52W": 4.75
+   }
   }
  ],
  "merrill_recheck_days": 90,
@@ -5273,7 +5323,7 @@
   "count": 28,
   "stale": false
  },
- "merrill_asof": "2026-12-18",
+ "merrill_asof": "2026-12-21",
  "treasury_asof": "2026-12-21",
  "calendar": {
   "holidays": [
