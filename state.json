@@ -195,66 +195,35 @@
  "auctions": {
   "fetched": "2026-12-22",
   "by_term": {
-   "BILL-52W": [
-    {
-     "close_date": "2026-12-22",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-24",
-     "maturity": "2027-12-23",
-     "cusip": "912797XL6",
-     "announced": "2026-12-17"
-    }
-   ],
-   "BILL-6W": [
-    {
-     "close_date": "2026-12-22",
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-24",
-     "maturity": "2027-02-04",
-     "cusip": "912797VV6",
-     "announced": "2026-12-17"
-    },
-    {
-     "close_date": null,
-     "nc_time": "11:00",
-     "c_time": "11:30",
-     "issue": "2026-12-31",
-     "maturity": null,
-     "cusip": "912797WB9",
-     "announced": "2026-12-23"
-    }
-   ],
    "BILL-17W": [
     {
-     "close_date": null,
+     "close_date": "2026-12-23",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2026-12-29",
-     "maturity": null,
+     "maturity": "2027-04-27",
      "cusip": "912797XT9",
      "announced": "2026-12-22"
     }
    ],
    "BILL-4W": [
     {
-     "close_date": null,
-     "nc_time": "11:00",
-     "c_time": "11:30",
+     "close_date": "2026-12-24",
+     "nc_time": "09:30",
+     "c_time": "10:00",
      "issue": "2026-12-29",
-     "maturity": null,
+     "maturity": "2027-01-26",
      "cusip": "912797WR4",
      "announced": "2026-12-22"
     }
    ],
    "BILL-8W": [
     {
-     "close_date": null,
-     "nc_time": "11:00",
-     "c_time": "11:30",
+     "close_date": "2026-12-24",
+     "nc_time": "09:30",
+     "c_time": "10:00",
      "issue": "2026-12-29",
-     "maturity": null,
+     "maturity": "2027-02-23",
      "cusip": "912797XA0",
      "announced": "2026-12-22"
     }
@@ -278,6 +247,17 @@
      "issue": "2026-12-31",
      "maturity": null,
      "cusip": "912797XP7",
+     "announced": "2026-12-23"
+    }
+   ],
+   "BILL-6W": [
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2026-12-31",
+     "maturity": null,
+     "cusip": "912797WB9",
      "announced": "2026-12-23"
     }
    ]
@@ -339,15 +319,15 @@
    "fetched": "2026-12-22"
   },
   "SGOV": {
-   "y": 4.01,
-   "asof": "2026-12-18",
+   "y": 4.02,
+   "asof": "2026-12-21",
    "source": "iShares (30-day SEC yield)",
    "fetched": "2026-12-22",
-   "ytm": 4.26
+   "ytm": 4.28
   },
   "BIL": {
    "y": 3.99,
-   "asof": "2026-12-18",
+   "asof": "2026-12-21",
    "source": "State Street (30-day SEC yield)",
    "fetched": "2026-12-22",
    "ytm": 4.23
