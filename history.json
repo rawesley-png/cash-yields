@@ -2152,7 +2152,7 @@
    "FFTXX": 3.04,
    "MCSXX": 2.82,
    "FRSXX": 4.1,
-   "UTPXX": 4.09,
+   "UTPXX": 4.1,
    "FTFXX": 3.09,
    "FRBXX": 4.11,
    "FRGXX": 4.09,
@@ -2176,11 +2176,11 @@
    "BIL": 4.01,
    "BILL-4W": 4.23,
    "BILL-6W": 4.31,
-   "BILL-8W": 4.38,
-   "BILL-13W": 4.45,
-   "BILL-17W": 4.56,
-   "BILL-26W": 4.67,
-   "BILL-52W": 4.77
+   "BILL-8W": 4.37,
+   "BILL-13W": 4.47,
+   "BILL-17W": 4.55,
+   "BILL-26W": 4.68,
+   "BILL-52W": 4.75
   },
   "picks": {
    "individual": {
