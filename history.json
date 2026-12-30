@@ -2328,13 +2328,13 @@
    "MLBDP-5": 3.5,
    "SGOV": 4.04,
    "BIL": 4.01,
-   "BILL-4W": 4.2,
-   "BILL-6W": 4.32,
+   "BILL-4W": 4.18,
+   "BILL-6W": 4.31,
    "BILL-8W": 4.34,
-   "BILL-13W": 4.44,
-   "BILL-17W": 4.54,
-   "BILL-26W": 4.67,
-   "BILL-52W": 4.75
+   "BILL-13W": 4.43,
+   "BILL-17W": 4.56,
+   "BILL-26W": 4.66,
+   "BILL-52W": 4.73
   },
   "picks": {
    "individual": {
