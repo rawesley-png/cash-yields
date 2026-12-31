@@ -153,12 +153,12 @@
   "fetched": "2026-12-31"
  },
  "treasury": {
-  "asof": "2026-12-30",
+  "asof": "2026-12-31",
   "yields": {
    "BILL-4W": {
-    "y": 4.18,
-    "maturity": "2027-01-26",
-    "cusip": "912797WR4"
+    "y": 4.25,
+    "maturity": "2027-02-02",
+    "cusip": "912797WS2"
    },
    "BILL-6W": {
     "y": 4.31,
@@ -166,9 +166,9 @@
     "cusip": "912797WB9"
    },
    "BILL-8W": {
-    "y": 4.34,
-    "maturity": "2027-02-23",
-    "cusip": "912797XA0"
+    "y": 4.38,
+    "maturity": "2027-03-02",
+    "cusip": "912797XB8"
    },
    "BILL-13W": {
     "y": 4.43,
@@ -176,17 +176,17 @@
     "cusip": "912797WM5"
    },
    "BILL-17W": {
-    "y": 4.56,
+    "y": 4.57,
     "maturity": "2027-05-04",
     "cusip": "912797XU6"
    },
    "BILL-26W": {
-    "y": 4.66,
+    "y": 4.7,
     "maturity": "2027-07-01",
     "cusip": "912797XP7"
    },
    "BILL-52W": {
-    "y": 4.73,
+    "y": 4.82,
     "maturity": "2027-12-23",
     "cusip": "912797XL6"
    }
@@ -195,59 +195,97 @@
  "auctions": {
   "fetched": "2026-12-31",
   "by_term": {
-   "BILL-4W": [
-    {
-     "close_date": "2026-12-31",
-     "nc_time": "09:30",
-     "c_time": "10:00",
-     "issue": "2027-01-05",
-     "maturity": "2027-02-02",
-     "cusip": "912797WS2",
-     "announced": "2026-12-29"
-    }
-   ],
-   "BILL-8W": [
-    {
-     "close_date": "2026-12-31",
-     "nc_time": "09:30",
-     "c_time": "10:00",
-     "issue": "2027-01-05",
-     "maturity": "2027-03-02",
-     "cusip": "912797XB8",
-     "announced": "2026-12-29"
-    }
-   ],
    "BILL-13W": [
+    {
+     "close_date": "2027-01-04",
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-07",
+     "maturity": "2027-04-08",
+     "cusip": "912797WU7",
+     "announced": "2026-12-31"
+    },
     {
      "close_date": null,
      "nc_time": "11:00",
      "c_time": "11:30",
-     "issue": "2027-01-07",
+     "issue": "2027-01-14",
      "maturity": null,
-     "cusip": "912797WU7",
-     "announced": "2026-12-31"
+     "cusip": "912797UE5",
+     "announced": "2027-01-07"
     }
    ],
    "BILL-26W": [
     {
-     "close_date": null,
+     "close_date": "2027-01-04",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2027-01-07",
-     "maturity": null,
+     "maturity": "2027-07-08",
      "cusip": "912797VQ7",
      "announced": "2026-12-31"
-    }
-   ],
-   "BILL-6W": [
+    },
     {
      "close_date": null,
      "nc_time": "11:00",
      "c_time": "11:30",
-     "issue": "2027-01-07",
+     "issue": "2027-01-14",
      "maturity": null,
+     "cusip": "912797XW2",
+     "announced": "2027-01-07"
+    }
+   ],
+   "BILL-6W": [
+    {
+     "close_date": "2027-01-05",
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-07",
+     "maturity": "2027-02-18",
      "cusip": "912797TV9",
      "announced": "2026-12-31"
+    },
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-14",
+     "maturity": null,
+     "cusip": "912797WC7",
+     "announced": "2027-01-07"
+    }
+   ],
+   "BILL-17W": [
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-12",
+     "maturity": null,
+     "cusip": "912797XZ5",
+     "announced": "2027-01-05"
+    }
+   ],
+   "BILL-4W": [
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-12",
+     "maturity": null,
+     "cusip": "912797WY9",
+     "announced": "2027-01-05"
+    }
+   ],
+   "BILL-8W": [
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-12",
+     "maturity": null,
+     "cusip": "912797XG7",
+     "announced": "2027-01-05"
     }
    ]
   }
@@ -308,15 +346,15 @@
    "fetched": "2026-12-31"
   },
   "SGOV": {
-   "y": 4.04,
-   "asof": "2026-12-29",
+   "y": 4.05,
+   "asof": "2026-12-30",
    "source": "iShares (30-day SEC yield)",
    "fetched": "2026-12-31",
-   "ytm": 4.27
+   "ytm": 4.25
   },
   "BIL": {
-   "y": 4.01,
-   "asof": "2026-12-29",
+   "y": 4.02,
+   "asof": "2026-12-30",
    "source": "State Street (30-day SEC yield)",
    "fetched": "2026-12-31",
    "ytm": 4.22
@@ -430,7 +468,7 @@
     },
     "d52": {
      "symbol": "BILL-52W",
-     "net": 2.8002
+     "net": 2.8534
     }
    },
    "sc_trust": {
@@ -448,7 +486,7 @@
     },
     "d52": {
      "symbol": "BILL-52W",
-     "net": 2.8002
+     "net": 2.8534
     }
    },
    "fl_trust": {
@@ -466,7 +504,7 @@
     },
     "d52": {
      "symbol": "BILL-52W",
-     "net": 2.8002
+     "net": 2.8534
     }
    },
    "foundation": {
@@ -484,7 +522,7 @@
     },
     "d52": {
      "symbol": "BILL-52W",
-     "net": 4.6643
+     "net": 4.753
     }
    }
   },

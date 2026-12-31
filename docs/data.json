@@ -1,5 +1,5 @@
 {
- "updated": "Thu 12/31/2026 7:13 AM ET",
+ "updated": "Thu 12/31/2026 3:57 PM ET",
  "run_date": "2026-12-31",
  "first_run": false,
  "compared_with": "2026-12-30",
@@ -3109,16 +3109,16 @@
    "merrill_advisory_only": null,
    "merrill_min_initial": null,
    "merrill_min_subsequent": null,
-   "ytm": 4.27,
+   "ytm": 4.25,
    "yields": {
     "sponsor": {
-     "y": 4.04,
-     "asof": "2026-12-29",
+     "y": 4.05,
+     "asof": "2026-12-30",
      "source": "iShares (30-day SEC yield)"
     }
    },
-   "gross": 4.04,
-   "gross_asof": "2026-12-29",
+   "gross": 4.05,
+   "gross_asof": "2026-12-30",
    "gross_source": "iShares (30-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -3144,10 +3144,10 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3875,
-    "sc_trust": 2.3875,
-    "fl_trust": 2.3917,
-    "foundation": 3.9838
+    "individual": 2.3934,
+    "sc_trust": 2.3934,
+    "fl_trust": 2.3976,
+    "foundation": 3.9937
    },
    "timing": {
     "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET (bond market closes early — confirm)",
@@ -3187,13 +3187,13 @@
    "ytm": 4.22,
    "yields": {
     "sponsor": {
-     "y": 4.01,
-     "asof": "2026-12-29",
+     "y": 4.02,
+     "asof": "2026-12-30",
      "source": "State Street (30-day SEC yield)"
     }
    },
-   "gross": 4.01,
-   "gross_asof": "2026-12-29",
+   "gross": 4.02,
+   "gross_asof": "2026-12-30",
    "gross_source": "State Street (30-day SEC yield)",
    "stale": false,
    "cutoff": {
@@ -3219,10 +3219,10 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.3697,
-    "sc_trust": 2.3697,
-    "fl_trust": 2.3739,
-    "foundation": 3.9543
+    "individual": 2.3757,
+    "sc_trust": 2.3757,
+    "fl_trust": 2.3798,
+    "foundation": 3.9641
    },
    "timing": {
     "cutoff": "market hours 9:30 a.m.–4:00 p.m. ET (bond market closes early — confirm)",
@@ -3259,28 +3259,28 @@
    "merrill_advisory_only": null,
    "merrill_min_initial": null,
    "merrill_min_subsequent": null,
-   "bill_maturity": "2027-01-26",
-   "bill_cusip": "912797WR4",
+   "bill_maturity": "2027-02-02",
+   "bill_cusip": "912797WS2",
    "auctions": [
     {
-     "close_date": "2026-12-31",
-     "nc_time": "09:30",
-     "c_time": "10:00",
-     "issue": "2027-01-05",
-     "maturity": "2027-02-02",
-     "cusip": "912797WS2",
-     "announced": "2026-12-29"
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-12",
+     "maturity": null,
+     "cusip": "912797WY9",
+     "announced": "2027-01-05"
     }
    ],
    "yields": {
     "treasury": {
-     "y": 4.18,
-     "asof": "2026-12-30",
+     "y": 4.25,
+     "asof": "2026-12-31",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.18,
-   "gross_asof": "2026-12-30",
+   "gross": 4.25,
+   "gross_asof": "2026-12-31",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -3306,14 +3306,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.4746,
-    "sc_trust": 2.4746,
-    "fl_trust": 2.4746,
-    "foundation": 4.1219
+    "individual": 2.516,
+    "sc_trust": 2.516,
+    "fl_trust": 2.516,
+    "foundation": 4.1909
    },
    "timing": {
-    "cutoff": "next auction closes Thu 12/31 9:30 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Tue 1/5; secondary bought today settles T+1 = Mon 1/4"
+    "cutoff": "next auction to be announced Tue 1/5; secondary: during trading hours",
+    "cash": "next auction settles Tue 1/12; secondary bought Mon 1/4 settles T+1 = Tue 1/5"
    },
    "rec": {
     "individual": true,
@@ -3348,24 +3348,33 @@
    "bill_cusip": "912797WB9",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2027-01-05",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2027-01-07",
-     "maturity": null,
+     "maturity": "2027-02-18",
      "cusip": "912797TV9",
      "announced": "2026-12-31"
+    },
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-14",
+     "maturity": null,
+     "cusip": "912797WC7",
+     "announced": "2027-01-07"
     }
    ],
    "yields": {
     "treasury": {
      "y": 4.31,
-     "asof": "2026-12-30",
+     "asof": "2026-12-31",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
    "gross": 4.31,
-   "gross_asof": "2026-12-30",
+   "gross_asof": "2026-12-31",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -3397,8 +3406,8 @@
     "foundation": 4.2501
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/31; secondary: during trading hours",
-    "cash": "next auction settles Thu 1/7; secondary bought today settles T+1 = Mon 1/4"
+    "cutoff": "next auction closes Tue 1/5 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 1/7; secondary bought Mon 1/4 settles T+1 = Tue 1/5"
    },
    "rec": {
     "individual": true,
@@ -3429,28 +3438,28 @@
    "merrill_advisory_only": null,
    "merrill_min_initial": null,
    "merrill_min_subsequent": null,
-   "bill_maturity": "2027-02-23",
-   "bill_cusip": "912797XA0",
+   "bill_maturity": "2027-03-02",
+   "bill_cusip": "912797XB8",
    "auctions": [
     {
-     "close_date": "2026-12-31",
-     "nc_time": "09:30",
-     "c_time": "10:00",
-     "issue": "2027-01-05",
-     "maturity": "2027-03-02",
-     "cusip": "912797XB8",
-     "announced": "2026-12-29"
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-12",
+     "maturity": null,
+     "cusip": "912797XG7",
+     "announced": "2027-01-05"
     }
    ],
    "yields": {
     "treasury": {
-     "y": 4.34,
-     "asof": "2026-12-30",
+     "y": 4.38,
+     "asof": "2026-12-31",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.34,
-   "gross_asof": "2026-12-30",
+   "gross": 4.38,
+   "gross_asof": "2026-12-31",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -3476,14 +3485,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.5693,
-    "sc_trust": 2.5693,
-    "fl_trust": 2.5693,
-    "foundation": 4.2797
+    "individual": 2.593,
+    "sc_trust": 2.593,
+    "fl_trust": 2.593,
+    "foundation": 4.3191
    },
    "timing": {
-    "cutoff": "next auction closes Thu 12/31 9:30 a.m. ET (noncompetitive); secondary: during trading hours",
-    "cash": "auction settles Tue 1/5; secondary bought today settles T+1 = Mon 1/4"
+    "cutoff": "next auction to be announced Tue 1/5; secondary: during trading hours",
+    "cash": "next auction settles Tue 1/12; secondary bought Mon 1/4 settles T+1 = Tue 1/5"
    },
    "rec": {
     "individual": true,
@@ -3518,24 +3527,33 @@
    "bill_cusip": "912797WM5",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2027-01-04",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2027-01-07",
-     "maturity": null,
+     "maturity": "2027-04-08",
      "cusip": "912797WU7",
      "announced": "2026-12-31"
+    },
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-14",
+     "maturity": null,
+     "cusip": "912797UE5",
+     "announced": "2027-01-07"
     }
    ],
    "yields": {
     "treasury": {
      "y": 4.43,
-     "asof": "2026-12-30",
+     "asof": "2026-12-31",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
    "gross": 4.43,
-   "gross_asof": "2026-12-30",
+   "gross_asof": "2026-12-31",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -3567,8 +3585,8 @@
     "foundation": 4.3684
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/31; secondary: during trading hours",
-    "cash": "next auction settles Thu 1/7; secondary bought today settles T+1 = Mon 1/4"
+    "cutoff": "next auction closes Mon 1/4 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 1/7; secondary bought Mon 1/4 settles T+1 = Tue 1/5"
    },
    "rec": {
     "individual": true,
@@ -3601,16 +3619,26 @@
    "merrill_min_subsequent": null,
    "bill_maturity": "2027-05-04",
    "bill_cusip": "912797XU6",
-   "auctions": [],
+   "auctions": [
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-12",
+     "maturity": null,
+     "cusip": "912797XZ5",
+     "announced": "2027-01-05"
+    }
+   ],
    "yields": {
     "treasury": {
-     "y": 4.56,
-     "asof": "2026-12-30",
+     "y": 4.57,
+     "asof": "2026-12-31",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.56,
-   "gross_asof": "2026-12-30",
+   "gross": 4.57,
+   "gross_asof": "2026-12-31",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -3636,14 +3664,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.6995,
-    "sc_trust": 2.6995,
-    "fl_trust": 2.6995,
-    "foundation": 4.4966
+    "individual": 2.7054,
+    "sc_trust": 2.7054,
+    "fl_trust": 2.7054,
+    "foundation": 4.5065
    },
    "timing": {
-    "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought today settles T+1 = Mon 1/4"
+    "cutoff": "next auction to be announced Tue 1/5; secondary: during trading hours",
+    "cash": "next auction settles Tue 1/12; secondary bought Mon 1/4 settles T+1 = Tue 1/5"
    },
    "rec": {
     "individual": true,
@@ -3678,24 +3706,33 @@
    "bill_cusip": "912797XP7",
    "auctions": [
     {
-     "close_date": null,
+     "close_date": "2027-01-04",
      "nc_time": "11:00",
      "c_time": "11:30",
      "issue": "2027-01-07",
-     "maturity": null,
+     "maturity": "2027-07-08",
      "cusip": "912797VQ7",
      "announced": "2026-12-31"
+    },
+    {
+     "close_date": null,
+     "nc_time": "11:00",
+     "c_time": "11:30",
+     "issue": "2027-01-14",
+     "maturity": null,
+     "cusip": "912797XW2",
+     "announced": "2027-01-07"
     }
    ],
    "yields": {
     "treasury": {
-     "y": 4.66,
-     "asof": "2026-12-30",
+     "y": 4.7,
+     "asof": "2026-12-31",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.66,
-   "gross_asof": "2026-12-30",
+   "gross": 4.7,
+   "gross_asof": "2026-12-31",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -3721,14 +3758,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.7587,
-    "sc_trust": 2.7587,
-    "fl_trust": 2.7587,
-    "foundation": 4.5952
+    "individual": 2.7824,
+    "sc_trust": 2.7824,
+    "fl_trust": 2.7824,
+    "foundation": 4.6347
    },
    "timing": {
-    "cutoff": "next auction to be announced Thu 12/31; secondary: during trading hours",
-    "cash": "next auction settles Thu 1/7; secondary bought today settles T+1 = Mon 1/4"
+    "cutoff": "next auction closes Mon 1/4 11:00 a.m. ET (noncompetitive); secondary: during trading hours",
+    "cash": "auction settles Thu 1/7; secondary bought Mon 1/4 settles T+1 = Tue 1/5"
    },
    "rec": {
     "individual": true,
@@ -3764,13 +3801,13 @@
    "auctions": [],
    "yields": {
     "treasury": {
-     "y": 4.73,
-     "asof": "2026-12-30",
+     "y": 4.82,
+     "asof": "2026-12-31",
      "source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)"
     }
    },
-   "gross": 4.73,
-   "gross_asof": "2026-12-30",
+   "gross": 4.82,
+   "gross_asof": "2026-12-31",
    "gross_source": "Treasury daily bill rates (indicative closing bid-side, coupon-equivalent)",
    "stale": false,
    "cutoff": {
@@ -3796,14 +3833,14 @@
     "foundation": 0.9861
    },
    "net": {
-    "individual": 2.8002,
-    "sc_trust": 2.8002,
-    "fl_trust": 2.8002,
-    "foundation": 4.6643
+    "individual": 2.8534,
+    "sc_trust": 2.8534,
+    "fl_trust": 2.8534,
+    "foundation": 4.753
    },
    "timing": {
     "cutoff": "no auction announced; secondary: during trading hours",
-    "cash": "secondary bought today settles T+1 = Mon 1/4"
+    "cash": "secondary bought Mon 1/4 settles T+1 = Tue 1/5"
    },
    "rec": {
     "individual": true,
@@ -3830,8 +3867,8 @@
     "UTIXX",
     "TFFXX",
     "SGOV",
-    "GOTXX",
     "BIL",
+    "GOTXX",
     "MCSXX",
     "FISXX",
     "TSTXX",
@@ -3881,8 +3918,8 @@
     "UTIXX",
     "TFFXX",
     "SGOV",
-    "GOTXX",
     "BIL",
+    "GOTXX",
     "MCSXX",
     "FISXX",
     "TSTXX",
@@ -3926,10 +3963,10 @@
     "BILL-13W",
     "BILL-8W",
     "BILL-6W",
+    "BILL-4W",
     "POIXX",
     "TMCXX",
     "MCSXX",
-    "BILL-4W",
     "FISXX",
     "PD-100M",
     "TTTXX",
@@ -3941,9 +3978,9 @@
     "TOIXX",
     "UTIXX",
     "PD-10M",
+    "SGOV",
     "GOIXX",
     "GOTXX",
-    "SGOV",
     "BIL",
     "PD-5M",
     "PD-2.5M",
@@ -3976,9 +4013,9 @@
     "BILL-13W",
     "BILL-8W",
     "BILL-6W",
+    "BILL-4W",
     "POIXX",
     "TMCXX",
-    "BILL-4W",
     "FISXX",
     "PD-100M",
     "TSTXX",
@@ -3990,9 +4027,9 @@
     "TOIXX",
     "UTIXX",
     "PD-10M",
+    "SGOV",
     "GOIXX",
     "GOTXX",
-    "SGOV",
     "BIL",
     "PD-5M",
     "PD-2.5M",
@@ -4077,7 +4114,7 @@
   {
    "name": "Treasury bill rates",
    "ok": true,
-   "asof": "2026-12-30",
+   "asof": "2026-12-31",
    "note": "fetched today"
   },
   {
@@ -5572,15 +5609,15 @@
     "MLBDP-1": 0.01,
     "MLBDP-4": 0.15,
     "MLBDP-5": 3.5,
-    "SGOV": 4.04,
-    "BIL": 4.01,
-    "BILL-4W": 4.18,
+    "SGOV": 4.05,
+    "BIL": 4.02,
+    "BILL-4W": 4.25,
     "BILL-6W": 4.31,
-    "BILL-8W": 4.34,
+    "BILL-8W": 4.38,
     "BILL-13W": 4.43,
-    "BILL-17W": 4.56,
-    "BILL-26W": 4.66,
-    "BILL-52W": 4.73
+    "BILL-17W": 4.57,
+    "BILL-26W": 4.7,
+    "BILL-52W": 4.82
    }
   }
  ],
@@ -5592,7 +5629,7 @@
   "stale": false
  },
  "merrill_asof": "2026-12-30",
- "treasury_asof": "2026-12-30",
+ "treasury_asof": "2026-12-31",
  "calendar": {
   "holidays": [
    {
