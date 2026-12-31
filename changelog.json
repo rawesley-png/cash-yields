@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-31",
+  "summary": "1 change against the previous day's run",
+  "items": [
+   {
+    "kind": "pick",
+    "label": "Foundation",
+    "entity": "foundation",
+    "column": "same",
+    "old": "FSIXX",
+    "new": "FISXX",
+    "old_net": 4.0233,
+    "new_net": 4.043,
+    "text": "Foundation · Same day: FSIXX (4.02% net) → FISXX (4.04% net)",
+    "alert": true
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "summary": "10 changes against the previous day's run",
   "items": [
